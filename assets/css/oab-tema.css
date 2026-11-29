@@ -1,0 +1,132 @@
+/* ESCUDO Concursos: tema "oab" do site (D1 Tinta e papel, OAB 1ª fase), com <body class="tema-carmim tema-tinta">, depois do
+   escudo.css e do oab.css. O curso como livro de doutrina: papel marfim, Cormorant Garamond e Source Serif 4, carmim só como
+   tinta e como a fita marcadora, régua dupla, sumário pontilhado, § como marca-d'água. Sem logotipo, brasão, carteira ou
+   cor institucional de OAB ou FGV. Gerado por tools/escudo/gerar_oab_css.py em 28/11/2026 (TEMA-OAB.md). */
+@font-face{font-family:"Cormorant Garamond";src:url("../fonts/CormorantGaramond.woff2") format("woff2");font-weight:300 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Cormorant Garamond";src:url("../fonts/CormorantGaramond-Italic.woff2") format("woff2");font-weight:300 700;font-style:italic;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("../fonts/SourceSerif4.woff2") format("woff2");font-weight:200 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url("../fonts/SourceSerif4-Italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
+
+body.tema-tinta{--papel:#F7F3EA;--tinta:#1D1B19;--cinzat:#5A534B;--ouro:#7D5E22;--fio:#CBBFA9;--nota:#F2ECDF;
+  --navy:#1D1B19;--navy2:#FFFDF8;--navy3:#5A534B;--ink:#1D1B19;--ink2:#5A534B;--muted:#5A534B;--cream:#F7F3EA;--paper:#FBF8F1;
+  --gold:#7D5E22;--goldb:#7D5E22;--goldd:#7D5E22;--goldt:#7D5E22;--cb:var(--c);--r:2px;
+  --ff:"Source Serif 4",Georgia,"Times New Roman",serif;--ff-t:"Source Serif 4",Georgia,serif;--ff-d:"Cormorant Garamond",Georgia,serif;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .28 0 0 0 0 .2 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E"),var(--papel);color:var(--tinta);font-family:var(--ff)}
+body.tema-tinta .escuro,body.tema-tinta .topo{--cream:#1D1B19;--muted:#5A534B;--navy2:#FFFDF8}
+
+/* topo: papel, logo e menu em tinta, fio fino embaixo; a fita marcadora pende do topo */
+body.tema-tinta .topo{position:relative;background:transparent;color:var(--tinta);border-bottom:1px solid var(--fio)}
+body.tema-tinta .topo a{color:var(--tinta)}
+body.tema-tinta .topo::after{content:none;display:none}
+/* logo: a marca continua em Saira (MARCA.md), com o D em ouro escuro */
+body.tema-tinta .logo{color:#0B1A33}
+body.tema-tinta .logo b,body.tema-tinta .logo small{font-family:"Saira Condensed","Arial Narrow",Arial,sans-serif}
+body.tema-tinta .logo b span{color:#9E7C32}
+body.tema-tinta .logo small{color:#33415C}
+body.tema-tinta .topo-link{color:var(--tinta);font-family:var(--ff);font-weight:600;letter-spacing:.12em;font-size:.82rem}
+/* trilha: papel, fio fino */
+body.tema-tinta .trilha{background:transparent;color:var(--cinzat);border-bottom:1px solid var(--fio)}
+body.tema-tinta .trilha a{color:var(--cd)}
+/* fita marcadora pendurada do alto do hero, na coluna da direita */
+body.tema-tinta .hero .wrap{position:relative}
+body.tema-tinta .hero .wrap::before{content:"";position:absolute;z-index:3;top:-34px;right:18px;width:40px;height:170px;
+  background:linear-gradient(90deg,var(--cd),var(--c) 45%,var(--cd));clip-path:polygon(0 0,100% 0,100% 100%,50% 88%,0 100%);pointer-events:none}
+
+/* blocos escuros viram papel: sem brilho, sem escudo de marca-d'água; o hero ganha o § gigante */
+body.tema-tinta .escuro{background:transparent;color:var(--tinta)}
+body.tema-tinta .escuro::before,body.tema-tinta .escuro::after{display:none}
+body.tema-tinta .marca-dagua{display:none}
+body.tema-tinta .escuro a{color:var(--cd)}
+body.tema-tinta .hero{position:relative;overflow:hidden}
+body.tema-tinta .hero::after{content:"§";display:block;position:absolute;z-index:-1;right:-2%;bottom:-18%;font-family:var(--ff-d);font-weight:300;
+  font-size:clamp(420px,62vw,860px);line-height:1;color:var(--c);opacity:.07;pointer-events:none;background:none;width:auto;height:auto}
+body.tema-tinta .cta-final{border-top:1px solid var(--fio)}
+
+/* títulos: Cormorant, sem caixa alta; o <em> em itálico carmim */
+body.tema-tinta h1,body.tema-tinta h2,body.tema-tinta h3{font-family:var(--ff-d);text-transform:none;font-weight:600;letter-spacing:-.005em;color:var(--tinta);text-shadow:none}
+body.tema-tinta .hero h1{color:var(--tinta);font-size:clamp(2.6rem,9vw,4.6rem);line-height:.98}
+body.tema-tinta h1 em,body.tema-tinta h2 em,body.tema-tinta .hero h1 em,body.tema-tinta .secao h2 em,body.tema-tinta .escuro.secao h2 em{
+  font-style:italic;font-weight:500;color:var(--c);background:none;padding:0}
+body.tema-tinta .hero h1 em{display:inline}
+body.tema-tinta .secao h2{font-size:clamp(2.2rem,7.6vw,3.4rem);line-height:1.02}
+body.tema-tinta .hero .lead,body.tema-tinta .secao .intro,body.tema-tinta .escuro .intro{color:var(--cinzat)}
+body.tema-tinta .hero .lead strong{color:var(--tinta)}
+body.tema-tinta .destaque{color:var(--tinta);font-family:var(--ff-d);font-size:1.45rem;font-style:italic;font-weight:500}
+
+/* kicker em versalete carmim com fio; régua dupla de página de título */
+body.tema-tinta .kicker,body.tema-tinta .escuro .kicker,body.tema-tinta .claro .kicker,body.tema-tinta .creme .kicker{
+  display:flex;align-items:center;gap:14px;font-family:var(--ff);font-weight:600;letter-spacing:.2em;font-size:.86rem;color:var(--c)}
+body.tema-tinta .kicker::after{content:"";flex:none;width:64px;border-top:1.5px solid var(--c)}
+body.tema-tinta .regua,body.tema-tinta .secao:not(.escuro) .regua{position:relative;width:120px;height:3px;border-radius:0;background:var(--tinta);
+  margin:18px 0 26px;overflow:visible;-webkit-mask:none;mask:none}
+body.tema-tinta .regua::before{display:none}
+body.tema-tinta .regua::after{content:"";position:absolute;left:0;right:0;top:6px;bottom:auto;width:auto;height:0;border-radius:0;
+  border-top:1px solid var(--tinta);background:none;box-shadow:none}
+
+/* números como sumário pontilhado */
+body.tema-tinta .numeros{display:block;margin:22px 0 24px;max-width:34em}
+body.tema-tinta .numeros li{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:.45em;background:none;border:0;
+  border-radius:0;box-shadow:none;padding:4px 0}
+body.tema-tinta .numeros li::before{content:"";order:1;flex:1;border-bottom:2px dotted var(--fio);transform:translateY(-.3em)}
+body.tema-tinta .numeros b{order:0;font-family:var(--ff-d);font-weight:700;font-size:1.5rem;color:var(--c)}
+body.tema-tinta .numeros span{order:2;font-family:var(--ff);font-weight:400;text-transform:none;letter-spacing:0;font-size:1.08rem;color:var(--tinta)}
+
+/* botão retangular carmim em versalete; preço como página de livro */
+body.tema-tinta .btn{border-radius:0;background:var(--c);color:#FFF8F0;font-family:var(--ff);font-weight:600;text-transform:uppercase;
+  letter-spacing:.16em;font-size:.95rem;box-shadow:none}
+body.tema-tinta .btn:hover{background:var(--cd);filter:none}
+body.tema-tinta .preco,body.tema-tinta .passe-preco{background:#FFFDF8;border:1px solid var(--fio);border-top:3px solid var(--tinta);border-radius:0;box-shadow:none;color:var(--tinta)}
+body.tema-tinta .preco .de,body.tema-tinta .preco .nota,body.tema-tinta .passe-preco .de{color:var(--cinzat)}
+body.tema-tinta .preco .de s{color:var(--cinzat)}
+body.tema-tinta .preco .por,body.tema-tinta .passe-preco .por{font-family:var(--ff-d);font-weight:700;color:var(--tinta)}
+body.tema-tinta .preco .por small{color:var(--c)}
+body.tema-tinta .preco .cupom{color:var(--tinta)}
+body.tema-tinta .preco .cupom code{background:var(--nota);color:var(--cd);border-radius:0}
+body.tema-tinta .passe-preco .eco{border-radius:0;background:var(--c);color:#FFF8F0}
+body.tema-tinta .selos,body.tema-tinta .selos li{color:var(--cinzat)}
+body.tema-tinta .selos svg{color:var(--c)}
+body.tema-tinta .capa-livro{transform:none}
+body.tema-tinta .capa-livro img{border-radius:0;box-shadow:0 2px 0 #DDD3C2,0 28px 50px rgba(60,40,20,.22),0 4px 10px rgba(60,40,20,.12)}
+body.tema-tinta .capa-livro .selo{border-radius:0;background:var(--c);color:#FFF8F0;transform:none;box-shadow:none}
+
+/* seções: papel e um tom mais escuro de nota; fichas, entregas, cartões e FAQ como páginas com fios finos */
+body.tema-tinta .secao.claro{background:transparent}
+body.tema-tinta .secao.creme{background:var(--nota)}
+body.tema-tinta .secao.claro::before,body.tema-tinta .secao.claro::after,body.tema-tinta .secao.creme::after{display:none}
+body.tema-tinta .fatos li,body.tema-tinta .entregas li,body.tema-tinta .pqe .cartao,body.tema-tinta .faq details,body.tema-tinta .avulsos li,
+body.tema-tinta .aviso-ind,body.tema-tinta .garantia,body.tema-tinta .simulado{background:#FFFDF8;border:1px solid var(--fio);border-top:2px solid var(--tinta);
+  border-radius:0;box-shadow:none;color:var(--tinta)}
+body.tema-tinta .aviso-ind{border-top:1px solid var(--fio);border-left:3px solid var(--c)}
+body.tema-tinta .fatos b,body.tema-tinta .avulsos b{font-family:var(--ff-d);font-weight:700;color:var(--tinta)}
+body.tema-tinta .avulsos .v{font-family:var(--ff-d);color:var(--c)}
+body.tema-tinta .fatos span,body.tema-tinta .avulsos span.d{color:var(--cinzat)}
+body.tema-tinta .faq summary{font-family:var(--ff);font-weight:600;color:var(--tinta)}
+body.tema-tinta .faq summary::marker{color:var(--c)}
+body.tema-tinta .simulado h3,body.tema-tinta .simulado .n{color:var(--tinta)}
+body.tema-tinta .simulado p{color:var(--cinzat)}
+
+/* tabelas de livro: fio grosso em cima, fio sob o cabeçalho, sem fundo escuro */
+body.tema-tinta .modulos th,body.tema-tinta .prova th,body.tema-tinta .passe-tab th{background:transparent;color:var(--tinta);
+  font-family:var(--ff);font-weight:700;letter-spacing:.1em;border-top:3px solid var(--tinta);border-bottom:1px solid var(--tinta)}
+body.tema-tinta .modulos td,body.tema-tinta .prova td,body.tema-tinta .passe-tab td{background:transparent;color:var(--tinta);border-bottom:1px solid var(--fio)}
+body.tema-tinta .modulos tr:nth-child(even) td{background:rgba(242,236,223,.6)}
+body.tema-tinta .modulos td:first-child{font-family:var(--ff-d);font-weight:700;color:var(--tinta);text-transform:none}
+body.tema-tinta .modulos td:first-child span{color:var(--c)}
+body.tema-tinta .prova,body.tema-tinta .modulos{background:transparent}
+body.tema-tinta .prova tfoot td,body.tema-tinta .passe-tab tfoot td{background:var(--nota);color:var(--tinta)}
+body.tema-tinta .passe-tab caption{color:var(--cinzat)}
+body.tema-tinta .galeria a{border-radius:0;box-shadow:0 2px 0 #DDD3C2,0 18px 30px -14px rgba(60,40,20,.35)}
+body.tema-tinta .galeria figcaption,body.tema-tinta .galeria figcaption b{color:var(--tinta)}
+body.tema-tinta .galeria figcaption{color:var(--cinzat)}
+
+/* barra fixa de compra no celular: papel com fio de tinta; fita só no computador */
+body.tema-tinta .barra{background:rgba(251,248,241,.97);border-top:2px solid var(--tinta);box-shadow:0 -8px 20px rgba(60,40,20,.12)}
+body.tema-tinta .barra .bp{color:var(--cinzat)}
+body.tema-tinta .barra .bp b{font-family:var(--ff-d);font-weight:700;color:var(--tinta)}
+@media(max-width:899px){body.tema-tinta .hero .wrap::before{display:none}}
+
+/* rodapé em tinta escura (a última página da encadernação) */
+body.tema-tinta .rodape{--cream:#F7F3EA;--muted:#CBBFA9;background:var(--tinta);color:#F7F3EA}
+body.tema-tinta .rodape a{color:#F7F3EA}
+body.tema-tinta .rodape .logo{color:#F7F3EA}body.tema-tinta .rodape .logo b span{color:#E7C873}body.tema-tinta .rodape .logo small{color:#CBBFA9}
+body.tema-tinta .garantia,body.tema-tinta .simulado,body.tema-tinta .passe-preco,body.tema-tinta .preco{--cream:#1D1B19;--muted:#5A534B}
