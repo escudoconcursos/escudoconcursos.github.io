@@ -1,0 +1,151 @@
+/* ESCUDO Concursos: tema "contabil" (Livro-razão), Exame de Suficiência do CFC. <body class="tema-razao tema-contabil">, depois do escudo.css.
+   Papel pautado, Newsreader e IBM Plex Mono, verde-razão e vermelho contábil, razonete. Sem logotipo nem identidade do CFC ou da FGV.
+   Gerado por tools/escudo/gerar_contabil_css.py em 30/11/2026 (TEMA-CONTABIL.md). */
+@font-face{font-family:"Newsreader";src:url("../fonts/Newsreader.woff2") format("woff2");font-weight:200 800;font-style:normal;font-display:swap}
+@font-face{font-family:"Newsreader";src:url("../fonts/Newsreader-Italic.woff2") format("woff2");font-weight:200 800;font-style:italic;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("../fonts/IBMPlexMono-Regular.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:"IBM Plex Mono";src:url("../fonts/IBMPlexMono-SemiBold.woff2") format("woff2");font-weight:600 700;font-style:normal;font-display:swap}
+
+/* peças da página de vendas (aviso, Passe Anual e produtos avulsos); mesma estrutura do oab.css */
+.aviso-ind{margin:22px 0 0;padding:12px 16px;font-size:.95rem;color:var(--ink2)}
+.passe-caixa{display:grid;gap:18px;margin:28px 0 0}
+.passe-preco{padding:22px 20px;text-align:center}
+.passe-preco .de{margin:0;font-size:1rem}
+.passe-preco .por{font-size:3rem;line-height:1;margin:6px 0}
+.passe-preco .por small{font-size:1.2rem;margin-right:4px}
+.passe-preco .eco{display:inline-block;margin:6px 0 14px;padding:5px 12px;font-weight:700;font-size:.9rem}
+.passe-tab{width:100%;border-collapse:collapse;font-size:.97rem}
+.passe-tab caption{text-align:left;padding:0 0 10px;font-size:.92rem}
+.passe-tab th{text-align:left;padding:10px 12px}
+.passe-tab td{padding:10px 12px;vertical-align:top}
+.passe-tab td.num,.passe-tab th.num{text-align:right;white-space:nowrap}
+@media(min-width:900px){.passe-caixa{grid-template-columns:minmax(260px,340px) 1fr;align-items:start}}
+.avulsos{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin:26px 0 0;padding:0;list-style:none}
+.avulsos li{display:grid;grid-template-columns:84px 1fr;gap:12px;align-items:center;padding:12px}
+.avulsos img{width:84px;height:84px;display:block}
+.avulsos b{display:block;line-height:1.2}
+.avulsos .v{display:block;font-size:1.25rem}
+.avulsos span.d{display:block;font-size:.88rem;line-height:1.3}
+
+.tema-razao{--c:#1E4A38;--cb:#C9D6C4;--cd:#143324;--cbtn1:#1E4A38;--cbtn2:#143324;--cbtn-txt:#fff}
+body.tema-contabil{--papel:#F3EEE1;--pauta:#C9D6C4;--verde:#1E4A38;--verded:#143324;--tinta:#1B2A33;--verm:#A8322A;--quadro:#FBF8F0;--fgv:#F7E9E2;--apoio:#5D6A72;--fio:#CFD6C6;
+  --navy:#1E4A38;--navy2:#FBF8F0;--navy3:#5D6A72;--ink:#1B2A33;--ink2:#5D6A72;--muted:#5D6A72;--cream:#F3EEE1;--paper:#FBF8F0;
+  --gold:#A8322A;--goldb:#A8322A;--goldd:#A8322A;--goldt:#A8322A;--r:2px;
+  --ff:"Newsreader",Georgia,"Times New Roman",serif;--ff-t:"Newsreader",Georgia,serif;--ff-d:"Newsreader",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,Consolas,monospace;
+  background:repeating-linear-gradient(to bottom,transparent 0,transparent 47px,rgba(201,214,196,.55) 47px,rgba(201,214,196,.55) 48px),var(--papel);color:var(--tinta);font-family:var(--ff);font-size:1.06rem}
+body.tema-contabil .escuro,body.tema-contabil .topo{--cream:#1B2A33;--muted:#5D6A72;--navy2:#FBF8F0}
+
+/* topo e trilha em papel, fio duplo verde */
+body.tema-contabil .topo{position:relative;background:var(--papel);color:var(--tinta);border-bottom:3px double var(--verde)}
+body.tema-contabil .topo::after{content:none;display:none}
+body.tema-contabil .topo a{color:var(--tinta)}
+body.tema-contabil .logo{color:#0B1A33}
+body.tema-contabil .logo b,body.tema-contabil .logo small{font-family:"Saira Condensed","Arial Narrow",Arial,sans-serif}
+body.tema-contabil .logo b span{color:#9E7C32}
+body.tema-contabil .logo small{color:#33415C}
+body.tema-contabil .topo-link,body.tema-contabil .topo-menu a{font-family:var(--mono);font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:.76rem;color:var(--verde)}
+body.tema-contabil .trilha{background:transparent;color:var(--apoio);border-bottom:1px solid var(--fio);font-family:var(--mono);font-size:.8rem}
+body.tema-contabil .trilha a{color:var(--verde)}
+
+/* blocos escuros viram papel; margem dupla vermelha de caderno de escrituração no hero */
+body.tema-contabil .escuro{background:transparent;color:var(--tinta)}
+body.tema-contabil .escuro::before,body.tema-contabil .escuro::after,body.tema-contabil .marca-dagua{display:none}
+body.tema-contabil .escuro a{color:var(--verde)}
+body.tema-contabil .hero{position:relative}
+body.tema-contabil .hero::before{content:"";display:block;position:absolute;top:0;bottom:0;left:14px;width:7px;border-left:1px solid var(--verm);border-right:1px solid var(--verm);opacity:.6;background:none}
+body.tema-contabil .cta-final{border-top:3px double var(--verde)}
+
+/* títulos: Newsreader 800 verde; destaque em itálico vermelho */
+body.tema-contabil h1,body.tema-contabil h2,body.tema-contabil h3{font-family:var(--ff-d);text-transform:none;font-weight:800;letter-spacing:-.01em;color:var(--verde);text-shadow:none}
+body.tema-contabil .hero h1{color:var(--verde);font-size:clamp(2.5rem,9vw,4.4rem);line-height:1}
+body.tema-contabil .h1-kw{font-family:var(--mono);font-weight:600;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--verm);display:block;margin-bottom:.6rem}
+body.tema-contabil h1 em,body.tema-contabil h2 em,body.tema-contabil .secao h2 em,body.tema-contabil .escuro.secao h2 em{font-style:italic;font-weight:600;color:var(--verm);background:none;padding:0}
+body.tema-contabil .hero h1 em{display:inline}
+body.tema-contabil .secao h2{font-size:clamp(2rem,7vw,3.1rem);line-height:1.04}
+body.tema-contabil .hero .lead,body.tema-contabil .secao .intro,body.tema-contabil .escuro .intro{color:var(--apoio)}
+body.tema-contabil .hero .lead strong{color:var(--tinta)}
+body.tema-contabil .destaque{color:var(--verde);font-size:1.3rem;font-style:italic;font-weight:500}
+body.tema-contabil .kicker,body.tema-contabil .escuro .kicker,body.tema-contabil .claro .kicker,body.tema-contabil .creme .kicker{font-family:var(--mono);font-weight:600;letter-spacing:.26em;text-transform:uppercase;font-size:.76rem;color:var(--verm)}
+body.tema-contabil .regua,body.tema-contabil .secao:not(.escuro) .regua{position:relative;width:96px;height:3px;border-radius:0;background:var(--verde);margin:16px 0 24px;overflow:visible;-webkit-mask:none;mask:none}
+body.tema-contabil .regua::before{display:none}
+body.tema-contabil .regua::after{content:"";position:absolute;left:0;right:0;top:6px;width:auto;height:0;border-top:1px solid var(--verde);background:none;box-shadow:none}
+
+/* números do hero como razonete: valor em mono, fio embaixo */
+body.tema-contabil .numeros{display:block;margin:22px 0 24px;max-width:30em;border-top:3px solid var(--verde)}
+body.tema-contabil .numeros li{display:flex;flex-direction:row-reverse;justify-content:flex-end;align-items:baseline;gap:.6em;background:none;border:0;border-bottom:1px solid var(--fio);border-radius:0;box-shadow:none;padding:6px 0}
+body.tema-contabil .numeros li::before{content:"";order:1;flex:1}
+body.tema-contabil .numeros b{order:0;font-family:var(--mono);font-weight:600;font-size:1.3rem;color:var(--verde);min-width:4.2em;text-align:right}
+body.tema-contabil .numeros span{order:2;font-size:1.08rem;color:var(--tinta);text-transform:none;letter-spacing:0}
+
+/* botão, preço e cartões como quadros do livro-razão */
+body.tema-contabil .btn{border-radius:0;background:var(--verde);color:#F3EEE1;font-family:var(--mono);font-weight:600;text-transform:uppercase;letter-spacing:.12em;font-size:.86rem;box-shadow:none}
+body.tema-contabil .btn:hover{background:var(--verded);filter:none}
+body.tema-contabil .preco,body.tema-contabil .passe-preco{background:var(--quadro);border:1px solid var(--verde);border-top:3px solid var(--verde);border-radius:0;box-shadow:none;color:var(--tinta)}
+body.tema-contabil .preco .de,body.tema-contabil .passe-preco .de{color:var(--apoio)}
+body.tema-contabil .preco .por,body.tema-contabil .passe-preco .por{font-family:var(--mono);font-weight:600;color:var(--verde)}
+body.tema-contabil .preco .por small{color:var(--verm)}
+body.tema-contabil .preco .cupom{color:var(--tinta)}
+body.tema-contabil .preco .cupom code{background:var(--fgv);color:var(--verm);border-radius:0;font-family:var(--mono)}
+body.tema-contabil .passe-preco .eco{border-radius:0;background:var(--verm);color:#fff;font-family:var(--mono)}
+body.tema-contabil .selos,body.tema-contabil .selos li{color:var(--apoio)}
+body.tema-contabil .selos svg{color:var(--verde)}
+body.tema-contabil .capa-livro{transform:none}
+body.tema-contabil .capa-livro img{border-radius:0;box-shadow:0 0 0 1px var(--fio),0 26px 44px -16px rgba(27,42,51,.4)}
+body.tema-contabil .capa-livro .selo{border-radius:0;background:var(--verm);color:#fff;transform:none;box-shadow:none;font-family:var(--mono)}
+body.tema-contabil .secao.claro{background:transparent}
+body.tema-contabil .secao.creme{background:rgba(251,248,240,.8);border-top:1px solid var(--fio);border-bottom:1px solid var(--fio)}
+body.tema-contabil .secao.claro::before,body.tema-contabil .secao.claro::after,body.tema-contabil .secao.creme::after{display:none}
+body.tema-contabil .fatos li,body.tema-contabil .entregas li,body.tema-contabil .pqe .cartao,body.tema-contabil .faq details,body.tema-contabil .avulsos li,
+body.tema-contabil .aviso-ind,body.tema-contabil .garantia{background:var(--quadro);border:1px solid var(--fio);border-top:2px solid var(--verde);border-radius:0;box-shadow:none;color:var(--tinta)}
+body.tema-contabil .aviso-ind{border-top:1px solid var(--fio);border-left:4px solid var(--verm);background:var(--fgv)}
+body.tema-contabil .fatos b,body.tema-contabil .avulsos b{font-family:var(--mono);font-weight:600;color:var(--verde)}
+body.tema-contabil .avulsos .v{font-family:var(--mono);color:var(--verm)}
+body.tema-contabil .fatos span,body.tema-contabil .avulsos span.d{color:var(--apoio)}
+body.tema-contabil .faq summary{font-weight:700;color:var(--verde)}
+body.tema-contabil .faq summary::marker{color:var(--verm)}
+
+/* tabelas: cabeçalho verde com texto creme em mono, fio cor de pauta, valores em mono, total com fio duplo */
+body.tema-contabil table.prova,body.tema-contabil table.modulos,body.tema-contabil table.passe-tab,body.tema-contabil .guia table{border:1px solid var(--verde);background:var(--quadro)}
+body.tema-contabil .modulos th,body.tema-contabil .prova th,body.tema-contabil .passe-tab th,body.tema-contabil .guia th{background:var(--verde);color:#F3EEE1;font-family:var(--mono);font-weight:600;text-transform:uppercase;letter-spacing:.08em;font-size:.76rem;border:0}
+body.tema-contabil .modulos td,body.tema-contabil .prova td,body.tema-contabil .passe-tab td,body.tema-contabil .guia td{background:transparent;color:var(--tinta);border-bottom:1px solid var(--pauta)}
+body.tema-contabil .prova td.num,body.tema-contabil .passe-tab td.num,body.tema-contabil .guia td.num{font-family:var(--mono);text-align:right}
+body.tema-contabil .modulos td:first-child{font-weight:800;color:var(--verde)}
+body.tema-contabil .modulos td:first-child span{font-family:var(--mono);color:var(--verm)}
+body.tema-contabil .prova tfoot td,body.tema-contabil .passe-tab tfoot td{background:var(--quadro);color:var(--verde);font-weight:800;border-top:3px double var(--verde)}
+body.tema-contabil .passe-tab caption{color:var(--apoio)}
+body.tema-contabil .galeria a{border-radius:0;box-shadow:0 0 0 1px var(--fio),0 16px 28px -14px rgba(27,42,51,.4)}
+body.tema-contabil .galeria figcaption,body.tema-contabil .galeria figcaption b{color:var(--tinta)}
+
+body.tema-contabil .barra{background:rgba(251,248,240,.97);border-top:3px double var(--verde);box-shadow:0 -8px 20px rgba(27,42,51,.12)}
+body.tema-contabil .barra .bp{color:var(--apoio)}
+body.tema-contabil .barra .bp b{font-family:var(--mono);font-weight:600;color:var(--verde)}
+body.tema-contabil .rodape{--cream:#F3EEE1;--muted:#C9D6C4;background:var(--verded);color:#F3EEE1}
+body.tema-contabil .rodape a{color:#F3EEE1}
+body.tema-contabil .rodape .logo{color:#F3EEE1}body.tema-contabil .rodape .logo b span{color:#E7C873}body.tema-contabil .rodape .logo small{color:#C9D6C4}
+body.tema-contabil .garantia,body.tema-contabil .passe-preco,body.tema-contabil .preco{--cream:#1B2A33;--muted:#5D6A72}
+
+/* quadros da página (razonete e Como a FGV cobra) */
+.razonete{display:grid;grid-template-columns:1fr 1fr;border-top:4px solid var(--verde);margin:22px 0;background:var(--quadro);max-width:640px}
+.razonete>div{padding:14px 16px}
+.razonete>div:first-child{border-right:4px solid var(--verde)}
+.razonete h3{font-family:var(--mono);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;margin:0 0 8px;color:var(--apoio);font-weight:600}
+.razonete ul{list-style:none;margin:0;padding:0;font-family:var(--mono);font-size:.95rem}
+.razonete li{padding:3px 0;border-bottom:1px solid var(--pauta)}
+.razonete .verm{color:var(--verm);font-weight:600}
+.quadro-fgv{border-left:5px solid var(--verm);background:var(--fgv);padding:14px 18px;margin:22px 0}
+.quadro-fgv b.rot{display:block;font-family:var(--mono);font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--verm);margin-bottom:6px}
+body.tema-contabil table.prova td.barra-peso{width:30%}
+body.tema-contabil .peso{display:block;height:10px;background:var(--verde);min-width:2px}
+
+/* guia */
+body.tema-contabil .guia .texto,body.tema-contabil main.guia{color:var(--tinta)}
+body.tema-contabil .guia blockquote{border-left:5px solid var(--verm);background:var(--fgv);margin:20px 0;padding:12px 18px}
+body.tema-contabil .guia a{color:var(--verde)}
+body.tema-contabil .guia .guia-data,body.tema-contabil .guia .guia-trilha{font-family:var(--mono);font-size:.8rem;color:var(--apoio)}
+body.tema-contabil .guia div.guia-curso{background:var(--verde);border:1px solid var(--verded);border-top:3px solid var(--verm);border-radius:0;color:#F3EEE1}
+body.tema-contabil .guia div.guia-curso p{color:#F3EEE1}
+body.tema-contabil .guia div.guia-curso strong,body.tema-contabil .guia div.guia-curso b{color:#F3EEE1}
+body.tema-contabil .guia .pedido{background:var(--quadro);border:1px solid var(--verde);border-radius:0;color:var(--tinta)}
+body.tema-contabil .guia .pedido h3{color:var(--verde)}body.tema-contabil .guia .pedido p{color:var(--tinta)}
+@media(max-width:899px){.h-resto .aviso-ind{order:6}}
+@media(max-width:560px){.razonete{grid-template-columns:1fr}.razonete>div:first-child{border-right:0;border-bottom:4px solid var(--verde)}body.tema-contabil .hero::before{left:6px}}

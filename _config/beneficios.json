@@ -791,6 +791,12 @@
   {"item": "Navegação clicável: do sumário", "img": "assets/img/enem-2027/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "Revisão Expressa", "img": "assets/img/enem-2027/b-revisao", "alt": "Página da Revisão Expressa: o que se confunde, revisão relâmpago e teste de memória do capítulo 1"}
  ],
+ "cfc-suficiencia": [
+  {"item": "120 capítulos", "img": "assets/img/cfc-suficiencia/abertura-estrutura", "alt": "Abertura do capítulo 3, Estrutura Conceitual, no primeiro módulo de matéria"},
+  {"item": "Exemplos resolvidos", "img": "assets/img/cfc-suficiencia/conta", "alt": "Quadro de natureza dos saldos e exemplo resolvido do capítulo 18"},
+  {"item": "Peso real", "img": "assets/img/cfc-suficiencia/pesos", "alt": "Tabela do peso real de cada área nas provas da FGV, capítulo 1"},
+  {"item": "Navegação clicável", "img": "assets/img/cfc-suficiencia/b-sumario", "alt": "Sumário geral clicável da apostila"}
+ ],
  "oab-1-fase": [
   {"item": "165 capítulos", "img": "assets/img/oab-1-fase/abertura-etica", "alt": "Abertura do módulo 1, Ética Profissional e Filosofia do Direito"},
   {"item": "527 casos resolvidos", "img": "assets/img/oab-1-fase/caso", "alt": "Casos resolvidos no papel do advogado, capítulo 4"},

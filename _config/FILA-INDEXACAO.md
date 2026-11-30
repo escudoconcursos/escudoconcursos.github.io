@@ -8,16 +8,9 @@ Quem cria página nova no site (guia, curso, post importante) acrescenta o ender
 <!-- 23/11/2026: páginas JÁ indexadas cujo título e descrição foram reescritos para subir o CTR (estavam com prazo vencido ou sem a data da prova). Pedir MESMO estando no Google, até 3 por dia, antes da fila; depois do pedido, tirar daqui. -->
 
 <!-- 28/11/2026: guias com muita impressão e CTR baixo (Search Console 19 a 25/11) ganharam título com "Guarda Municipal" e outras palavras da busca. Com "Na fila" vazia, pode usar até 7 pedidos do dia aqui. -->
-- https://escudoconcursos.com.br/concurso-gcm-angra-dos-reis/
-- https://escudoconcursos.com.br/concurso-gcm-salvador/
-- https://escudoconcursos.com.br/concurso-pc-mg/
-- https://escudoconcursos.com.br/concurso-gm-campinas/
-- https://escudoconcursos.com.br/concurso-cfo-pmmg/
-- https://escudoconcursos.com.br/concurso-gcm-santana/
-- https://escudoconcursos.com.br/concurso-banestes/
 
 ## Na fila
-
+- 30/11/2026: https://escudoconcursos.com.br/cfc-suficiencia/ (curso, só depois do push com os checkouts reais) , /concurso-cfc-exame-suficiencia/ (guia) , /contabilidade-cfc/ (área)
 
 ## Pedidos feitos
 
@@ -31,6 +24,9 @@ Quem cria página nova no site (guia, curso, post importante) acrescenta o ender
 - 25/11/2026 (rodada das 13h27): /concurso-ufba-assistente-administracao/ (reindexar) , /concurso-semusa-porto-velho/ (reindexar) , /noticias/dpepb-inscricoes-ate-13-11/ (reindexar) , /ppms-policial-penal-2026/ (fila) , /concursos-mato-grosso-do-sul/ (fila) , /concurso-pm-ba/ (fila) , /concurso-pm-sc/ (fila) , /concursos-rondonia/ (detectada) , /guarda-municipal/ (detectada). As 3 de reindexar estavam no Google; as 4 da fila e as 2 detectadas, "O URL não está no Google". Parou em 9 por falta de candidato, sem aviso de cota excedida: os relatórios Detectada (28) e Rastreada (12) ainda são de 15/11 e todo o resto já foi pedido nos últimos 14 dias ou já está no Google (inspecionadas sem pedido: /concursos-parana/ e /concursos-mato-grosso/ e os posts /noticias/policial-penal-pe-conhecimentos-especificos-o-que-estudar/ , /noticias/banestes-tecnico-bancario-conhecimentos-bancarios-o-que-estudar/ , /noticias/pm-sp-soldado-rotina-de-estudos-para-quem-trabalha/). A seção Reindexar ficou vazia.
 - 26/11/2026 (rodada das 12h55): /professor-fisica-seduc-sp-2026/ (rastreada) , /professor-lingua-portuguesa-seduc-sp-2026/ (rastreada). Reindexar e Na fila estavam vazias. Relatório atualizado: Detectada 7 (todas /afiliados/, /amostra/ ou pedidas em 25/11) e Rastreada 23. O 3º pedido (/professor-ciencias-seduc-sp-2026/, "O URL não está no Google") deu "A cota foi excedida": provavelmente os 9 pedidos de 25/11 às 13h27 ainda contavam (janela de 24 h). Os 9 candidatos restantes da Rastreada foram para "Na fila". Próxima rodada de preferência depois das 13h30.
 - 27/11/2026 (rodada das 12h55): /professor-ciencias-seduc-sp-2026/ (fila) , /professor-seduc-sp-2026/ (fila) , /professor-ingles-seduc-sp-2026/ (fila) , /professor-seduc-ma-2026/ (fila) , /gm-maraba-2026/ (fila) , /pmerj-cfo-2027/ (fila) , /cbmerj-cadete-2027/ (fila). Reindexar estava vazia. As 7 deram "O URL não está no Google" e "Indexação solicitada" sem erro. Parou em 7 por falta de candidato, sem aviso de cota excedida: relatório igual ao de 26/11 (Detectada 7, todas /afiliados/, /amostra/ ou pedidas em 25/11; Rastreada 23, todas pedidas nos últimos 14 dias, já indexadas, variantes com ?src= ou /assets/amostras/). /assistente-administrativo-contagem-2026/ (Rastreada) foi inspecionada e já está no Google.
+- 28/11/2026 (rodada das 11h10): /concurso-gcm-angra-dos-reis/ (reindexar) , /concurso-gcm-salvador/ (reindexar) , /concurso-pc-mg/ (reindexar). As 3 estavam no Google e deram "Indexação solicitada". O 4º (/concurso-gm-campinas/, também no Google) deu "A cota foi excedida": os 7 pedidos de 27/11 às 12h55 ainda contavam (janela de 24 h, 7 + 3 = 10). Campinas, CFO PMMG, Santana e Banestes continuam em Reindexar. Na fila estava vazia; relatórios Detectada/Rastreada não foram abertos. Próxima rodada de preferência depois das 13h.
+- 29/11/2026 (rodada das 09h15): /concurso-gm-campinas/ (reindexar) , /concurso-cfo-pmmg/ (reindexar) , /concurso-gcm-santana/ (reindexar) , /concurso-banestes/ (reindexar). As 4 estavam no Google e deram "Indexação solicitada" sem erro. Na fila estava vazia. Parou em 4 por falta de candidato, sem aviso de cota excedida: o relatório de páginas continua o de 22/11 (Detectada 7, todas /afiliados/, /amostra/ ou pedidas em 25/11; Rastreada 23, todas pedidas nos últimos 14 dias, já indexadas ou variantes com ?src= e /assets/amostras/). A seção Reindexar ficou vazia.
+- 30/11/2026 (rodada das 13h22): nenhum pedido. O Chrome estava aberto (26 processos), mas a extensão Claude in Chrome não conectou (5 tentativas em 2 minutos, nenhum navegador ligado à conta). Reindexar e Na fila estavam vazias; os relatórios Detectada/Rastreada não puderam ser abertos. Para a próxima rodada funcionar, clicar no ícone do Claude no Chrome e entrar de novo com a mesma conta do app.
 
 ## Já estavam no Google (sem pedido)
 
@@ -39,3 +35,5 @@ Quem cria página nova no site (guia, curso, post importante) acrescenta o ender
 - 25/11/2026: nenhum da fila (as 4 estavam fora do Google). Dos relatórios, já indexadas e sem pedido: /concursos-parana/ , /concursos-mato-grosso/ , /noticias/policial-penal-pe-conhecimentos-especificos-o-que-estudar/ , /noticias/banestes-tecnico-bancario-conhecimentos-bancarios-o-que-estudar/ , /noticias/pm-sp-soldado-rotina-de-estudos-para-quem-trabalha/
 - 26/11/2026: nenhum (fila vazia; as 3 inspecionadas da Rastreada estavam fora do Google)
 - 27/11/2026: /noticias/gm-campinas-inscricoes-abrem-25-11/ (fila) , /noticias/curitiba-agente-cronograma-3-semanas/ (fila). Da Rastreada, já indexada e sem pedido: /assistente-administrativo-contagem-2026/
+- 28/11/2026: nenhum (fila vazia)
+- 29/11/2026: nenhum (fila vazia)

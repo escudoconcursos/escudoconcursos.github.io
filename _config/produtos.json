@@ -8,7 +8,8 @@
     "tribunais": "Tribunais",
     "fiscal": "Fiscal",
     "bancaria": "Bancária",
-    "oab": "OAB"
+    "oab": "OAB",
+    "contabilidade": "Contabilidade"
   },
   "produtos": [
     {
@@ -582,6 +583,24 @@
       "prova": "2027-11-07",
       "prova_provavel": true,
       "link": "enem-2027/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "cfc-suficiencia",
+      "atalho": "cfc",
+      "carreira": "contabilidade",
+      "tema_visual": "contabil",
+      "tema": "tema-razao",
+      "tag": "CFC 2027 · Exame de Suficiência · FGV",
+      "titulo": "Exame de Suficiência do CFC: curso completo em PDF",
+      "itens": [
+        "120 capítulos e 799 questões inéditas no estilo FGV",
+        "Normas em vigor em 01/01/2027, como a NBC TG 51"
+      ],
+      "imagem": "assets/img/produto-cfc-suficiencia.webp",
+      "alt": "Curso em PDF ESCUDO: Exame de Suficiência do CFC, 120 capítulos e 799 questões inéditas no estilo FGV, no visual Livro-razão",
+      "preco": 59.9,
+      "link": "cfc-suficiencia/",
       "botao": "Ver o curso"
     },
     {
