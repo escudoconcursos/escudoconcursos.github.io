@@ -49,6 +49,7 @@
     "ifg-assistente-administracao-2026": {"sigla": "IFG", "cargo": "Assistente em Administração", "uf": "GO"},
     "trt4-tecnico-administrativo-2026": {"sigla": "TRT-4", "cargo": "Técnico Judiciário Área Administrativa", "uf": "RS"},
     "inss-tecnico-seguro-social-2026": {"sigla": "INSS", "cargo": "Técnico do Seguro Social", "uf": "BR"},
+    "tecnico-banco-central-2027": {"sigla": "Banco Central", "cargo": "Técnico", "uf": "BR", "ano": "2027"},
     "policial-penal-pr-2026": {"sigla": "Polícia Penal PR", "cargo": "Policial Penal", "uf": "PR"},
     "policial-penal-pe-2026": {"sigla": "Polícia Penal PE", "cargo": "Policial Penal", "uf": "PE"},
     "pmerj-soldado-2026": {"sigla": "PMERJ", "cargo": "Soldado PM", "uf": "RJ"},

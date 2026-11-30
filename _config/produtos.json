@@ -519,6 +519,29 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "tecnico-banco-central-2027",
+      "atalho": "bacen",
+      "carreira": "bancaria",
+      "tema": "tema-verdete",
+      "tag": "Banco Central 2027 · Pré-edital",
+      "titulo": "Técnico do Banco Central",
+      "itens": [
+        "140 capítulos e 1.088 questões comentadas de A a E",
+        "2 simulados de 60 questões, pelo jeito da FGV"
+      ],
+      "imagem": "assets/img/produto-tecnico-banco-central-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Técnico do Banco Central, pré-edital 2027, 140 capítulos e 1.088 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "BACEN37",
+        "preco": 37,
+        "ate": "2026-12-31"
+      },
+      "prova": "2099-12-31",
+      "link": "tecnico-banco-central-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "inss-tecnico-seguro-social-2026",
       "atalho": "inss",
       "carreira": "administrativo",
