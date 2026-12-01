@@ -28,9 +28,9 @@
       "alt": "Curso em PDF ESCUDO: Soldado da PM de Pernambuco, PMPE 2026, 116 capítulos e 550 questões comentadas",
       "preco": 47,
       "cupom": {
-        "codigo": "PMPE37",
+        "codigo": "PMPE37DEZ",
         "preco": 37,
-        "ate": "2026-11-05"
+        "ate": "2026-12-31"
       },
       "inscricoes_ate": "2026-11-23",
       "prova": "2027-02-21",
@@ -53,9 +53,9 @@
       "alt": "Curso em PDF ESCUDO: Guarda Municipal de São Gonçalo, GM São Gonçalo 2026, 131 capítulos e 650 questões comentadas",
       "preco": 47,
       "cupom": {
-        "codigo": "GMSG37",
+        "codigo": "GMSG37DEZ",
         "preco": 37,
-        "ate": "2026-11-18"
+        "ate": "2026-12-31"
       },
       "inscricoes_ate": "2026-11-18",
       "prova": "2027-01-24",
@@ -708,9 +708,9 @@
       "alt": "Curso em PDF ESCUDO: Técnico da Defensoria, DPE-PB 2026, 133 capítulos e 660 questões comentadas",
       "preco": 47,
       "cupom": {
-        "codigo": "DPEPB37",
+        "codigo": "DPEPB37DEZ",
         "preco": 37,
-        "ate": "2026-11-13"
+        "ate": "2026-12-31"
       },
       "inscricoes_ate": "2026-11-13",
       "prova": "2027-02-28",
