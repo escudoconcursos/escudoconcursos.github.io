@@ -42,6 +42,7 @@ RECRUTAMENTO = {
     "enem-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/0967E108677899",
     "trt4-tecnico-administrativo-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/3200T108492545",
     "inss-tecnico-seguro-social-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/3152I108597460",
+    "tecnico-banco-central-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/7728T108739006",
     "investigador-policia-civil-mg-pcmg-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/2102P108238085",
     "gm-recife-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/4551G108328444",
     "soldado-pmpr-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/9752P108251402",
