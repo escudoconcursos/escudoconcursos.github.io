@@ -117,6 +117,12 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "gcm-parnaiba-2027": [
+  {"item": "148 capítulos", "img": "assets/img/gcm-parnaiba/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "Legislação de Trânsito em 28 capítulos", "img": "assets/img/gcm-parnaiba/b-transito", "alt": "Sumário da disciplina Legislação de Trânsito"},
+  {"item": "Parnaíba em 7 capítulos", "img": "assets/img/gcm-parnaiba/b-parnaiba", "alt": "Sumário de Conhecimentos Regionais de Parnaíba"},
+  {"item": "Mapa de cada capítulo", "img": "assets/img/gcm-parnaiba/mapa-art24", "alt": "Primeira página do capítulo 76, com o mapa do capítulo"}
+ ],
  "gm-pedra-branca-do-amapari-2026": [
   {"item": "123 capítulos", "img": "assets/img/pedra-branca/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "Pedra Branca do Amapari em 3 capítulos", "img": "assets/img/pedra-branca/abertura-pedra-branca", "alt": "Abertura da disciplina Conhecimentos Gerais, com Pedra Branca do Amapari"},

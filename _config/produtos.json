@@ -1068,6 +1068,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "gcm-parnaiba-2027",
+      "atalho": "parnaiba",
+      "carreira": "policial",
+      "tema": "tema-fucsia",
+      "tag": "GCM Parnaíba/PI 2027 · IGEDUC",
+      "titulo": "Guarda Civil Municipal de Parnaíba/PI",
+      "itens": [
+        "148 capítulos e 735 questões comentadas de A a E",
+        "Trânsito em 28 capítulos, Lei Orgânica e Lei 1.989/2003"
+      ],
+      "imagem": "assets/img/produto-gcm-parnaiba-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Guarda Civil Municipal de Parnaíba/PI, GCM Parnaíba 2027, 148 capítulos e 735 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "PARNAIBA37",
+        "preco": 37,
+        "ate": "2026-12-31"
+      },
+      "inscricoes_ate": "2027-03-01",
+      "prova": "2027-04-11",
+      "link": "gcm-parnaiba-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "gm-pedra-branca-do-amapari-2026",
       "atalho": "pedra-branca",
       "carreira": "policial",

@@ -526,6 +526,8 @@ a.chip{text-decoration:none}
 .tema-piscina{--c:#18F2E7; --cb:#A0FAF5; --cd:#0E8A84; --cbtn1:#A0FAF5; --cbtn2:#18F2E7; --cbtn-txt:#0B1A33}
 /* verdete, Técnico do Banco Central 2026 (30/11/2026): verde-água suave (contraste ok sobre o navy), botao com texto navy */
 .tema-verdete{--c:#74B2A8; --cb:#A9D6CE; --cd:#437F75; --cbtn1:#A9D6CE; --cbtn2:#74B2A8; --cbtn-txt:#0B1A33}
+/* fucsia, GCM Parnaíba/PI 2027 (02/12/2026): rosa vivo, botao com texto navy */
+.tema-fucsia{--c:#F23DC5; --cb:#F8A0E2; --cd:#9E1B80; --cbtn1:#F8A0E2; --cbtn2:#F23DC5; --cbtn-txt:#0B1A33}
 /* carmim, OAB 1ª fase 48º Exame (28/11/2026): vermelho da carteira (7,7:1 com texto branco no botão); a clara #E8A1AA dá 9:1 sobre o navy */
 .tema-carmim{--c:#A6192E; --cb:#E8A1AA; --cd:#6E0F1D; --cbtn1:#A6192E; --cbtn2:#6E0F1D; --cbtn-txt:#fff}
 /* inss, INSS Técnico do Seguro Social 2026 (21/11/2026): azul da logo do INSS (#007AC2, 4,6:1 com texto branco); a clara #6FC0EE dá 8,6:1 sobre o navy; verde #009A66 só na régua (--acce) */
