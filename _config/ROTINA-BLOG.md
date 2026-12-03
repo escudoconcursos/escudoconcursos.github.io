@@ -80,7 +80,7 @@ A faixa "Inscrições terminando" da home (vitrine.py, DESTAQUE_PRAZOS) já most
 ## Calendário "quando sai" (28/11/2026, pedido do Mateus)
 Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de "resultado da isenção" (PC-PE: 2.114 impressões e 29 cliques em 7 dias; Policial Penal PE: 1.340 e 23). A busca é "quando sai o resultado", "local de prova", "gabarito". Regra: 2 ou 3 dias antes de cada etapa abaixo, publicar um post "<Concurso>: <etapa> sai em dd/mm, veja como consultar" (tipo noticia, guia do concurso, `valido_ate` = dia da etapa) e, no dia da etapa ou no seguinte, reescrever o MESMO post com o resultado (regra "Post de prazo não morre no prazo"). Data sempre conferida no edital ou retificação salvos em `escudo-dados/fontes/`; se o edital não trouxer a data, o post não sai. Entra na frente do "o que estudar" genérico e respeita o limite de 2 posts por dia. Riscar a linha usada.
 - 30/11: PM-SC Soldado, locais de prova em 02/12.
-- 03/12: GM Campinas, resultado da isenção (pedido de 25/11 a 02/12; data do resultado no edital da Vunesp).
+- ~~03/12: GM Campinas, resultado da isenção~~ (feito 03/12: resultado em 16/12; reescrever o post em 16 ou 17/12 com o resultado).
 - 05/12: DPE-AM Assistente, resultado da isenção em 10/12 (após recursos 18/12).
 - 09/12: DPE-PB Técnico, convocação com os locais de prova em 11/12.
 - 11/12: SEMUSA Porto Velho, prova e gabarito preliminar em 13/12.
