@@ -536,6 +536,7 @@ a.chip{text-decoration:none}
 .tema-carmim{--c:#A6192E; --cb:#E8A1AA; --cd:#6E0F1D; --cbtn1:#A6192E; --cbtn2:#6E0F1D; --cbtn-txt:#fff}
 /* inss, INSS Técnico do Seguro Social 2026 (21/11/2026): azul da logo do INSS (#007AC2, 4,6:1 com texto branco); a clara #6FC0EE dá 8,6:1 sobre o navy; verde #009A66 só na régua (--acce) */
 .tema-inss{--c:#007AC2; --cb:#6FC0EE; --cd:#005197; --cbtn1:#007AC2; --cbtn2:#005197; --cbtn-txt:#fff; --acce:#009A66}
+.tema-ferrugem{--c:#B7410E; --cb:#F09A72; --cd:#7C2B07; --cbtn1:#F09A72; --cbtn2:#B7410E; --cbtn-txt:#0B1A33}
 /* link do guia no fim da resposta rápida das páginas de curso (21/11/2026) */
 .rapida-guia{margin:14px 0 0;font-weight:600}
 .rapida-guia a{color:inherit;text-decoration:underline;text-underline-offset:3px}

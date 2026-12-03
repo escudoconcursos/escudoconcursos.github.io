@@ -1068,6 +1068,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "aged-ma-auxiliar-fiscalizacao-2027",
+      "atalho": "aged",
+      "carreira": "administrativo",
+      "tema": "tema-ferrugem",
+      "tag": "AGED-MA 2027 · FCC",
+      "titulo": "Auxiliar de Fiscalização Agropecuária da AGED-MA",
+      "itens": [
+        "125 capítulos e questões comentadas de A a E",
+        "Defesa agropecuária: GTA, e-GTS e PTV, e a Lei 6.107/1994"
+      ],
+      "imagem": "assets/img/produto-aged-ma-auxiliar-fiscalizacao-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Auxiliar de Fiscalização Agropecuária, AGED-MA 2027, 125 capítulos e questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "AGED37",
+        "preco": 37,
+        "ate": "2027-02-04"
+      },
+      "inscricoes_ate": "2027-02-04",
+      "prova": "2027-04-11",
+      "link": "aged-ma-auxiliar-fiscalizacao-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "gcm-parnaiba-2027",
       "atalho": "parnaiba",
       "carreira": "policial",
