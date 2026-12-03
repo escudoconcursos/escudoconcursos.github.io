@@ -1,32 +1,36 @@
 ---
 slug: gm-campinas-inscricoes-abrem-25-11
 tipo: noticia
-titulo_seo: "GM Campinas: inscrições e isenção abrem 25/11 às 10h"
-descricao: "Inscrições da Guarda Municipal de Campinas abrem quarta, 25/11, às 10h, no site da Vunesp. Isenção até 02/12, inscrições até 08/01/2027 e taxa de R$ 67,90."
-h1: "GM Campinas: inscrições e pedido de isenção abrem quarta, 25/11, às 10h"
+titulo_seo: "GM Campinas: resultado da isenção sai 16/12, às 10h"
+descricao: "Resultado da isenção da taxa da Guarda Municipal de Campinas sai em 16/12, às 10h, no site da Vunesp. Recurso em 17 e 18/12 e boleto de R$ 67,90 até 11/01/2027."
+h1: "GM Campinas: resultado da isenção da taxa sai em 16/12, às 10h; veja como consultar"
 publicado: 2026-11-24
-atualizado_em: 2026-11-24
+atualizado_em: 2026-12-03
 curso_id: gm-campinas-2026
 guia: concurso-gm-campinas
-capa_titulo: "GM Campinas: inscrições abrem"
-capa_destaque: "25/11"
-valido_ate: 2026-12-02
-resumo: [["Órgão", "Prefeitura de Campinas/SP, Guarda Municipal 3ª Classe"], ["Banca", "Fundação Vunesp (Edital nº 02/2026)"], ["Vagas e salário", "100 vagas, vencimento-base de R$ 3.796,61"], ["Pedido de isenção", "10h de 25/11 até 23h59 de 02/12/2026"], ["Inscrições", "10h de 25/11/2026 até 23h59 de 08/01/2027; taxa de R$ 67,90 paga até 11/01/2027"], ["Prova objetiva", "21/03/2027, à tarde (prevista)"]]
+capa_titulo: "GM Campinas: resultado da isenção"
+capa_destaque: "16/12"
+valido_ate: 2026-12-16
+calculado: ["03/12/2026"]
+resumo: [["Órgão", "Prefeitura de Campinas/SP, Guarda Municipal 3ª Classe"], ["Banca", "Fundação Vunesp (Edital nº 02/2026)"], ["Vagas e salário", "100 vagas, vencimento-base de R$ 3.796,61"], ["Resultado da isenção", "a partir das 10h de 16/12/2026, na Área do Candidato da Vunesp"], ["Recurso contra o indeferimento", "17 e 18/12/2026; resposta às 10h de 04/01/2027 (prevista)"], ["Inscrições", "até 23h59 de 08/01/2027; taxa de R$ 67,90 paga até 11/01/2027"], ["Prova objetiva", "21/03/2027, à tarde (prevista)"]]
 fontes: [{"nome": "Edital nº 02/2026 da Prefeitura Municipal de Campinas, Concurso Público Guarda Municipal (Vunesp), Diário Oficial do Município de Campinas de 11/11/2026, capítulos IV e V e Anexo VIII", "url": "https://data.queridodiario.ok.org.br/3509502/2026-11-11/bf2008c08fce4922a3b46754671fa0b9c77be52f.pdf"}]
 ---
 
-As inscrições para o concurso da **Guarda Municipal de Campinas** abrem nesta **quarta-feira, 25/11/2026, às 10h**, na página da Vunesp para o concurso (www.vunesp.com.br/PCAM2602). No mesmo horário começa o **pedido de isenção da taxa**, que só vai até as **23h59 de 02/12/2026**. Quem não pede isenção tem até as 23h59 de **08/01/2027** para se inscrever e paga **R$ 67,90** até 11/01/2027. São **100 vagas** para Guarda Municipal 3ª Classe, com vencimento-base de **R$ 3.796,61**.
+Atualização em 03/12/2026: o prazo para pedir isenção terminou às 23h59 de 02/12. Este texto passou a tratar do resultado e do que fazer depois dele.
 
-## Quem pode pedir isenção da taxa?
+O resultado dos pedidos de **isenção da taxa** do concurso da **Guarda Municipal de Campinas** sai em **16/12/2026, a partir das 10h**, só no site da Vunesp (www.vunesp.com.br/PCAM2602), na Área do Candidato, no link "Editais e Documentos". Quem tiver o pedido negado pode recorrer em **17 e 18/12/2026** e, se o recurso não der certo, ainda se inscreve pagando **R$ 67,90** até **11/01/2027**. As inscrições seguem abertas até as 23h59 de **08/01/2027** para as **100 vagas** de Guarda Municipal 3ª Classe, com vencimento-base de **R$ 3.796,61**.
 
-O Capítulo V do Edital nº 02/2026 aceita só dois casos, e nos dois a isenção é total:
+## Como consultar o resultado da isenção?
 
-| Situação | Como comprovar |
+O item 5.3 do Edital nº 02/2026 manda o candidato conferir a situação do pedido pela internet, sem publicação de lista no Diário Oficial do Município:
+
+| Passo | O que fazer |
 |---|---|
-| Família de baixa renda inscrita no CadÚnico (Lei Complementar Municipal nº 576/2026) | Informar o NIS no requerimento; a Vunesp confere com o órgão gestor do CadÚnico |
-| Doador de medula óssea cadastrado no REDOME (Lei Municipal nº 15.792/2019) | Enviar o comprovante do cadastro pela Área do Candidato, em "Envio de Documentos" |
+| 1 | A partir das 10h de 16/12/2026, abrir www.vunesp.com.br/PCAM2602 |
+| 2 | Entrar na Área do Candidato com o CPF ou o e-mail e a senha criados na inscrição |
+| 3 | Abrir o link "Editais e Documentos" e ver se o pedido foi deferido ou indeferido |
 
-O documento do REDOME vai digitalizado, com até 2 MB por arquivo, em PDF, PNG, JPG ou JPEG. Documento ilegível ou rasurado não é avaliado, e o pedido cai. O comprovante do requerimento precisa ser impresso até as 23h59 de 02/12. Depois desse horário, o requerimento de isenção sai do ar.
+Quem pediu pelo CadÚnico teve o NIS conferido pela Vunesp com o órgão gestor do cadastro. Quem pediu como doador de medula óssea do REDOME teve o comprovante enviado avaliado: documento ilegível ou rasurado derruba o pedido.
 
 ## E se a isenção for negada?
 
@@ -51,15 +55,15 @@ As 100 vagas se dividem em 50 de ampla concorrência, 15 para mulheres, 25 para 
 
 ## O que estudar a partir de agora?
 
-A prova objetiva está prevista para **21/03/2027**, à tarde, com 50 questões e mínimo de 25 acertos. São **30 questões de Conhecimentos Específicos**: leis recortadas artigo por artigo (Estatuto das Guardas, ECA, Código Penal, CPP, Lei Maria da Penha, Abuso de Autoridade e outras) e um bloco sobre Campinas, com zonas, distritos, a Região Metropolitana e os próprios públicos da cidade. Quem se inscreve agora tem quase quatro meses: dá para fechar as leis com calma e ainda começar o treino físico, porque o TAF vem em junho de 2027 e é o primeiro critério de desempate. O programa completo, matéria por matéria, está no [guia do concurso GM Campinas](../../concurso-gm-campinas/).
+A prova objetiva está prevista para **21/03/2027**, à tarde, com 50 questões e mínimo de 25 acertos. São **30 questões de Conhecimentos Específicos**: leis recortadas artigo por artigo (Estatuto das Guardas, ECA, Código Penal, CPP, Lei Maria da Penha, Abuso de Autoridade e outras) e um bloco sobre Campinas, com zonas, distritos, a Região Metropolitana e os próprios públicos da cidade. Do resultado da isenção até a prova são pouco mais de três meses: dá para fechar as leis com calma e ainda começar o treino físico, porque o TAF vem em junho de 2027 e é o primeiro critério de desempate. O programa completo, matéria por matéria, está no [guia do concurso GM Campinas](../../concurso-gm-campinas/).
 
 ## Perguntas frequentes
 
-### Quando abrem as inscrições da Guarda Municipal de Campinas?
-Na quarta-feira, 25/11/2026, às 10h, no site da Vunesp, e vão até as 23h59 de 08/01/2027.
+### Quando sai o resultado da isenção da GM Campinas?
+Em 16/12/2026, a partir das 10h, na Área do Candidato do site da Vunesp, no link "Editais e Documentos".
 
-### Até quando posso pedir isenção da taxa da GM Campinas?
-Até as 23h59 de 02/12/2026. Só têm direito os inscritos no CadÚnico de família de baixa renda e os doadores de medula óssea cadastrados no REDOME.
+### Tive a isenção negada. Perdi a inscrição?
+Não. Dá para recorrer em 17 e 18/12/2026 e, se o recurso também for negado, imprimir o boleto na Área do Candidato e pagar R$ 67,90 até 11/01/2027.
 
-### Qual é o valor da inscrição?
-R$ 67,90, pago por boleto até 11/01/2027.
+### Ainda dá para pedir isenção?
+Não. O requerimento saiu do ar às 23h59 de 02/12/2026. Quem não pediu se inscreve até 08/01/2027 e paga a taxa normalmente.
