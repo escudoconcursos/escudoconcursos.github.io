@@ -14,6 +14,8 @@
     "gm-balneario-camboriu-2026": {"sigla": "GM Balneário Camboriú", "cargo": "Guarda Municipal", "uf": "SC"},
     "gm-maraba-2026": {"sigla": "GCM Marabá", "cargo": "Guarda Municipal", "uf": "PA"},
     "gm-pedra-branca-do-amapari-2026": {"sigla": "GM Pedra Branca", "cargo": "Guarda Municipal", "uf": "AP"},
+    "detranma-assistente-2027": {"sigla": "DETRAN/MA", "cargo": "Assistente de Trânsito", "uf": "MA", "ano": "2027"},
+    "detranma-analista-2027": {"sigla": "DETRAN/MA", "cargo": "Analista de Trânsito", "uf": "MA", "ano": "2027"},
     "gcm-parnaiba-2027": {"sigla": "GCM Parnaíba", "cargo": "Guarda Civil Municipal", "uf": "PI", "ano": "2027"},
     "professor-seduc-sp-2026": {"sigla": "SEDUC/SP", "cargo": "Professor", "uf": "SP"},
     "professor-matematica-seduc-sp-2026": {"sigla": "SEDUC/SP", "cargo": "Professor de Matemática", "uf": "SP"},

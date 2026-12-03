@@ -10,7 +10,6 @@ Quem cria página nova no site (guia, curso, post importante) acrescenta o ender
 <!-- 28/11/2026: guias com muita impressão e CTR baixo (Search Console 19 a 25/11) ganharam título com "Guarda Municipal" e outras palavras da busca. Com "Na fila" vazia, pode usar até 7 pedidos do dia aqui. -->
 
 ## Na fila
-- 30/11/2026: https://escudoconcursos.com.br/cfc-suficiencia/ (curso, só depois do push com os checkouts reais) , /concurso-cfc-exame-suficiencia/ (guia) , /contabilidade-cfc/ (área)
 
 ## Pedidos feitos
 
@@ -27,6 +26,8 @@ Quem cria página nova no site (guia, curso, post importante) acrescenta o ender
 - 28/11/2026 (rodada das 11h10): /concurso-gcm-angra-dos-reis/ (reindexar) , /concurso-gcm-salvador/ (reindexar) , /concurso-pc-mg/ (reindexar). As 3 estavam no Google e deram "Indexação solicitada". O 4º (/concurso-gm-campinas/, também no Google) deu "A cota foi excedida": os 7 pedidos de 27/11 às 12h55 ainda contavam (janela de 24 h, 7 + 3 = 10). Campinas, CFO PMMG, Santana e Banestes continuam em Reindexar. Na fila estava vazia; relatórios Detectada/Rastreada não foram abertos. Próxima rodada de preferência depois das 13h.
 - 29/11/2026 (rodada das 09h15): /concurso-gm-campinas/ (reindexar) , /concurso-cfo-pmmg/ (reindexar) , /concurso-gcm-santana/ (reindexar) , /concurso-banestes/ (reindexar). As 4 estavam no Google e deram "Indexação solicitada" sem erro. Na fila estava vazia. Parou em 4 por falta de candidato, sem aviso de cota excedida: o relatório de páginas continua o de 22/11 (Detectada 7, todas /afiliados/, /amostra/ ou pedidas em 25/11; Rastreada 23, todas pedidas nos últimos 14 dias, já indexadas ou variantes com ?src= e /assets/amostras/). A seção Reindexar ficou vazia.
 - 30/11/2026 (rodada das 13h22): nenhum pedido. O Chrome estava aberto (26 processos), mas a extensão Claude in Chrome não conectou (5 tentativas em 2 minutos, nenhum navegador ligado à conta). Reindexar e Na fila estavam vazias; os relatórios Detectada/Rastreada não puderam ser abertos. Para a próxima rodada funcionar, clicar no ícone do Claude no Chrome e entrar de novo com a mesma conta do app.
+- 01/12/2026 (rodada das 13h20): /enem-2027/ (rastreada). "O URL não está no Google" e "Indexação solicitada" sem erro. Reindexar estava vazia; as 3 da fila (CFC: curso, guia e área) já estavam no Google. Relatório novo: Detectada 3 (/afiliados/ e 2 /amostra/) e Rastreada 7 (/enem-2027/, /ppms-policial-penal-2026/ pedida em 25/11, /assistente-administrativo-contagem-2026/ já indexada, 2 variantes ?src=, 1 /assets/amostras/ e /noticias/feed.xml). Parou em 1 por falta de candidato, sem aviso de cota excedida.
+- 02/12/2026 (rodada das 13h28): nenhum pedido, por falta de candidato. Reindexar e Na fila estavam vazias. Relatório igual ao de 01/12 (229 indexadas, 30 não indexadas): Detectada 3 (/afiliados/ , /gm-sao-goncalo-2026/amostra/ , /pcpe-agente-2026/amostra/) e Rastreada 7 (/enem-2027/ pedida em 01/12, /ppms-policial-penal-2026/ pedida em 25/11, /assistente-administrativo-contagem-2026/ já indexada, 2 variantes ?src=, 1 /assets/amostras/ e /noticias/feed.xml). Sem aviso de cota excedida.
 
 ## Já estavam no Google (sem pedido)
 
@@ -37,3 +38,5 @@ Quem cria página nova no site (guia, curso, post importante) acrescenta o ender
 - 27/11/2026: /noticias/gm-campinas-inscricoes-abrem-25-11/ (fila) , /noticias/curitiba-agente-cronograma-3-semanas/ (fila). Da Rastreada, já indexada e sem pedido: /assistente-administrativo-contagem-2026/
 - 28/11/2026: nenhum (fila vazia)
 - 29/11/2026: nenhum (fila vazia)
+- 01/12/2026: /cfc-suficiencia/ (fila) , /concurso-cfc-exame-suficiencia/ (fila) , /contabilidade-cfc/ (fila). Da Rastreada, já indexada e sem pedido: /assistente-administrativo-contagem-2026/
+- 02/12/2026: nenhum (fila vazia)

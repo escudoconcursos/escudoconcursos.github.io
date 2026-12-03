@@ -1092,6 +1092,54 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "detranma-analista-2027",
+      "atalho": "detranma-analista",
+      "carreira": "policial",
+      "tema": "tema-palha",
+      "tag": "DETRAN/MA 2027 · FCC",
+      "titulo": "Analista de Trânsito do DETRAN-MA",
+      "itens": [
+        "146 capítulos, 710 questões comentadas e 2 simulados com Redação",
+        "CTB, 18 resoluções do CONTRAN e a Redação eliminatória"
+      ],
+      "imagem": "assets/img/produto-detranma-analista-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Analista de Trânsito do DETRAN-MA, DETRAN-MA 2027, 146 capítulos e 710 questões comentadas",
+      "preco": 57,
+      "cupom": {
+        "codigo": "DETRANMAANA47",
+        "preco": 44.88,
+        "ate": "2026-12-31"
+      },
+      "inscricoes_ate": "2027-02-04",
+      "prova": "2027-04-11",
+      "link": "detranma-analista-2027/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "detranma-assistente-2027",
+      "atalho": "detranma-assistente",
+      "carreira": "policial",
+      "tema": "tema-hortensia",
+      "tag": "DETRAN/MA 2027 · FCC",
+      "titulo": "Assistente de Trânsito do DETRAN-MA",
+      "itens": [
+        "141 capítulos, 700 questões comentadas e 2 simulados",
+        "CTB completo, Trânsito em destaque e Geografia e História do Maranhão"
+      ],
+      "imagem": "assets/img/produto-detranma-assistente-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Assistente de Trânsito do DETRAN-MA, DETRAN-MA 2027, 141 capítulos e 700 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "DETRANMA37",
+        "preco": 37,
+        "ate": "2026-12-31"
+      },
+      "inscricoes_ate": "2027-02-04",
+      "prova": "2027-04-11",
+      "link": "detranma-assistente-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "gm-pedra-branca-do-amapari-2026",
       "atalho": "pedra-branca",
       "carreira": "policial",

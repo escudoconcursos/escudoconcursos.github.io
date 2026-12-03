@@ -123,6 +123,19 @@
   {"item": "Parnaíba em 7 capítulos", "img": "assets/img/gcm-parnaiba/b-parnaiba", "alt": "Sumário de Conhecimentos Regionais de Parnaíba"},
   {"item": "Mapa de cada capítulo", "img": "assets/img/gcm-parnaiba/mapa-art24", "alt": "Primeira página do capítulo 76, com o mapa do capítulo"}
  ],
+ "detranma-analista-2027": [
+  {"item": "146 capítulos", "img": "assets/img/detranma-analista/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "CTB e 18 resoluções do CONTRAN", "img": "assets/img/detranma-analista/b-contran", "alt": "Sumário da disciplina Resoluções do CONTRAN"},
+  {"item": "Redação eliminatória em 3 capítulos", "img": "assets/img/detranma-analista/b-redacao", "alt": "Sumário da disciplina Redação"},
+  {"item": "Mapa de cada capítulo", "img": "assets/img/detranma-analista/mapa-recursos", "alt": "Primeira página do capítulo 123, com o mapa do capítulo"}
+ ],
+ "detranma-assistente-2027": [
+  {"item": "141 capítulos", "img": "assets/img/detranma-assistente/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "CTB e Legislação de Trânsito em destaque", "img": "assets/img/detranma-assistente/b-transito", "alt": "Sumário da disciplina Legislação e Educação para o Trânsito"},
+  {"item": "Geografia e História do Maranhão", "img": "assets/img/detranma-assistente/b-maranhao", "alt": "Sumário da disciplina Geografia e História do Maranhão"},
+  {"item": "Mapa de cada capítulo", "img": "assets/img/detranma-assistente/mapa-infracoes", "alt": "Primeira página do capítulo 112, com o mapa do capítulo"},
+  {"item": "2 simulados de 50 questões", "img": "assets/img/detranma-assistente/b-simulado", "alt": "Primeira página do Simulado 1"}
+ ],
  "gm-pedra-branca-do-amapari-2026": [
   {"item": "123 capítulos", "img": "assets/img/pedra-branca/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "Pedra Branca do Amapari em 3 capítulos", "img": "assets/img/pedra-branca/abertura-pedra-branca", "alt": "Abertura da disciplina Conhecimentos Gerais, com Pedra Branca do Amapari"},
