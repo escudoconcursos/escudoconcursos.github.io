@@ -8,7 +8,7 @@ orgao: Tribunal de Justiça do Estado de São Paulo (TJSP)
 banca: Fundação Vunesp
 situacao: edital aberto
 data_prova: 2027-03-14
-atualizado_em: 2026-11-07
+atualizado_em: 2026-12-04
 fontes: ["Edital de Abertura nº 02/2026, assinado em 14/10/2026 (concurso Vunesp TJSP2607)"]
 ---
 
@@ -22,7 +22,7 @@ O Tribunal de Justiça de São Paulo abriu concurso para Escrevente Técnico Jud
 
 O Edital de Abertura nº 02/2026 foi assinado em São Paulo em 14/10/2026, e a Fundação Vunesp organiza o concurso, identificado como TJSP2607 no site da banca. O cargo é o de Escrevente Técnico Judiciário, de nível médio, e o certame abrange as circunscrições judiciárias da 2ª à 10ª RAJ. A Capital não entra neste edital.
 
-O mesmo período tem o concurso de Oficial de Justiça (TJSP2602), com as mesmas datas, mas com edital e programa próprios. Este guia trata só do Escrevente. A jornada é de 40 horas semanais, e a rotina do cargo é a do cartório judicial, em que o escrevente atua na tramitação de processos, nas comunicações dos atos e nos registros do processo eletrônico, temas que aparecem no programa de Direito e na legislação interna do Tribunal.
+O mesmo período tem o concurso de Oficial de Justiça (Edital de Abertura nº 01/2026, TJSP2602), com a mesma data de prova, mas com edital e programa próprios, e que exige nível superior. Este guia trata só do Escrevente. Para o Oficial de Justiça, a ESCUDO tem um [curso em PDF à parte](/oficial-justica-tjsp-2026/). A jornada é de 40 horas semanais, e a rotina do cargo é a do cartório judicial, em que o escrevente atua na tramitação de processos, nas comunicações dos atos e nos registros do processo eletrônico, temas que aparecem no programa de Direito e na legislação interna do Tribunal.
 
 ## Quantas vagas e qual é o salário?
 
@@ -130,6 +130,6 @@ Não. O edital forma cadastro de reserva nas circunscrições da 2ª à 10ª RAJ
 Sim. Ela vale de 0 a 40, e é preciso tirar 24 para ser aprovado (19,2 nas vagas reservadas). Só é corrigida para os mais bem classificados na objetiva de cada circunscrição e para os cotistas habilitados.
 
 ### O mesmo estudo serve para Oficial de Justiça?
-Não por inteiro. O Oficial de Justiça tem edital e programa próprios, e o curso de Escrevente não o cobre como curso completo.
+Em parte. Português, Matemática, Informática e Raciocínio Lógico são parecidos, mas o Oficial de Justiça tem edital e programa próprios (nível superior, 40 questões de Direito com Direito Civil e as Normas da Corregedoria sobre o serviço do oficial, e 2 discursivas), e o curso de Escrevente não o cobre como curso completo. A ESCUDO tem um [curso em PDF específico para Oficial de Justiça](/oficial-justica-tjsp-2026/).
 
 *Material independente, sem vínculo com o Tribunal de Justiça do Estado de São Paulo nem com a Fundação Vunesp. Atualizado em 07/11/2026 com base no Edital de Abertura nº 02/2026.*

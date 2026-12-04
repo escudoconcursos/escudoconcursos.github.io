@@ -471,6 +471,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "oficial-justica-tjsp-2026",
+      "atalho": "oficial-tjsp",
+      "carreira": "tribunais",
+      "tema": "tema-bordo",
+      "tag": "TJSP 2026 · Vunesp",
+      "titulo": "Oficial de Justiça",
+      "itens": [
+        "131 capítulos e 635 questões comentadas",
+        "2 simulados com discursivas"
+      ],
+      "imagem": "assets/img/produto-oficial-tjsp-2026.webp",
+      "alt": "Curso em PDF ESCUDO: Oficial de Justiça, TJSP 2026, 131 capítulos e 635 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "OFICIAL37",
+        "preco": 37,
+        "ate": "2027-03-10"
+      },
+      "inscricoes_ate": "2026-12-10",
+      "prova": "2027-03-14",
+      "link": "oficial-justica-tjsp-2026/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "assistente-administrativo-contagem-2026",
       "atalho": "contagem",
       "carreira": "administrativo",

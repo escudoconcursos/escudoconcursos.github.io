@@ -689,6 +689,33 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "oficial-justica-tjsp-2026": [
+  {
+   "item": "Conhecimentos Específicos em 74 capítulos,",
+   "img": "assets/img/tjsp-oficial/b-direito",
+   "alt": "Sumário de Direito Penal, a primeira das disciplinas de Direito"
+  },
+  {
+   "item": "Legislação Especial em 6 capítulos",
+   "img": "assets/img/tjsp-oficial/b-legislacao-especial",
+   "alt": "Sumário da Legislação Especial e ponte para a discursiva"
+  },
+  {
+   "item": "Discursiva em 3 capítulos",
+   "img": "assets/img/tjsp-oficial/b-discursiva",
+   "alt": "Sumário da disciplina Discursiva"
+  },
+  {
+   "item": "Conhecimentos Gerais em 37 capítulos",
+   "img": "assets/img/tjsp-oficial/b-atualidades",
+   "alt": "Sumário de Atualidades e Estatuto da Pessoa com Deficiência, que abre os Conhecimentos Gerais"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/tjsp-oficial/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  }
+ ],
  "assistente-administrativo-contagem-2026": [
   {
    "item": "Conhecimentos Específicos em 48 capítulos, pelo",

@@ -54,6 +54,13 @@ RAPIDAS = {
         "prova": "A objetiva tem 70 questões de múltipla escolha com cinco alternativas, de A a E, mais redação de 0 a 40 pontos. É preciso acertar pelo menos 8 das 16 questões de Português e 15 das 30 de Direito, e a nota final mínima é 5 (35 acertos).",
         "curso": "87 capítulos, 430 questões comentadas e 2 simulados com redação",
     },
+    "oficial-justica-tjsp-2026": {
+        "nome": "TJSP Oficial de Justiça",
+        "quando": "A prova objetiva e as discursivas do concurso de Oficial de Justiça do TJSP são em 14/03/2027, à tarde, aplicadas pela Vunesp (Edital de Abertura nº 01/2026).",
+        "vagas": "São 132 vagas imediatas (Osasco, Guarulhos, Mogi das Cruzes e Itapecerica da Serra com 25 cada, Campinas com 18, São Bernardo do Campo com 8 e Santo André com 6), mais cadastro de reserva na Capital e nas demais circunscrições. A remuneração é de R$ 10.276,04 e a exigência é nível superior em qualquer área.",
+        "prova": "A objetiva tem 70 questões de múltipla escolha com cinco alternativas, de A a E, mais 2 questões discursivas que valem de 0 a 40 pontos. É preciso acertar pelo menos 8 das 15 questões de Português e 20 das 40 de Direito, somar 35 acertos e tirar 24 na discursiva.",
+        "curso": "131 capítulos, 635 questões comentadas, discursiva com 8 modelos e 2 simulados",
+    },
     "tecnico-bancario-banestes-2026": {
         "nome": "Banestes Técnico Bancário",
         "quando": "A prova objetiva do concurso do Banestes para Técnico Bancário é em 24/01/2027, no domingo de manhã, aplicada pela FCC (Edital nº 01/2026). As inscrições vão até 23/11/2026.",

@@ -42,6 +42,7 @@
     "investigador-policia-civil-mg-pcmg-2026": {"sigla": "PCMG", "cargo": "Investigador de Polícia", "uf": "MG"},
     "soldado-pmpr-2026": {"sigla": "PMPR", "cargo": "Soldado PM", "uf": "PR"},
     "escrevente-tjsp-2026": {"sigla": "TJSP", "cargo": "Escrevente Técnico Judiciário", "uf": "SP"},
+    "oficial-justica-tjsp-2026": {"sigla": "TJSP", "cargo": "Oficial de Justiça", "uf": "SP"},
     "assistente-administrativo-contagem-2026": {"sigla": "Contagem", "cargo": "Assistente Administrativo", "uf": "MG"},
     "agente-administrativo-curitiba-2026": {"sigla": "Curitiba", "cargo": "Agente Administrativo", "uf": "PR"},
     "tecnico-bancario-banestes-2026": {"sigla": "Banestes", "cargo": "Técnico Bancário", "uf": "ES"},
