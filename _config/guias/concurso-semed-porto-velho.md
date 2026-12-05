@@ -12,9 +12,9 @@ atualizado_em: 2026-11-07
 fontes: ["Edital nº 24/2026 (publicado em 29/09/2026)", "Retificação nº 01, Edital nº 27/2026 (09/10/2026), republicada no AROM em 21/10/2026"]
 ---
 
-O Concurso Público da Educação do Município de Porto Velho/RO tem 330 vagas para Professor Nível II, Séries Iniciais, com vencimento de R$ 3.847,97 e prova do IBGP marcada para 6 de dezembro de 2026. As inscrições ainda estão abertas até 11 de novembro, às 16h (horário de Rondônia), e este guia reúne o que o edital diz sobre vagas, requisitos, prova e matérias.
+O Concurso Público da Educação do Município de Porto Velho/RO tem 330 vagas para Professor Nível II, Séries Iniciais, com vencimento de R$ 3.847,97 e prova do IBGP marcada para 6 de dezembro de 2026. As inscrições terminaram às 16h (horário de Rondônia) de 16 de novembro, prorrogadas pela Retificação nº 02, e este guia reúne o que o edital diz sobre vagas, requisitos, prova e matérias.
 
-> **Resposta rápida:** 330 vagas para Professor Séries Iniciais (165 imediatas e 165 de cadastro de reserva), exigindo licenciatura plena em Pedagogia. Vencimento de R$ 3.847,97 por 30 horas semanais. Banca IBGP, taxa de R$ 130,00, inscrições até 11/11/2026. Prova objetiva em 06/12/2026, domingo, às 9h15, com 50 questões de A a E e sem redação.
+> **Resposta rápida:** 330 vagas para Professor Séries Iniciais (165 imediatas e 165 de cadastro de reserva), exigindo licenciatura plena em Pedagogia. Vencimento de R$ 3.847,97 por 30 horas semanais. Banca IBGP, taxa de R$ 130,00, inscrições encerradas em 16/11/2026. Prova objetiva em 06/12/2026, domingo, às 9h15, com 50 questões de A a E e sem redação.
 
 **Curso ESCUDO Professor Séries Iniciais SEMED Porto Velho 2026 em PDF:** 141 capítulos e 700 questões comentadas, de acordo com o edital. Cupom PROFESSOR37: R$ 37 até 11/11/2026 (preço cheio R$ 47). [Ver o curso](/professor-semed-porto-velho-2026/)
 
@@ -59,19 +59,19 @@ O requisito do cargo é ensino superior completo em Pedagogia, licenciatura plen
 Duas regras da inscrição merecem atenção:
 
 - **Uma inscrição só.** O item 4.1.12 permite uma única inscrição no concurso. Se você fizer mais de uma, vale a última e as anteriores são anuladas. Por isso, escolha uma única lotação, a urbana ou uma das escolas rurais, antes de pagar. Isso difere do concurso da SEMUSA, em que se pode concorrer por mais de uma lotação do mesmo cargo.
-- **Taxa de R$ 130,00** para o nível superior, com pagamento do boleto até 12/11/2026. O pedido de isenção já passou: foi de 13/10 a 15/10/2026.
+- **Taxa de R$ 130,00** para o nível superior, com pagamento do boleto até 16/11/2026 (Retificação nº 02). O pedido de isenção já passou: foi de 13/10 a 15/10/2026.
 
 ## Qual é o cronograma?
 
-As inscrições são feitas pela internet, no site do IBGP. A Retificação nº 01 não alterou nenhuma destas datas.
+As inscrições são feitas pela internet, no site do IBGP. A Retificação nº 02 (Edital nº 38/2026, de 11/11/2026) prorrogou as inscrições e o pagamento do boleto até 16/11/2026.
 
 | Etapa | Data |
 |---|---|
 | Publicação do Edital nº 24/2026 | 29/09/2026 |
 | Retificação nº 01 (Edital nº 27/2026) | 09/10/2026 |
 | Pedido de isenção da taxa | 13/10 a 15/10/2026 |
-| Inscrições | 13/10 a 11/11/2026, até as 16h |
-| Último dia para pagar o boleto | 12/11/2026 |
+| Inscrições | 13/10 a 16/11/2026, até as 16h |
+| Último dia para pagar o boleto | 16/11/2026 |
 | Prova objetiva | 06/12/2026, domingo, às 9h15 |
 | Prova de títulos (nível superior) | Depois do resultado da objetiva, com 3 dias para o envio |
 
@@ -154,7 +154,7 @@ Como todas as questões valem 2 pontos, a prioridade é o retorno por hora e o r
 São 330 vagas: 165 imediatas e 165 de cadastro de reserva. Elas estão divididas em 34 lotações, uma na área urbana (228 vagas) e 33 em escolas rurais (102 vagas).
 
 ### Ainda dá tempo de se inscrever?
-Sim, até as 16h (horário de Rondônia) de 11/11/2026, e o boleto pode ser pago até 12/11. A taxa é de R$ 130,00 e só se faz uma inscrição, numa única lotação.
+Não. As inscrições terminaram às 16h (horário de Rondônia) de 16/11/2026, depois da prorrogação da Retificação nº 02, e a prova objetiva é em 06/12/2026.
 
 ### Quando é a prova e quantos pontos precisa tirar?
 A prova objetiva é em 06/12/2026, domingo, às 9h15. É preciso fazer no mínimo 50 dos 100 pontos, o que equivale a 25 acertos, sem nota mínima por disciplina.
