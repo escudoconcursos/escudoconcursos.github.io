@@ -159,6 +159,13 @@ RAPIDAS = {
         "prova": "A prova objetiva tem 20 questões de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2), todas de múltipla escolha com cinco alternativas, de A a E, mais uma redação de 20 a 30 linhas. É preciso nota 6,00 para ser habilitado. O curso cobre a prova inteira do cargo: os Gerais, os Específicos de Língua Portuguesa e a redação.",
         "curso": "114 capítulos, 555 questões comentadas, redação e 2 simulados da prova inteira (50 questões e proposta de redação)",
     },
+    "professor-geografia-seduc-ma-2026": {
+        "nome": "SEDUC/MA Professor de Geografia prova completa",
+        "quando": "A prova objetiva e a redação do Concurso Público Unificado do Maranhão são em 04/04/2027, aplicadas pela FCC (Edital nº 01/2026, de 17 de novembro de 2026). As inscrições vão de 14/12/2026 a 29/01/2027.",
+        "vagas": "São 141 vagas imediatas de Professor de Geografia da SEDUC, com vencimento de R$ 3.836,25 e jornada de 40 horas semanais, mais cadastro de reserva. A taxa de inscrição é de R$ 120,00.",
+        "prova": "A prova objetiva tem 20 questões de Conhecimentos Gerais (peso 1) e 30 de Conhecimentos Específicos (peso 2), todas de múltipla escolha com cinco alternativas, de A a E, mais uma redação de 20 a 30 linhas. É preciso nota 6,00 para ser habilitado. O curso cobre a prova inteira do cargo: os Gerais, os Específicos de Geografia e a redação.",
+        "curso": "119 capítulos, mais de 800 questões comentadas, redação e 2 simulados da prova inteira (50 questões e proposta de redação)",
+    },
     "professor-matematica-seduc-ma-2026": {
         "nome": "SEDUC/MA Professor de Matemática prova completa",
         "quando": "A prova objetiva e a redação do Concurso Público Unificado do Maranhão são em 04/04/2027, aplicadas pela FCC (Edital nº 01/2026, de 17 de novembro de 2026). As inscrições vão de 14/12/2026 a 29/01/2027.",

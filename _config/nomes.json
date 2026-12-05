@@ -27,6 +27,7 @@
     "professor-seduc-ma-2026": {"sigla": "SEDUC/MA", "cargo": "Professor", "uf": "MA"},
     "assistente-tecnico-sead-ma-2026": {"sigla": "SEAD/MA", "cargo": "Assistente Técnico", "uf": "MA"},
     "professor-lingua-portuguesa-seduc-ma-2026": {"sigla": "SEDUC/MA", "cargo": "Professor de Língua Portuguesa", "uf": "MA"},
+    "professor-geografia-seduc-ma-2026": {"sigla": "SEDUC/MA", "cargo": "Professor de Geografia", "uf": "MA"},
     "professor-matematica-seduc-ma-2026": {"sigla": "SEDUC/MA", "cargo": "Professor de Matemática", "uf": "MA"},
     "supervisao-escolar-seduc-ma-2026": {"sigla": "SEDUC/MA", "cargo": "Supervisão Escolar", "uf": "MA"},
     "gcm-angra-dos-reis-2026": {"sigla": "GCM Angra dos Reis", "cargo": "Guarda Civil Municipal", "uf": "RJ"},

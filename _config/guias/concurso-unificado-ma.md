@@ -3,7 +3,7 @@ slug: concurso-unificado-ma
 titulo_seo: "Concurso Unificado MA 2026 FCC: Professor, Supervisão e SEAD"
 descricao: "Concurso Unificado do Maranhão (FCC): vagas, salário e prova de Professor, Supervisão Escolar e Assistente Técnico da SEAD. Inscrição até 29/01/2027."
 h1: "Concurso Unificado do Maranhão 2026 (FCC): Professor, Supervisão Escolar e Assistente Técnico da SEAD, inscrições até 29/01/2027 e prova em 04/04/2027"
-curso_id: ["professor-seduc-ma-2026", "assistente-tecnico-sead-ma-2026", "professor-lingua-portuguesa-seduc-ma-2026", "professor-matematica-seduc-ma-2026", "supervisao-escolar-seduc-ma-2026"]
+curso_id: ["professor-seduc-ma-2026", "assistente-tecnico-sead-ma-2026", "professor-lingua-portuguesa-seduc-ma-2026", "professor-matematica-seduc-ma-2026", "professor-geografia-seduc-ma-2026", "supervisao-escolar-seduc-ma-2026"]
 orgao: Governo do Estado do Maranhão (Secretaria de Estado da Administração, SEAD; vagas da SEDUC e da SEAD)
 banca: Fundação Carlos Chagas (FCC)
 situacao: edital aberto
@@ -16,7 +16,7 @@ O Governo do Estado do Maranhão publicou o Edital nº 01/2026, executado pela F
 
 > **Resposta rápida:** Professor tem 2.000 vagas somando as 17 áreas (Língua Portuguesa 291, Matemática 277) e vencimento de R$ 3.836,25 para 40 horas; Supervisão Escolar tem 170 vagas e R$ 1.918,12 para 40 horas; Assistente Técnico (Assistente de Administração) tem 30 vagas e R$ 1.631,76 para 30 horas. A taxa é de R$ 120,00 para Professor e Supervisão e de R$ 60,00 para Assistente Técnico. A prova objetiva tem 50 questões de cinco alternativas (20 de Conhecimentos Gerais e 30 de Específicos). Os cargos de nível superior têm ainda redação e títulos.
 
-**Cursos ESCUDO para este concurso, em PDF:** [Professor SEDUC/MA](/professor-seduc-ma-2026/) (84 capítulos, Conhecimentos Gerais e Redação, comuns a todas as áreas), [Professor de Língua Portuguesa](/professor-lingua-portuguesa-seduc-ma-2026/) (114 capítulos), [Professor de Matemática](/professor-matematica-seduc-ma-2026/) (110 capítulos), [Supervisão Escolar](/supervisao-escolar-seduc-ma-2026/) (121 capítulos) e [Assistente Técnico SEAD/MA](/assistente-tecnico-sead-ma-2026/) (129 capítulos). Cada curso custa R$ 47, ou R$ 37 até 29/01/2027 com os cupons SEDUCMA37, PROFLPMA37, PROFMATMA37, SUPERVISAOMA37 e SEADMA37.
+**Cursos ESCUDO para este concurso, em PDF:** [Professor SEDUC/MA](/professor-seduc-ma-2026/) (84 capítulos, Conhecimentos Gerais e Redação, comuns a todas as áreas), [Professor de Língua Portuguesa](/professor-lingua-portuguesa-seduc-ma-2026/) (114 capítulos), [Professor de Matemática](/professor-matematica-seduc-ma-2026/) (110 capítulos), [Professor de Geografia](/professor-geografia-seduc-ma-2026/) (119 capítulos), [Supervisão Escolar](/supervisao-escolar-seduc-ma-2026/) (121 capítulos) e [Assistente Técnico SEAD/MA](/assistente-tecnico-sead-ma-2026/) (129 capítulos). Cada curso custa R$ 47, ou R$ 37 até 29/01/2027 com os cupons SEDUCMA37, PROFLPMA37, PROFMATMA37, PROFGEOMA37, SUPERVISAOMA37 e SEADMA37.
 
 ## O que é o Concurso Unificado do Maranhão?
 

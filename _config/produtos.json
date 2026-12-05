@@ -1428,6 +1428,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "professor-geografia-seduc-ma-2026",
+      "atalho": "seducmageo",
+      "carreira": "educacao",
+      "tema": "tema-terracota",
+      "tag": "Professor de Geografia SEDUC/MA 2026 · FCC",
+      "titulo": "Professor de Geografia da SEDUC/MA: a prova completa",
+      "itens": [
+        "119 capítulos e mais de 800 questões comentadas",
+        "Gerais, Específicos de Geografia e Redação: a prova inteira do cargo"
+      ],
+      "imagem": "assets/img/produto-professor-geografia-seduc-ma-2026.webp",
+      "alt": "Curso em PDF ESCUDO: Professor de Geografia SEDUC/MA 2026, prova completa do Concurso Unificado do Maranhão, 119 capítulos e mais de 800 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "PROFGEOMA37",
+        "preco": 37,
+        "ate": "2027-01-29"
+      },
+      "inscricoes_ate": "2027-01-29",
+      "prova": "2027-04-04",
+      "link": "professor-geografia-seduc-ma-2026/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "professor-matematica-seduc-ma-2026",
       "atalho": "seducmamat",
       "carreira": "educacao",

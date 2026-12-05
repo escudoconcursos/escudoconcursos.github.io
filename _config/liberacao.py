@@ -43,6 +43,7 @@ SIMULADO2 = {
     "professor-seduc-ma-2026": "60 dias após a compra, a tempo do último teste antes da prova de 04/04/2027.",
     "assistente-tecnico-sead-ma-2026": "60 dias após a compra, a tempo do último teste antes da prova de 04/04/2027.",
     "professor-lingua-portuguesa-seduc-ma-2026": "60 dias após a compra, a tempo do último teste antes da prova de 04/04/2027.",
+    "professor-geografia-seduc-ma-2026": "60 dias após a compra, a tempo do último teste antes da prova de 04/04/2027 (data fixa 28/03/2027 para quem compra a partir de 28/01/2027).",
     "professor-matematica-seduc-ma-2026": "60 dias após a compra, a tempo do último teste antes da prova de 04/04/2027.",
     "supervisao-escolar-seduc-ma-2026": "60 dias após a compra, a tempo do último teste antes da prova de 04/04/2027.",
     "gcm-angra-dos-reis-2026": "60 dias após a compra, a tempo do último teste antes da prova de 24/01/2027.",
