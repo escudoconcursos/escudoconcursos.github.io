@@ -532,11 +532,6 @@
       "imagem": "assets/img/produto-tecnico-bancario-banestes-2026.webp",
       "alt": "Curso em PDF ESCUDO: Técnico Bancário, Banestes 2026, 139 capítulos e 690 questões comentadas",
       "preco": 47,
-      "cupom": {
-        "codigo": "BANESTES37",
-        "preco": 37,
-        "ate": "2026-11-23"
-      },
       "inscricoes_ate": "2026-11-23",
       "prova": "2027-01-24",
       "link": "tecnico-bancario-banestes-2026/",
