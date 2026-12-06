@@ -29,6 +29,10 @@ if (RAIZ / "guarda-municipal" / "index.html").exists():
     _extra.append("guarda-municipal/")
 if (RAIZ / "recenseador-ibge-2026" / "index.html").exists():
     _extra.append("recenseador-ibge-2026/")
+# 06/12/2026 (SEO): simulados grátis e as páginas de OAB e CFC estavam fora do sitemap; /contabilidade-cfc/
+# aparecia no Search Console como "rastreada, mas não indexada"
+_extra += sorted(d.parent.name + "/" for d in RAIZ.glob("simulado-*/index.html"))
+_extra += [u + "/" for u in ("exame-de-ordem-oab", "contabilidade-cfc") if (RAIZ / u / "index.html").exists()]
 for _u in _extra:
     if _u not in SITEMAP:
         SITEMAP.append(_u)
@@ -105,3 +109,11 @@ try:
         menu_noticias()
 except Exception as e:  # nunca travar o aplicar por causa do blog
     print("aviso: menu Notícias não aplicado:", e)
+
+# 06/12/2026: robots max-image-preview, og:image, twitter:card grande e imagem no Article (seo_imagens.py).
+# Fica aqui porque guias.py, hubs.py e amostra.py regeram as páginas sem essas tags.
+try:
+    from seo_imagens import main as seo_imagens
+    seo_imagens()
+except Exception as e:  # nunca travar o aplicar por causa disso
+    print("aviso: seo_imagens não aplicado:", e)
