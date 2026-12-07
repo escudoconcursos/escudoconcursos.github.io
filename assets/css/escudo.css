@@ -534,6 +534,8 @@ a.chip{text-decoration:none}
 .tema-hortensia{--c:#79A4F2; --cb:#B3CBF8; --cd:#3D63B8; --cbtn1:#B3CBF8; --cbtn2:#79A4F2; --cbtn-txt:#0B1A33}
 /* palha, DETRAN/MA Analista de Trânsito 2027 (02/12/2026): amarelo-palha, botao com texto navy */
 .tema-palha{--c:#F2DA79; --cb:#F8EBB0; --cd:#8F7A1C; --cbtn1:#F8EBB0; --cbtn2:#F2DA79; --cbtn-txt:#0B1A33}
+/* rubi, GCM Monte Mor/SP 2027 (07/12/2026): vermelho-rosado vivo, botao com texto navy */
+.tema-rubi{--c:#FF235A; --cb:#FFA0B4; --cd:#A3122F; --cbtn1:#FFA0B4; --cbtn2:#FF235A; --cbtn-txt:#0B1A33}
 /* carmim, OAB 1ª fase 48º Exame (28/11/2026): vermelho da carteira (7,7:1 com texto branco no botão); a clara #E8A1AA dá 9:1 sobre o navy */
 .tema-carmim{--c:#A6192E; --cb:#E8A1AA; --cd:#6E0F1D; --cbtn1:#A6192E; --cbtn2:#6E0F1D; --cbtn-txt:#fff}
 /* inss, INSS Técnico do Seguro Social 2026 (21/11/2026): azul da logo do INSS (#007AC2, 4,6:1 com texto branco); a clara #6FC0EE dá 8,6:1 sobre o navy; verde #009A66 só na régua (--acce) */

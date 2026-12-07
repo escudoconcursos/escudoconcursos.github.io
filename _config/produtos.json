@@ -1061,6 +1061,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "gcm-monte-mor-2027",
+      "atalho": "montemor",
+      "carreira": "policial",
+      "tema": "tema-rubi",
+      "tag": "GCM Monte Mor/SP 2027 · IGECS",
+      "titulo": "Guarda Civil Municipal de Monte Mor/SP",
+      "itens": [
+        "159 capítulos e 790 questões comentadas de A a D",
+        "2 simulados de 40 questões, no formato da prova"
+      ],
+      "imagem": "assets/img/produto-gcm-monte-mor-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Guarda Civil Municipal de Monte Mor/SP, GCM Monte Mor 2027, 159 capítulos e 790 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "MONTEMOR37",
+        "preco": 37,
+        "ate": "2027-01-25"
+      },
+      "inscricoes_ate": "2027-01-25",
+      "prova": "2027-02-21",
+      "link": "gcm-monte-mor-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "gcm-parnaiba-2027",
       "atalho": "parnaiba",
       "carreira": "policial",

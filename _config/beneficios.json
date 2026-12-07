@@ -117,6 +117,12 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "gcm-monte-mor-2027": [
+  {"item": "159 capítulos", "img": "assets/img/gcm-monte-mor/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "Português e Matemática em 75 capítulos", "img": "assets/img/gcm-monte-mor/b-matematica", "alt": "Sumário da disciplina Matemática e Raciocínio Lógico"},
+  {"item": "Código Penal em 25 capítulos", "img": "assets/img/gcm-monte-mor/b-penal", "alt": "Sumário da disciplina Direito Penal, com os capítulos do Código Penal"},
+  {"item": "2 simulados inéditos", "img": "assets/img/gcm-monte-mor/b-simulado", "alt": "Primeira página do Simulado 1"}
+ ],
  "gcm-parnaiba-2027": [
   {"item": "148 capítulos", "img": "assets/img/gcm-parnaiba/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "Legislação de Trânsito em 28 capítulos", "img": "assets/img/gcm-parnaiba/b-transito", "alt": "Sumário da disciplina Legislação de Trânsito"},
