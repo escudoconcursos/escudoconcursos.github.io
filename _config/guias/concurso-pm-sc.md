@@ -16,7 +16,7 @@ A Polícia Militar de Santa Catarina abriu 500 vagas para Soldado, com remunera�
 
 > **Resposta rápida:** 500 vagas para Soldado do Quadro de Praças Policial Militar (cargo 401), todas de ampla concorrência. Remuneração de R$ 8.505,00 mais R$ 550,00 de auxílio-alimentação. Exige nível superior em qualquer área, CNH e no máximo 30 anos incompletos até o último dia de inscrição. Banca Instituto AOCP, taxa de R$ 200,00, inscrições de 26/10 a 16/11/2026. Prova objetiva e redação em 13/12/2026.
 
-**Curso ESCUDO Soldado PM/SC 2026 em PDF:** 165 capítulos e 790 questões comentadas, de acordo com o edital. Cupom PMSC37: R$ 37 até 16/11/2026 (preço cheio R$ 47). [Ver o curso](/soldado-pmsc-2026/)
+**Curso ESCUDO Soldado PM/SC 2026 em PDF:** 165 capítulos e 790 questões comentadas, de acordo com o edital. R$ 47. Garantia de 7 dias. [Ver o curso](/soldado-pmsc-2026/)
 
 ## O que é o concurso da PM-SC?
 
@@ -115,7 +115,7 @@ O edital recorta a Constituição Federal (arts. 1º a 42, 44 a 100 e 122 a 144)
 
 **Língua Portuguesa (8 questões) e Informática (5 questões).** São a menor área (13 questões), mas zerá-la elimina. A Informática especifica LibreOffice 7 e Windows 11, o que a diferencia de outras bancas.
 
-**Curso ESCUDO Soldado PM/SC 2026 em PDF:** as nove disciplinas da objetiva e a redação em 165 capítulos, com 790 questões no estilo do Instituto AOCP e 2 simulados. Cupom PMSC37: R$ 37 até 16/11/2026 (preço cheio R$ 47). [Ver o curso](/soldado-pmsc-2026/)
+**Curso ESCUDO Soldado PM/SC 2026 em PDF:** as nove disciplinas da objetiva e a redação em 165 capítulos, com 790 questões no estilo do Instituto AOCP e 2 simulados. R$ 47. Garantia de 7 dias. [Ver o curso](/soldado-pmsc-2026/)
 
 ## Quais são as outras etapas?
 
@@ -133,7 +133,7 @@ A AOCP costuma cobrar a letra da lei, e a alternativa errada é, em geral, o dis
 
 Com a prova em 13 de dezembro, comece a treinar a escrita já nas próximas semanas.
 
-**Curso ESCUDO Soldado PM/SC 2026 em PDF:** 165 capítulos, 790 questões comentadas, 6 capítulos de redação e 2 simulados com proposta de redação, o Simulado 2 liberado em 06/12/2026. Cupom PMSC37: R$ 37 até 16/11/2026 (preço cheio R$ 47). [Ver o curso](/soldado-pmsc-2026/)
+**Curso ESCUDO Soldado PM/SC 2026 em PDF:** 165 capítulos, 790 questões comentadas, 6 capítulos de redação e 2 simulados com proposta de redação, o Simulado 2 liberado em 06/12/2026. R$ 47. Garantia de 7 dias. [Ver o curso](/soldado-pmsc-2026/)
 
 ## Perguntas frequentes
 

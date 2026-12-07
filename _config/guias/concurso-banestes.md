@@ -16,7 +16,7 @@ O Banestes abriu concurso para formar cadastro de reserva de Técnico Bancário,
 
 > **Resposta rápida:** 866 postos de cadastro de reserva para Técnico Bancário (400 só em Vitória), R$ 4.552,43 por 30 horas semanais, ensino médio completo, regime CLT. Banca FCC, Edital nº 01/2026 retificado pelo nº 03/2026. Inscrições até 23h59 de 23/11/2026, taxa de R$ 67. Prova em 24/01/2027, de manhã, com 70 questões de cinco alternativas. Habilita quem tem média ponderada de 6,00, sem mínimo por disciplina.
 
-**Curso ESCUDO Banestes Técnico Bancário 2026 em PDF:** 139 capítulos e 690 questões comentadas, de acordo com o Edital nº 01/2026. De R$ 47 por R$ 37 com o cupom BANESTES37 até 23/11/2026, último dia de inscrições. [Ver o curso](/tecnico-bancario-banestes-2026/)
+**Curso ESCUDO Banestes Técnico Bancário 2026 em PDF:** 139 capítulos e 690 questões comentadas, de acordo com o Edital nº 01/2026. R$ 47, com 7 dias de garantia. [Ver o curso](/tecnico-bancario-banestes-2026/)
 
 ## O que é o concurso do Banestes?
 
@@ -119,7 +119,7 @@ A ordem é: candidato com 60 anos ou mais, mais acertos em Conhecimentos Especí
 
 A legislação vale como estava em 16/10/2026, data de publicação do edital. O Anexo IV admite cobrar norma posterior apenas quando for superveniente ou complementar a um tópico já previsto. Várias matérias aparecem em mais de uma disciplina, como o SFN, a LGPD e a educação financeira.
 
-**Curso ESCUDO Banestes Técnico Bancário 2026 em PDF:** Conhecimentos Bancários com 27 capítulos, mais Vendas, Matemática Financeira, Atualidades, Ética e Google Workspace no programa do edital. São 2 simulados e 7 dias de garantia. De R$ 47 por R$ 37 com o cupom BANESTES37 até 23/11/2026. [Ver o curso](/tecnico-bancario-banestes-2026/)
+**Curso ESCUDO Banestes Técnico Bancário 2026 em PDF:** Conhecimentos Bancários com 27 capítulos, mais Vendas, Matemática Financeira, Atualidades, Ética e Google Workspace no programa do edital. São 2 simulados e 7 dias de garantia. R$ 47. [Ver o curso](/tecnico-bancario-banestes-2026/)
 
 ## Quais são as outras etapas?
 
@@ -138,7 +138,7 @@ Como a nota é média ponderada e não há mínimo por disciplina, o ponto forte
 
 Acompanhe as publicações no site da banca, porque a retificação desta seleção já mudou prazos, vagas e regras de reserva.
 
-**Curso ESCUDO Banestes Técnico Bancário 2026 em PDF:** 690 questões inéditas de cinco alternativas, com gabarito comentado. O Simulado 2 é liberado em 17/01/2027, uma semana antes da prova. De R$ 47 por R$ 37 com o cupom BANESTES37 até 23/11/2026. [Ver o curso](/tecnico-bancario-banestes-2026/)
+**Curso ESCUDO Banestes Técnico Bancário 2026 em PDF:** 690 questões inéditas de cinco alternativas, com gabarito comentado. O Simulado 2 é liberado em 17/01/2027, uma semana antes da prova. R$ 47. [Ver o curso](/tecnico-bancario-banestes-2026/)
 
 ## Perguntas frequentes
 

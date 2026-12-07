@@ -35,7 +35,7 @@ RAPIDAS = {
     },
     "recenseador-ibge-2026": {
         "nome": "IBGE Recenseador",
-        "quando": "A prova objetiva do processo seletivo de Recenseador do IBGE para o 12º Censo Agropecuário é em 31/01/2027, das 13h às 17h, aplicada pela Fundação Cesgranrio (Edital nº 03/2026). As inscrições vão até 25/11/2026.",
+        "quando": "A prova objetiva do processo seletivo de Recenseador do IBGE para o 12º Censo Agropecuário é em 31/01/2027, das 13h às 17h, aplicada pela Fundação Cesgranrio (Edital nº 03/2026). As inscrições foram até 25/11/2026 (já encerradas).",
         "vagas": "São 27.279 vagas temporárias, com exigência de ensino fundamental completo, parcela fixa de R$ 1.741,00 e parcela variável por produção de até R$ 2.629,00, além de auxílio-alimentação de R$ 1.192,00.",
         "prova": "São 60 questões de múltipla escolha com cinco alternativas, de A a E: 15 de Português, 15 de Matemática e 30 de Conhecimentos Técnicos, tirados da apostila oficial do Censo Agro. É preciso fazer 18 pontos e acertar pelo menos 1 questão em cada disciplina.",
         "curso": "75 capítulos, 370 questões comentadas e 2 simulados de 60 questões",
@@ -63,7 +63,7 @@ RAPIDAS = {
     },
     "tecnico-bancario-banestes-2026": {
         "nome": "Banestes Técnico Bancário",
-        "quando": "A prova objetiva do concurso do Banestes para Técnico Bancário é em 24/01/2027, no domingo de manhã, aplicada pela FCC (Edital nº 01/2026). As inscrições vão até 23/11/2026.",
+        "quando": "A prova objetiva do concurso do Banestes para Técnico Bancário é em 24/01/2027, no domingo de manhã, aplicada pela FCC (Edital nº 01/2026). As inscrições foram até 23/11/2026 (já encerradas).",
         "vagas": "São 866 postos de cadastro de reserva, com remuneração de R$ 4.552,43 por 30 horas semanais e exigência de ensino médio.",
         "prova": "São 70 questões de múltipla escolha com cinco alternativas, de A a E: 30 de Conhecimentos Gerais (peso 1) e 40 de Específicos (peso 2). A nota final é (Gerais + 2 x Específicos) dividido por 3, e a média mínima é 6,00, sem nota mínima por disciplina.",
         "curso": "139 capítulos, 690 questões comentadas e 2 simulados",

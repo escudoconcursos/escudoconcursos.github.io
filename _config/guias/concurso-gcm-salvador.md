@@ -16,7 +16,7 @@ O concurso da Guarda Civil Municipal de Salvador oferece 50 vagas para a 3ª Cla
 
 > **Resposta rápida:** 50 vagas mais cadastro de reserva para Guarda Civil Municipal, 3ª Classe, com R$ 3.546,42. Banca FGV, Edital nº 002/2026. Inscrições de 21/09 a 30/10/2026 (encerradas), taxa de R$ 98. Prova objetiva em 17/01/2027, das 8h às 12h30, com 70 questões de cinco alternativas e corte de 14 acertos no Módulo I, 21 no Módulo II e 35 no total.
 
-**Curso ESCUDO GCM Salvador 2026 em PDF:** 158 capítulos e 785 questões comentadas, feitos de acordo com o Edital nº 002/2026. De R$ 47 por R$ 37 com o cupom SALVADOR37 até 30/11/2026. [Ver o curso](/gcm-salvador-2026/)
+**Curso ESCUDO GCM Salvador 2026 em PDF:** 158 capítulos e 785 questões comentadas, feitos de acordo com o Edital nº 002/2026. R$ 47. Garantia de 7 dias. [Ver o curso](/gcm-salvador-2026/)
 
 ## O que é o concurso da GCM de Salvador?
 
@@ -107,7 +107,7 @@ Um detalhe do edital: no item 10 da Legislação Específica, a Lei nº 13.022/2
 
 Somados, Legislação e Área de Atuação valem 20 das 70 questões, quase 29% da prova.
 
-**Curso ESCUDO GCM Salvador 2026 em PDF:** cobre as oito disciplinas do edital, com 15 capítulos de legislação de Salvador, 18 de Conhecimentos na Área de Atuação, 2 simulados de 70 questões e 7 dias de garantia. De R$ 47 por R$ 37 com o cupom SALVADOR37 até 30/11/2026. [Ver o curso](/gcm-salvador-2026/)
+**Curso ESCUDO GCM Salvador 2026 em PDF:** cobre as oito disciplinas do edital, com 15 capítulos de legislação de Salvador, 18 de Conhecimentos na Área de Atuação, 2 simulados de 70 questões e 7 dias de garantia, por R$ 47. [Ver o curso](/gcm-salvador-2026/)
 
 ## Quais são as outras etapas?
 
@@ -128,7 +128,7 @@ Com 7 de novembro como ponto de partida e a prova em 17 de janeiro de 2027, um p
 
 Onde o edital nomeia versão, norma ou recorte, vale o que o edital diz. Se o programa pede Windows 11 e Word 2010 ou superior, é esse o vocabulário da prova.
 
-**Curso ESCUDO GCM Salvador 2026 em PDF:** 785 questões comentadas de cinco alternativas, no formato da FGV, mais 2 simulados de 70 questões, o Simulado 2 liberado em 10/01/2027, uma semana antes da prova. De R$ 47 por R$ 37 com o cupom SALVADOR37 até 30/11/2026. [Ver o curso](/gcm-salvador-2026/)
+**Curso ESCUDO GCM Salvador 2026 em PDF:** 785 questões comentadas de cinco alternativas, no formato da FGV, mais 2 simulados de 70 questões, o Simulado 2 liberado em 10/01/2027, uma semana antes da prova. R$ 47. Garantia de 7 dias. [Ver o curso](/gcm-salvador-2026/)
 
 ## Perguntas frequentes
 

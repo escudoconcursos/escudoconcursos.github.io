@@ -217,7 +217,7 @@ def monta(meta, corpo, slug):
     trilha_html = '<nav class="guia-trilha" aria-label="Você está em"><a href="../">Início</a> <span aria-hidden="true">›</span> %s</nav>' % html.escape(
         "Quem faz" if quem else (meta.get("orgao") and h1.split(":")[0] or h1))
     css_extra = '<link rel="stylesheet" href="../assets/css/%s.css?v=8">' % carreira if carreira else ""
-    topo_link = ('<a class="topo-link" href="/%s/">Ver o curso</a>' % p0["id"]) if p0 else '<a class="topo-link" href="../">Ver os cursos</a>'
+    topo_link = ('<a class="topo-link" href="%s">Ver o curso</a>' % (p0["link"] if p0["link"].startswith("http") else "/%s/" % p0["id"])) if p0 else '<a class="topo-link" href="../">Ver os cursos</a>'
     trocas = {
         "{{titulo}}": html.escape(titulo), "{{descricao}}": html.escape(desc, quote=True), "{{slug}}": slug,
         "{{url}}": url, "{{og_tipo}}": "profile" if quem else "article", "{{css_extra}}": css_extra,

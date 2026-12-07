@@ -12,7 +12,7 @@ atualizado_em: 2026-11-20
 fontes: ["Edital nº 01/2026 de Abertura de Inscrições do concurso público do TRT da 4ª Região (FCC, DOU de 22/10/2026), sem retificações publicadas até 11/11/2026"]
 ---
 
-O Tribunal Regional do Trabalho da 4ª Região, que atende todo o Rio Grande do Sul, abriu concurso para Técnico Judiciário, Área Administrativa. O cargo exige nível superior em qualquer área, paga R$ 9.776,71 de remuneração inicial e forma cadastro reserva. A banca é a FCC, as inscrições vão até 25/11/2026 e a prova é em 31/01/2027, em Porto Alegre, no período da manhã.
+O Tribunal Regional do Trabalho da 4ª Região, que atende todo o Rio Grande do Sul, abriu concurso para Técnico Judiciário, Área Administrativa. O cargo exige nível superior em qualquer área, paga R$ 9.776,71 de remuneração inicial e forma cadastro reserva. A banca é a FCC, as inscrições foram até 25/11/2026 (já encerradas) e a prova é em 31/01/2027, em Porto Alegre, no período da manhã.
 
 > **Resposta rápida:** Técnico Judiciário, Área Administrativa (código de opção 19), nível superior completo em qualquer área, cadastro reserva, remuneração inicial de R$ 9.776,71 e taxa de R$ 90,00. Banca: FCC. Inscrições de 26/10 a 25/11/2026 (boleto até 26/11). Prova objetiva e redação em 31/01/2027, de manhã, com 4 horas de duração. Para ser habilitado, é preciso média ponderada de 6,00 nas objetivas e 6,00 na redação.
 

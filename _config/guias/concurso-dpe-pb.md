@@ -12,7 +12,7 @@ atualizado_em: 2026-11-07
 fontes: ["Edital nº 01/2026 de Abertura (publicado no Diário Oficial Eletrônico da DPE-PB em 18/09/2026)", "Editais de Retificação nº 02/2026 (29/09/2026) e nº 03/2026 (14/10/2026)"]
 ---
 
-A Defensoria Pública da Paraíba abriu o seu primeiro concurso para servidores, e o cargo de nível médio é o de Técnico da Defensoria, com 9 vagas e vencimento inicial de R$ 4.042,50. As inscrições vão até 13/11/2026, a banca é a Fundação Carlos Chagas (FCC) e a prova está marcada para 28/02/2027, em João Pessoa.
+A Defensoria Pública da Paraíba abriu o seu primeiro concurso para servidores, e o cargo de nível médio é o de Técnico da Defensoria, com 9 vagas e vencimento inicial de R$ 4.042,50. As inscrições foram até 13/11/2026 (já encerradas), a banca é a Fundação Carlos Chagas (FCC) e a prova está marcada para 28/02/2027, em João Pessoa.
 
 > **Resposta rápida:** Técnico da Defensoria (código A01), 9 vagas (2 reservadas a candidatos negros) mais cadastro de reserva, vencimento de R$ 4.042,50, exigência de ensino médio completo e taxa de R$ 103,00. Inscrições até 23h59 de 13/11/2026. Prova objetiva de 60 questões, em 28/02/2027, de manhã, com 3 horas. Não há redação. Habilitação com média ponderada de 6,00.
 

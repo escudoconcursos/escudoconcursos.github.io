@@ -16,7 +16,7 @@ A Prefeitura de Contagem/MG tem 150 vagas para Assistente Administrativo (cargo 
 
 > **Resposta rápida:** 150 vagas para Assistente Administrativo, R$ 2.698,73 mais auxílio-alimentação, 40 horas semanais, ensino médio completo. Banca IBGP, Edital nº 01/2026. Inscrições de 19/10 a 03/12/2026 (até as 16h), taxa de R$ 70. Prova objetiva em 24/01/2027, das 9h15 às 12h15, com 45 questões de quatro alternativas. Aprova quem faz 60 dos 100 pontos sem zerar nenhum conteúdo.
 
-**Curso ESCUDO Contagem Assistente Administrativo 2026 em PDF:** 122 capítulos e 605 questões comentadas, de acordo com o Edital nº 01/2026 já retificado. De R$ 47 por R$ 37 com o cupom CONTAGEM37 até 03/12/2026, último dia de inscrições. [Ver o curso](/assistente-administrativo-contagem-2026/)
+**Curso ESCUDO Contagem Assistente Administrativo 2026 em PDF:** 122 capítulos e 605 questões comentadas, de acordo com o Edital nº 01/2026 já retificado. R$ 47. Garantia de 7 dias. [Ver o curso](/assistente-administrativo-contagem-2026/)
 
 ## O que é o concurso de Contagem para Assistente Administrativo?
 
@@ -109,7 +109,7 @@ Chegue com documento oficial original com foto e caneta esferográfica de tinta 
 
 Sobre a legislação, o edital manda considerar o que estava em vigor até a data de publicação, 14 de agosto de 2026.
 
-**Curso ESCUDO Contagem Assistente Administrativo 2026 em PDF:** os Conhecimentos Específicos têm 48 capítulos, com a Lei 14.133 em oito deles. O curso cobre as cinco disciplinas do edital consolidado, com 2 simulados e 7 dias de garantia. De R$ 47 por R$ 37 com o cupom CONTAGEM37 até 03/12/2026. [Ver o curso](/assistente-administrativo-contagem-2026/)
+**Curso ESCUDO Contagem Assistente Administrativo 2026 em PDF:** os Conhecimentos Específicos têm 48 capítulos, com a Lei 14.133 em oito deles. O curso cobre as cinco disciplinas do edital consolidado, com 2 simulados e 7 dias de garantia, por R$ 47. [Ver o curso](/assistente-administrativo-contagem-2026/)
 
 ## Quais são as outras etapas?
 
@@ -129,7 +129,7 @@ Como os pesos são desiguais e há risco de eliminação por bloco zerado, o pla
 
 Uma conta ajuda: as 3 horas de prova incluem o preenchimento da Folha de Respostas. Reservando 15 minutos para passar o gabarito, sobram cerca de 3 minutos e 40 segundos por questão.
 
-**Curso ESCUDO Contagem Assistente Administrativo 2026 em PDF:** 605 questões inéditas de quatro alternativas, no formato da prova, com gabarito comentado. O Simulado 2 é liberado em 17/01/2027, uma semana antes da prova. De R$ 47 por R$ 37 com o cupom CONTAGEM37 até 03/12/2026. [Ver o curso](/assistente-administrativo-contagem-2026/)
+**Curso ESCUDO Contagem Assistente Administrativo 2026 em PDF:** 605 questões inéditas de quatro alternativas, no formato da prova, com gabarito comentado. O Simulado 2 é liberado em 17/01/2027, uma semana antes da prova. R$ 47. Garantia de 7 dias. [Ver o curso](/assistente-administrativo-contagem-2026/)
 
 ## Perguntas frequentes
 

@@ -16,7 +16,7 @@ O Concurso Público da Educação do Município de Porto Velho/RO tem 330 vagas 
 
 > **Resposta rápida:** 330 vagas para Professor Séries Iniciais (165 imediatas e 165 de cadastro de reserva), exigindo licenciatura plena em Pedagogia. Vencimento de R$ 3.847,97 por 30 horas semanais. Banca IBGP, taxa de R$ 130,00, inscrições encerradas em 16/11/2026. Prova objetiva em 06/12/2026, domingo, às 9h15, com 50 questões de A a E e sem redação.
 
-**Curso ESCUDO Professor Séries Iniciais SEMED Porto Velho 2026 em PDF:** 141 capítulos e 700 questões comentadas, de acordo com o edital. Cupom PROFESSOR37: R$ 37 até 11/11/2026 (preço cheio R$ 47). [Ver o curso](/professor-semed-porto-velho-2026/)
+**Curso ESCUDO Professor Séries Iniciais SEMED Porto Velho 2026 em PDF:** 141 capítulos e 700 questões comentadas, de acordo com o edital. R$ 47. Garantia de 7 dias. [Ver o curso](/professor-semed-porto-velho-2026/)
 
 ## O que é o concurso da SEMED de Porto Velho?
 
@@ -130,7 +130,7 @@ As duas normas de Porto Velho são o ponto em que o candidato de fora costuma pe
 
 O programa cita o "Currículo Referência, Educação Infantil e Ensino Fundamental" sem dizer de qual rede. Estude a BNCC como base e o Referencial Curricular de Rondônia como contexto local.
 
-**Curso ESCUDO Professor Séries Iniciais SEMED Porto Velho 2026 em PDF:** as cinco disciplinas do programa em 141 capítulos, com 700 questões de A a E comentadas, a legislação de Porto Velho transcrita e 2 simulados no formato da prova. Cupom PROFESSOR37: R$ 37 até 11/11/2026 (preço cheio R$ 47). [Ver o curso](/professor-semed-porto-velho-2026/)
+**Curso ESCUDO Professor Séries Iniciais SEMED Porto Velho 2026 em PDF:** as cinco disciplinas do programa em 141 capítulos, com 700 questões de A a E comentadas, a legislação de Porto Velho transcrita e 2 simulados no formato da prova. R$ 47. Garantia de 7 dias. [Ver o curso](/professor-semed-porto-velho-2026/)
 
 ## Quais são as outras etapas?
 
@@ -146,7 +146,7 @@ Como todas as questões valem 2 pontos, a prioridade é o retorno por hora e o r
 4. **Português e Raciocínio Lógico um pouco por dia.** São 40 pontos e dependem de treino, não de véspera.
 5. **Refaça as questões erradas** depois de alguns dias, lendo o comentário inteiro.
 
-**Curso ESCUDO Professor Séries Iniciais SEMED Porto Velho 2026 em PDF:** 141 capítulos, 700 questões comentadas e 2 simulados, com o Simulado 2 liberado em 29/11/2026, uma semana antes da prova. Cupom PROFESSOR37: R$ 37 até 11/11/2026 (preço cheio R$ 47). [Ver o curso](/professor-semed-porto-velho-2026/)
+**Curso ESCUDO Professor Séries Iniciais SEMED Porto Velho 2026 em PDF:** 141 capítulos, 700 questões comentadas e 2 simulados, com o Simulado 2 liberado em 29/11/2026, uma semana antes da prova. R$ 47. Garantia de 7 dias. [Ver o curso](/professor-semed-porto-velho-2026/)
 
 ## Perguntas frequentes
 

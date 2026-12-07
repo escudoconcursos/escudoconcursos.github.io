@@ -16,7 +16,7 @@ A Prefeitura de Curitiba abriu 250 vagas para Agente Administrativo, cargo de en
 
 > **Resposta rápida:** 250 vagas mais cadastro de reserva, vencimento de R$ 3.027,73 por 40 horas semanais, exigência de ensino médio. Banca: Fundação FAFIPA. Inscrições de 07/10 a 05/11/2026 (encerradas), taxa de R$ 100,00. Prova objetiva em fase única no dia 13/12/2026, com 40 questões e 4 horas. Passa quem fizer 60 dos 100 pontos (24 acertos).
 
-**Curso ESCUDO Agente Administrativo Curitiba 2026 em PDF:** 186 capítulos e 930 questões comentadas, de acordo com o Edital Normativo nº 4/2026, mais 2 simulados no formato da prova. De R$ 47 por R$ 37 com o cupom CURITIBA37 até 30/11/2026. [Ver o curso](/agente-administrativo-curitiba-2026/)
+**Curso ESCUDO Agente Administrativo Curitiba 2026 em PDF:** 186 capítulos e 930 questões comentadas, de acordo com o Edital Normativo nº 4/2026, mais 2 simulados no formato da prova. R$ 47. Garantia de 7 dias. [Ver o curso](/agente-administrativo-curitiba-2026/)
 
 ## O que é o concurso da Prefeitura de Curitiba?
 
@@ -123,7 +123,7 @@ Com a prova em 13 de dezembro e a data de hoje em 7 de novembro, restam pouco ma
 
 Um aviso sobre atualização: o edital manda considerar a redação vigente das normas à época de cada fase do certame (item 20.19). Estude as leis na versão atual, não em apostilas antigas.
 
-**Curso ESCUDO Agente Administrativo Curitiba 2026 em PDF:** 930 questões com cinco alternativas e gabarito comentado, e 2 simulados no formato da prova: o Simulado 1 é liberado na compra e o Simulado 2 em 06/12/2026, uma semana antes da prova. De R$ 47 por R$ 37 com o cupom CURITIBA37 até 30/11/2026. [Ver o curso](/agente-administrativo-curitiba-2026/)
+**Curso ESCUDO Agente Administrativo Curitiba 2026 em PDF:** 930 questões com cinco alternativas e gabarito comentado, e 2 simulados no formato da prova: o Simulado 1 é liberado na compra e o Simulado 2 em 06/12/2026, uma semana antes da prova. R$ 47. Garantia de 7 dias. [Ver o curso](/agente-administrativo-curitiba-2026/)
 
 ## Perguntas frequentes
 
