@@ -1412,6 +1412,13 @@
   {"item": "Navegação clicável", "img": "assets/img/pcpb/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "2 simulados inéditos de 80 questões", "img": "assets/img/pcpb/b-simulado", "alt": "Primeira página do Simulado 1"}
  ],
+ "pcgo-agente-escrivao-2027": [
+  {"item": "Legislação de Goiás em capítulos próprios, da Lei Orgânica da Polícia Civil ao Código de Ética", "img": "assets/img/pcgo/b-go", "alt": "Sumário da disciplina Legislação Estadual de Goiás"},
+  {"item": "Penal, Processo Penal e Legislação Especial em 53 capítulos", "img": "assets/img/pcgo/b-esp", "alt": "Sumário da disciplina Legislação Penal e Processual Penal Especial"},
+  {"item": "Pegadinhas e quadros", "img": "assets/img/pcgo/nao-confunda", "alt": "Quadros de atenção no capítulo sobre organizações criminosas"},
+  {"item": "Navegação clicável", "img": "assets/img/pcgo/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "2 simulados inéditos de 80 questões, com discursiva", "img": "assets/img/pcgo/b-simulado", "alt": "Primeira página do Simulado 1"}
+ ],
  "ppms-policial-penal-2026": [
   {"item": "Legislação de Mato Grosso do Sul em 5 capítulos", "img": "assets/img/ppms/b-ms", "alt": "Sumário da disciplina Legislação de Mato Grosso do Sul"},
   {"item": "Lei de Execução Penal em 5 capítulos", "img": "assets/img/ppms/b-lep", "alt": "Sumário da disciplina Lei de Execução Penal"},

@@ -74,6 +74,7 @@
     "pcrn-agente-2026": {"sigla": "Polícia Civil/RN", "cargo": "Agente", "uf": "RN"},
     "pmdf-soldado-2027": {"sigla": "PM/DF", "cargo": "Soldado", "uf": "DF", "ano": "2027"},
     "pcpb-escrivao-investigador-2026": {"sigla": "Polícia Civil/PB", "cargo": "Escrivão e Investigador", "uf": "PB"},
+    "pcgo-agente-escrivao-2027": {"sigla": "Polícia Civil/GO", "cargo": "Agente e Escrivão", "uf": "GO"},
     "ppms-policial-penal-2026": {"sigla": "Polícia Penal/MS", "cargo": "Policial Penal", "uf": "MS"},
     "pmmt-soldado-2026": {"sigla": "PMMT", "cargo": "Soldado PM", "uf": "MT"},
     "pjcmt-investigador-escrivao-2026": {"sigla": "Polícia Civil/MT", "cargo": "Investigador e Escrivão", "uf": "MT"},

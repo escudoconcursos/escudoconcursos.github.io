@@ -1792,6 +1792,29 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "pcgo-agente-escrivao-2027",
+      "atalho": "pcgo",
+      "carreira": "policial",
+      "tema": "tema-quartzo",
+      "tag": "Polícia Civil/GO 2027 · Pré-edital",
+      "titulo": "Agente e Escrivão da Polícia Civil de Goiás",
+      "itens": [
+        "139 capítulos e 675 questões comentadas",
+        "Legislação de Goiás, discursiva e 2 simulados de 80 questões"
+      ],
+      "imagem": "assets/img/produto-pcgo-agente-escrivao-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Agente e Escrivão da Polícia Civil de Goiás, Polícia Civil/GO 2027, 139 capítulos e 675 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "PCGO37",
+        "preco": 37,
+        "ate": "2027-01-31"
+      },
+      "prova": "2099-12-31",
+      "link": "pcgo-agente-escrivao-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "ppms-policial-penal-2026",
       "atalho": "ppms",
       "carreira": "policial",
