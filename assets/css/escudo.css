@@ -538,6 +538,8 @@ a.chip{text-decoration:none}
 .tema-rubi{--c:#FF235A; --cb:#FFA0B4; --cd:#A3122F; --cbtn1:#FFA0B4; --cbtn2:#FF235A; --cbtn-txt:#0B1A33}
 /* quartzo, PC-GO Agente e Escrivao 2027 (08/12/2026): rosa-claro (11:1 sobre o navy), botao com texto navy */
 .tema-quartzo{--c:#FFBFB2; --cb:#FFDCD4; --cd:#B8503E; --cbtn1:#FFDCD4; --cbtn2:#FFBFB2; --cbtn-txt:#0B1A33}
+/* pitaya, GM Sapucaia do Sul/RS 2027 (09/12/2026): rosa-choque, botao com texto navy */
+.tema-pitaya{--c:#FF0095; --cb:#FF99D0; --cd:#A8005F; --cbtn1:#FF99D0; --cbtn2:#FF0095; --cbtn-txt:#0B1A33}
 /* carmim, OAB 1ª fase 48º Exame (28/11/2026): vermelho da carteira (7,7:1 com texto branco no botão); a clara #E8A1AA dá 9:1 sobre o navy */
 .tema-carmim{--c:#A6192E; --cb:#E8A1AA; --cd:#6E0F1D; --cbtn1:#A6192E; --cbtn2:#6E0F1D; --cbtn-txt:#fff}
 /* inss, INSS Técnico do Seguro Social 2026 (21/11/2026): azul da logo do INSS (#007AC2, 4,6:1 com texto branco); a clara #6FC0EE dá 8,6:1 sobre o navy; verde #009A66 só na régua (--acce) */

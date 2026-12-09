@@ -117,6 +117,12 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "gm-sapucaia-do-sul-2027": [
+  {"item": "153 capítulos", "img": "assets/img/sapucaia/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "Lei Orgânica e Estatuto dos Servidores do Município", "img": "assets/img/sapucaia/b-legislacao", "alt": "Sumário da disciplina Noções de Legislação"},
+  {"item": "LC 27/2025 e Código de Conduta da Guarda", "img": "assets/img/sapucaia/b-lc27", "alt": "Sumário da disciplina LC 27/2025 e Código de Conduta da Guarda Municipal"},
+  {"item": "760 questões de A a E com gabarito comentado", "img": "assets/img/sapucaia/questoes", "alt": "Página de questões de A a E"}
+ ],
  "gcm-monte-mor-2027": [
   {"item": "159 capítulos", "img": "assets/img/gcm-monte-mor/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "Português e Matemática em 75 capítulos", "img": "assets/img/gcm-monte-mor/b-matematica", "alt": "Sumário da disciplina Matemática e Raciocínio Lógico"},

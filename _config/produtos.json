@@ -1061,6 +1061,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "gm-sapucaia-do-sul-2027",
+      "atalho": "sapucaia",
+      "carreira": "policial",
+      "tema": "tema-pitaya",
+      "tag": "GM Sapucaia do Sul/RS 2027 · INQC",
+      "titulo": "Guarda Municipal de Sapucaia do Sul/RS",
+      "itens": [
+        "153 capítulos e 760 questões comentadas de A a E",
+        "LC 27/2025, Lei Orgânica e Estatuto dos Servidores do Município"
+      ],
+      "imagem": "assets/img/produto-gm-sapucaia-do-sul-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Guarda Municipal de Sapucaia do Sul/RS, GM Sapucaia do Sul 2027, 153 capítulos e 760 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "SAPUCAIA37",
+        "preco": 37,
+        "ate": "2027-01-17"
+      },
+      "inscricoes_ate": "2027-01-17",
+      "prova": "2027-02-28",
+      "link": "gm-sapucaia-do-sul-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "gcm-monte-mor-2027",
       "atalho": "montemor",
       "carreira": "policial",

@@ -17,6 +17,7 @@
     "detranma-assistente-2027": {"sigla": "DETRAN/MA", "cargo": "Assistente de Trânsito", "uf": "MA", "ano": "2027"},
     "detranma-analista-2027": {"sigla": "DETRAN/MA", "cargo": "Analista de Trânsito", "uf": "MA", "ano": "2027"},
     "gcm-parnaiba-2027": {"sigla": "GCM Parnaíba", "cargo": "Guarda Civil Municipal", "uf": "PI", "ano": "2027"},
+    "gm-sapucaia-do-sul-2027": {"sigla": "GM Sapucaia do Sul", "cargo": "Guarda Municipal", "uf": "RS", "ano": "2027"},
     "gcm-monte-mor-2027": {"sigla": "GCM Monte Mor", "cargo": "Guarda Civil Municipal", "uf": "SP", "ano": "2027"},
     "aged-ma-auxiliar-fiscalizacao-2027": {"sigla": "AGED-MA", "cargo": "Auxiliar de Fiscalização Agropecuária", "uf": "MA", "ano": "2027"},
     "professor-seduc-sp-2026": {"sigla": "SEDUC/SP", "cargo": "Professor", "uf": "SP"},
