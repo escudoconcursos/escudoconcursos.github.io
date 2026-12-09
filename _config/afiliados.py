@@ -82,6 +82,7 @@ RECRUTAMENTO = {
     "pcrn-agente-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/4661A108687810",
     "pmdf-soldado-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/2608S108701712",
     "pcpb-escrivao-investigador-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/5241E108689048",
+    "pcgo-agente-escrivao-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/7129A108862133",
     "ppms-policial-penal-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/5844P108649892",
     "pmmt-soldado-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/2494S108682645",
     "pjcmt-investigador-escrivao-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/5356P108524741",
