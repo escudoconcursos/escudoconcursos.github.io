@@ -1,32 +1,32 @@
 ---
 slug: concurso-dpe-pb
 titulo_seo: "Concurso DPE-PB 2026 Técnico: edital, vagas, salário e prova"
-descricao: "DPE-PB Técnico da Defensoria: 9 vagas, R$ 4.042,50, banca FCC, inscrições até 13/11/2026 e prova em 28/02/2027. Veja a nota, o programa e como estudar."
+descricao: "DPE-PB Técnico da Defensoria: 9 vagas, R$ 4.042,50, banca FCC, inscrições reabertas até 04/01/2027 e prova em 28/02/2027. Veja a nota, o programa e como estudar."
 h1: "Concurso DPE-PB 2026 (Técnico da Defensoria): edital, vagas, salário e o que cai"
 curso_id: tecnico-defensoria-dpe-pb-2026
 orgao: Defensoria Pública do Estado da Paraíba (DPE-PB)
 banca: Fundação Carlos Chagas (FCC)
 situacao: edital aberto
 data_prova: 2027-02-28
-atualizado_em: 2026-11-07
-fontes: ["Edital nº 01/2026 de Abertura (publicado no Diário Oficial Eletrônico da DPE-PB em 18/09/2026)", "Editais de Retificação nº 02/2026 (29/09/2026) e nº 03/2026 (14/10/2026)"]
+atualizado_em: 2026-12-09
+fontes: ["Edital nº 01/2026 de Abertura (publicado no Diário Oficial Eletrônico da DPE-PB em 18/09/2026)", "Editais de Retificação nº 02/2026 (29/09/2026), nº 03/2026 (14/10/2026) e nº 04/2026 (27/11/2026)"]
 ---
 
-A Defensoria Pública da Paraíba abriu o seu primeiro concurso para servidores, e o cargo de nível médio é o de Técnico da Defensoria, com 9 vagas e vencimento inicial de R$ 4.042,50. As inscrições foram até 13/11/2026 (já encerradas), a banca é a Fundação Carlos Chagas (FCC) e a prova está marcada para 28/02/2027, em João Pessoa.
+A Defensoria Pública da Paraíba abriu o seu primeiro concurso para servidores, e o cargo de nível médio é o de Técnico da Defensoria, com 9 vagas e vencimento inicial de R$ 4.042,50. As inscrições foram reabertas pela Retificação nº 04/2026 e vão até 04/01/2027, a banca é a Fundação Carlos Chagas (FCC) e a prova está marcada para 28/02/2027, em João Pessoa.
 
-> **Resposta rápida:** Técnico da Defensoria (código A01), 9 vagas (2 reservadas a candidatos negros) mais cadastro de reserva, vencimento de R$ 4.042,50, exigência de ensino médio completo e taxa de R$ 103,00. Inscrições até 23h59 de 13/11/2026. Prova objetiva de 60 questões, em 28/02/2027, de manhã, com 3 horas. Não há redação. Habilitação com média ponderada de 6,00.
+> **Resposta rápida:** Técnico da Defensoria (código A01), 9 vagas (1 reservada a pessoa com deficiência e 2 a candidatos negros) mais cadastro de reserva, vencimento de R$ 4.042,50, exigência de ensino médio completo e taxa de R$ 103,00. Inscrições reabertas de 02/12/2026 a 04/01/2027, com a taxa paga até 05/01/2027. Prova objetiva de 60 questões, em 28/02/2027, de manhã, com 3 horas. Não há redação. Habilitação com média ponderada de 6,00.
 
 **Curso ESCUDO DPE-PB Técnico da Defensoria 2026 em PDF:** 133 capítulos e 660 questões comentadas, de acordo com o Edital nº 01/2026. Preço: R$ 47, com acesso imediato. [Ver o curso](/tecnico-defensoria-dpe-pb-2026/)
 
 ## O que é o concurso da DPE-PB 2026?
 
-É o I Concurso Público para provimento de vagas e formação de cadastro de reserva do Quadro de Servidores da Defensoria Pública do Estado da Paraíba, regido pelo Edital nº 01/2026 (Resolução 149/2025 do Conselho Superior). O edital foi assinado em 16/09/2026 e publicado no Diário Oficial Eletrônico da DPE-PB em 18/09/2026, e depois retificado duas vezes. Além do Técnico, o concurso tem vagas de Analista da Defensoria, de nível superior, que não são tratadas aqui.
+É o I Concurso Público para provimento de vagas e formação de cadastro de reserva do Quadro de Servidores da Defensoria Pública do Estado da Paraíba, regido pelo Edital nº 01/2026 (Resolução 149/2025 do Conselho Superior). O edital foi assinado em 16/09/2026 e publicado no Diário Oficial Eletrônico da DPE-PB em 18/09/2026, e depois retificado três vezes. Além do Técnico, o concurso tem vagas de Analista da Defensoria, de nível superior, que não são tratadas aqui.
 
 Segundo o Anexo I, o Técnico executa atribuições técnicas e administrativas de auxílio no atendimento ao público, atividades de suporte técnico e apoio administrativo em geral e apoio às atividades do cargo de Analista. O regime é estatutário, previsto na Lei Complementar estadual nº 205/2024 e, de forma subsidiária, na Lei Complementar estadual nº 58/2003. A jornada é de seis horas diárias corridas ou de oito horas com intervalo de duas horas.
 
 ## Quantas vagas e qual é o salário?
 
-O cargo A01 (Técnico da Defensoria, sem especialidade) tem **9 vagas**, das quais 2 são reservadas a candidatos negros. O edital não prevê reserva fixa de vaga para os outros grupos neste cargo, pela fração de cada reserva, mas o concurso forma cadastro de reserva. O vencimento inicial é de **R$ 4.042,50**, sem prejuízo das vantagens previstas em lei.
+O cargo A01 (Técnico da Defensoria, sem especialidade) tem **9 vagas**, das quais 1 é reservada a pessoa com deficiência (incluída pela Retificação nº 04/2026) e 2 a candidatos negros. O edital não prevê reserva fixa de vaga para os outros grupos neste cargo, pela fração de cada reserva, mas o concurso forma cadastro de reserva. O vencimento inicial é de **R$ 4.042,50**, sem prejuízo das vantagens previstas em lei.
 
 Vale por 2 anos, a contar da homologação, prorrogáveis uma vez por igual período.
 
@@ -38,7 +38,7 @@ Os requisitos principais do cargo são:
 - idade mínima de 18 anos;
 - demais condições do item 3.1 do edital.
 
-A taxa de inscrição do nível médio é de **R$ 103,00**. Há isenção para quem está no CadÚnico, para transplantados e doadores de família inscrita, para doadoras de leite materno e para doadores de medula óssea (incluída pela Retificação nº 02/2026), mas os prazos desses pedidos já passaram: foram em 28 e 29/09 e em 05 e 06/10/2026.
+A taxa de inscrição do nível médio é de **R$ 103,00**. Há isenção para quem está no CadÚnico, para transplantados e doadores de família inscrita, para doadoras de leite materno e para doadores de medula óssea (incluída pela Retificação nº 02/2026), mas os prazos desses pedidos já passaram: foram em 28 e 29/09, em 05 e 06/10/2026 e, na reabertura, em 02 e 03/12/2026. A Retificação nº 04/2026 incluiu doadores de sangue e mulheres vítimas de violência doméstica e familiar entre os isentos; o resultado desses pedidos sai em 11/12/2026 e, depois dos recursos, em 18/12/2026.
 
 ## Qual é o cronograma?
 
@@ -47,17 +47,19 @@ A taxa de inscrição do nível médio é de **R$ 103,00**. Há isenção para q
 | Publicação do Edital nº 01/2026 | 18/09/2026 |
 | Retificação nº 02/2026 | 29/09/2026 |
 | Retificação nº 03/2026 | 14/10/2026 |
+| Retificação nº 04/2026 (reabertura) | 27/11/2026 |
 | Início das inscrições | 28/09/2026, às 10h |
-| **Fim das inscrições** | **13/11/2026, às 23h59** |
-| Último dia para pagar a taxa | 16/11/2026 |
-| Edital de convocação com os locais de prova | 11/12/2026 |
+| Fim do primeiro período | 13/11/2026 |
+| **Inscrições reabertas** | **02/12/2026 a 04/01/2027** |
+| Último dia para pagar a taxa | 05/01/2027 |
+| Edital de convocação com os locais de prova | 18/02/2027 |
 | **Prova objetiva** | **28/02/2027 (domingo, manhã)** |
 | Gabarito e caderno de questões no site da FCC | 01/03/2027, a partir das 17h |
 | Recurso contra o gabarito | 02 e 03/03/2027 |
 | Resultado das provas | 28/04/2027 |
 | Resultado final (previsto) | 18/08/2027 |
 
-Faltam poucos dias para o fim das inscrições. As datas posteriores à prova podem mudar por retificação, então confirme sempre no site da FCC.
+As inscrições feitas até 13/11/2026 continuam valendo. As datas posteriores à prova podem mudar por retificação, então confirme sempre no site da FCC.
 
 ## Como é a prova?
 
@@ -79,7 +81,7 @@ No empate, a preferência é, nesta ordem: candidato com 60 anos ou mais, mais a
 
 ## O que cai em cada matéria?
 
-O programa está no Anexo II. A regra de corte é a legislação vigente até 18/09/2026, com as alterações em vigor naquela data. O edital admite cobrar norma posterior quando for "superveniente ou complementar" a um tópico já previsto.
+O programa está no Anexo II. O programa toma como base a legislação vigente até 18/09/2026, mas a Retificação nº 04/2026 mudou o item 18.2: a legislação com vigência posterior à publicação do edital também poderá ser objeto de avaliação. O edital admite cobrar norma posterior quando for "superveniente ou complementar" a um tópico já previsto.
 
 **Conhecimentos Gerais (20 questões)**
 
@@ -120,7 +122,7 @@ Depois de cada bloco, refaça as questões erradas alguns dias depois e leia o c
 ## Perguntas frequentes
 
 ### Até quando posso me inscrever no concurso da DPE-PB?
-Até as 23h59 de 13/11/2026, pela internet, no site da FCC. O pagamento da taxa de R$ 103,00 pode ser feito até 16/11/2026.
+Até 04/01/2027, pela internet, no site da FCC: a Retificação nº 04/2026 reabriu as inscrições em 02/12/2026. O pagamento da taxa de R$ 103,00 pode ser feito até 05/01/2027.
 
 ### Quando é a prova da DPE-PB?
 Em 28/02/2027, domingo, de manhã, em João Pessoa. A prova dura 3 horas e tem 60 questões objetivas.
@@ -138,6 +140,6 @@ Não. O cargo tem só a prova objetiva de 60 questões.
 O edital não informa. Só divide a prova em 20 questões de Conhecimentos Gerais e 40 de Conhecimentos Específicos.
 
 ### Quantas vagas são para o Técnico?
-São 9 vagas, 2 delas reservadas a candidatos negros, mais cadastro de reserva.
+São 9 vagas, 1 delas reservada a pessoa com deficiência e 2 a candidatos negros, mais cadastro de reserva.
 
 *Material independente, sem vínculo com a Defensoria Pública do Estado da Paraíba nem com a Fundação Carlos Chagas. Atualizado em 07/11/2026 com base no Edital nº 01/2026 e nas Retificações nº 02/2026 e nº 03/2026.*

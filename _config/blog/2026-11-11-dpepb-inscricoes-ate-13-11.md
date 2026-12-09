@@ -1,75 +1,82 @@
 ---
 slug: dpepb-inscricoes-ate-13-11
 tipo: noticia
-titulo_seo: "DPE-PB Técnico: locais de prova em 11/12 e prova em 28/02"
-descricao: "Inscrições do concurso DPE-PB encerradas. A FCC divulga os locais de prova em 11/12/2026 e a prova objetiva de Técnico da Defensoria é em 28/02/2027. Veja o que estudar."
-h1: "DPE-PB Técnico da Defensoria: locais de prova saem em 11/12 e a prova é em 28/02/2027"
+titulo_seo: "DPE-PB Técnico: inscrições reabertas até 04/01/2027"
+descricao: "A FCC reabriu as inscrições da DPE-PB: Técnico da Defensoria, 9 vagas, R$ 4.042,50, inscrição até 04/01/2027, taxa paga até 05/01 e prova mantida em 28/02/2027."
+h1: "DPE-PB Técnico da Defensoria: inscrições reabertas até 04/01/2027, com a prova mantida em 28/02"
 publicado: 2026-11-11
-atualizado_em: 2026-11-23
+atualizado_em: 2026-12-09
 curso_id: tecnico-defensoria-dpe-pb-2026
 guia: concurso-dpe-pb
-capa_titulo: "DPE-PB: prova em 28/02"
-capa_destaque: "28/02"
-valido_ate: 2027-02-28
-resumo: [["Órgão", "Defensoria Pública do Estado da Paraíba (DPE-PB)"], ["Banca", "Fundação Carlos Chagas (FCC)"], ["Cargo", "Técnico da Defensoria (A01), nível médio, 9 vagas e cadastro de reserva"], ["Inscrições", "Encerradas em 13/11/2026"], ["Locais de prova", "Edital de convocação em 11/12/2026"], ["Prova objetiva", "28/02/2027, domingo, de manhã"], ["Recurso contra o gabarito", "02 e 03/03/2027"]]
-fontes: [{"nome": "Edital nº 01/2026 de Abertura, DPE-PB (Fundação Carlos Chagas)", "url": "https://www.concursosfcc.com.br/concursos/dpepb126/edital_de_abertura_dpepb_16_09_2026.pdf"}, {"nome": "Edital nº 03/2026 de Retificação, DPE-PB (Fundação Carlos Chagas)", "url": "https://www.concursosfcc.com.br/concursos/dpepb126/dpepb126_edital_3_de_retificacao.pdf"}, {"nome": "Página do concurso na FCC", "url": "https://www.concursosfcc.com.br/concursos/dpepb126/"}]
+capa_titulo: "DPE-PB: inscrições reabertas"
+capa_destaque: "04/01"
+valido_ate: 2027-01-04
+resumo: [["Órgão", "Defensoria Pública do Estado da Paraíba (DPE-PB)"], ["Banca", "Fundação Carlos Chagas (FCC)"], ["Cargo", "Técnico da Defensoria (A01), nível médio, 9 vagas (1 para pessoa com deficiência e 2 para candidatos negros) e cadastro de reserva"], ["Vencimento inicial", "R$ 4.042,50"], ["Inscrições", "Reabertas de 02/12/2026 a 04/01/2027, só pela internet"], ["Taxa", "R$ 103,00, paga até 05/01/2027"], ["Prova objetiva", "28/02/2027, domingo, de manhã"]]
+calculado: ["09/12/2026", "81 dias", "11 semanas", "09/12", "05/01", "06/01", "02/02", "03/02", "27/02"]
+fontes: [{"nome": "Edital nº 04/2026 de Retificação, DPE-PB, de 27/11/2026: reabertura das inscrições (Fundação Carlos Chagas)", "url": "https://www.concursosfcc.com.br/concursos/dpepb126/dpepb126_edital_4_de_retificacao_27_11_2026.pdf"}, {"nome": "Edital nº 01/2026 de Abertura, DPE-PB (Fundação Carlos Chagas)", "url": "https://www.concursosfcc.com.br/concursos/dpepb126/edital_de_abertura_dpepb_16_09_2026.pdf"}, {"nome": "Edital nº 03/2026 de Retificação, DPE-PB (Fundação Carlos Chagas)", "url": "https://www.concursosfcc.com.br/concursos/dpepb126/dpepb126_edital_3_de_retificacao.pdf"}, {"nome": "Página do concurso na FCC", "url": "https://www.concursosfcc.com.br/concursos/dpepb126/"}]
 ---
 
-**Atualização em 23/11/2026:** As inscrições terminaram em 13/11. A próxima data é **11/12/2026, quando a FCC publica o edital de convocação com os locais de prova**. A **prova objetiva de Técnico da Defensoria é em 28/02/2027, domingo de manhã**, com recurso contra o gabarito em 02 e 03/03. Quem se inscreveu tem pouco mais de três meses: o peso de cada bloco e o que cai estão no [guia do concurso DPE-PB](../../concurso-dpe-pb/).
+**Atualização em 09/12/2026:** este texto foi reescrito. O **Edital nº 04/2026 de Retificação**, assinado em 27 de novembro de 2026 pela Defensora Pública-Geral, **reabriu as inscrições de 02/12/2026 a 04/01/2027**. A data de 11/12 para os locais de prova, citada antes aqui, deixou de valer: o edital de convocação agora sai em **18/02/2027**.
 
-Quem quer atender o público na **Defensoria Pública da Paraíba**, a instituição que leva a Justiça a quem não pode pagar advogado, tem até **sexta-feira, 13/11/2026, às 23h59 (horário de Brasília)** para se inscrever como **Técnico da Defensoria**. A inscrição é feita só no site da Fundação Carlos Chagas, a taxa é de **R$ 103,00** e o boleto pode ser pago até **16/11/2026**. A FCC não publicou prorrogação: a página do concurso, consultada na manhã desta quarta-feira, segue com o mesmo prazo e só os Editais nº 01, 02 e 03/2026.
+Quem perdeu o prazo de 13/11 ganhou uma segunda chance de entrar no primeiro quadro de servidores da **Defensoria Pública da Paraíba**, a instituição que leva a Justiça a quem não pode pagar advogado. As inscrições para **Técnico da Defensoria** estão abertas de novo até **04/01/2027**, só pela internet, no site da Fundação Carlos Chagas. A taxa continua **R$ 103,00**, agora paga até **05/01/2027**, e a **prova objetiva segue em 28/02/2027**, domingo de manhã. O vencimento inicial é de **R$ 4.042,50**.
 
-## O que muda depois de 13/11?
+## O que mudou com o Edital nº 04/2026?
 
-O prazo de 13/11 vale para três coisas ao mesmo tempo, e não só para a inscrição:
+| Ponto | Antes | Agora |
+|---|---|---|
+| Inscrições | até 13/11/2026 | reabertas de 02/12/2026 a 04/01/2027 |
+| Pagamento da taxa | até 16/11/2026 | até 05/01/2027 |
+| Edital de convocação com o local de prova | 11/12/2026 | 18/02/2027, com o Cartão Informativo |
+| Prova objetiva | 28/02/2027 | 28/02/2027 (mantida) |
+| Vaga do Técnico reservada a pessoa com deficiência | nenhuma | 1 das 9 |
+| Lei posterior ao edital | não era cobrada | pode ser cobrada |
 
-| O que fazer | Prazo |
-|---|---|
-| Preencher o formulário e enviar a foto | 13/11/2026, às 23h59 |
-| Pedir atendimento especial para a prova, com atestado | 13/11/2026, às 23h59 |
-| Concorrer como pessoa com deficiência, com laudo médico | 13/11/2026, às 23h59 |
-| Gerar o boleto | 16/11/2026, até 22h |
-| Pagar o boleto | 16/11/2026, no horário bancário |
+As inscrições feitas de 28/09/2026 a 13/11/2026 e as isenções deferidas depois dos recursos **continuam valendo**. Quem já se inscreveu não precisa fazer nada. Atenção a uma regra nova do item 4.4.5.2: quem fizer mais de uma inscrição para o mesmo período de prova fica só com a última, e as anteriores são canceladas.
 
-Ou seja, o boleto ganha três dias a mais, mas o formulário e os pedidos especiais não. Quem deixar o laudo ou o atestado para segunda-feira perde a vaga reservada ou o atendimento, mesmo pagando a taxa.
+## Ainda dá para pedir isenção da taxa?
 
-## Como fazer a inscrição na FCC
+Não para quem ainda não pediu. A retificação reabriu os pedidos só em 02 e 03/12/2026, e esse prazo acabou. O resultado desses pedidos sai em **11/12/2026** e, depois dos recursos, em **18/12/2026**, no site da FCC. A mesma retificação incluiu entre os isentos os doadores de sangue da rede pública da Paraíba (com no mínimo três doações nos doze meses anteriores ao edital) e as mulheres vítimas de violência doméstica e familiar no estado, amparadas pela Lei Estadual nº 14.372/2026.
 
-O caminho é o Portal do Candidato em www.concursosfcc.com.br, na página do concurso da DPE-PB. Os passos do item 4.4 do edital:
+## O que muda no estudo?
 
-1. Ler e aceitar o requerimento e preencher o formulário com o código **A01**, que é o do Técnico da Defensoria (sem especialidade).
-2. Enviar uma foto recente, de cabeça descoberta e com os ombros aparecendo.
-3. Gerar o boleto no próprio site da FCC e pagar em qualquer banco.
+A mudança mais importante para quem estuda está no item 18.2. O texto original dizia que a legislação com vigência depois da publicação do edital **não** seria cobrada. Pela retificação, a legislação com vigência posterior à publicação do edital **poderá ser objeto de avaliação**. Na prática, quem vai atender o público da Defensoria precisa acompanhar as leis novas até a véspera da prova, inclusive nas leis do programa, como o Estatuto da Criança e do Adolescente, Estatuto da Pessoa Idosa, Lei Maria da Penha, LGPD e licitações.
 
-Duas regras do edital pegam muita gente. A primeira: o pagamento só vale pelo boleto gerado no site da FCC, e não são aceitos depósito, transferência ou pagamento fora do prazo. Pagamento feito pela internet ou no caixa eletrônico depois do horário limite do banco no dia 16/11 entra no dia útil seguinte e não é considerado. A segunda: depois de efetivada a inscrição, não dá para trocar o código do cargo nem pedir a taxa de volta. Quem fizer mais de uma inscrição fica só com a última.
+Outra mudança é na posse. A retificação excluiu os itens 17.4 a 17.8, que previam exames de sanidade física e psiquiátrica e avaliação psicológica na perícia admissional. Para o candidato com deficiência, a perícia passa a só confirmar o enquadramento, e a compatibilidade com o cargo é avaliada no estágio probatório.
 
-## Quem pode se inscrever?
-
-O cargo pede ensino médio completo e idade mínima de 18 anos. O Técnico da Defensoria cuida do atendimento ao público, do suporte técnico e do apoio administrativo, e trabalha ao lado do Analista. A jornada é de seis horas corridas ou de oito com intervalo de duas, no regime estatutário da Lei Complementar estadual nº 205/2024.
-
-O pedido de isenção da taxa já passou: o resultado final saiu em 15/10/2026.
-
-## E depois da inscrição?
+## Quais são as próximas datas?
 
 | Etapa | Data |
 |---|---|
-| Resultado dos pedidos de atendimento especial e de vagas reservadas | 24/11/2026 |
-| Mesmo resultado, depois dos recursos | 01/12/2026 |
-| Edital de convocação com o local de prova | 11/12/2026 |
-| Prova objetiva, de manhã, em João Pessoa | 28/02/2027 |
+| Resultado da isenção reaberta | 11/12/2026 |
+| Resultado da isenção, depois dos recursos | 18/12/2026 |
+| **Fim das inscrições** | **04/01/2027** |
+| Último dia para pagar a taxa | 05/01/2027 |
+| Pedidos de condição especial e vagas reservadas deferidos | 20/01/2027 (depois dos recursos, 03/02/2027) |
+| Edital de convocação e Cartão Informativo | 18/02/2027 |
+| **Prova objetiva, de manhã** | **28/02/2027** |
 | Gabarito e questões no site da FCC, a partir das 17h | 01/03/2027 |
+| Recurso contra o gabarito | 02 e 03/03/2027 |
+| Resultado das provas | 28/04/2027 |
 
-Do fim das inscrições até a prova são cerca de três meses e meio. A prova tem 60 questões de cinco alternativas, sem redação para o Técnico, e é habilitado quem fizer média ponderada de 6,00. O que cai em cada matéria, o peso das duas provas e o corte de classificação estão no [guia do concurso DPE-PB](../../concurso-dpe-pb/).
+## Dá tempo de estudar até 28/02?
 
-O cupom DPEPB37 do curso ESCUDO para a DPE-PB também vence em 13/11/2026: o PDF sai por R$ 37 em vez de R$ 47 até sexta-feira.
+De hoje até a prova são **81 dias**, pouco mais de **11 semanas**. A prova tem 60 questões e habilita quem faz média 6,00, o equivalente a 36 acertos, mas só os mais bem colocados seguem no concurso. Como Conhecimentos Específicos tem 40 questões com peso 2, é ali que está a maior parte da nota. Uma divisão possível:
+
+| Período | Foco |
+|---|---|
+| 09/12 a 05/01 | Legislação da Defensoria, Direito Constitucional e Direito Administrativo |
+| 06/01 a 02/02 | Direitos Humanos, grupos vulneráveis, Direito do Consumidor e Administração Pública |
+| 03/02 a 27/02 | Revisão, questões da FCC e simulado cronometrado de 3 horas |
+
+Língua Portuguesa entra um pouco por dia nas três fases, porque é critério de desempate. O peso de cada prova e o programa completo estão no [guia do concurso DPE-PB](../../concurso-dpe-pb/), e o [curso ESCUDO para Técnico da Defensoria](/tecnico-defensoria-dpe-pb-2026/?src=blog-dpepb-inscricoes-ate-13-11) segue o edital com as matérias em capítulos e questões comentadas no padrão da FCC.
 
 ## Perguntas frequentes
 
-### Até quando vão as inscrições do concurso DPE-PB?
-Até 13/11/2026, às 23h59 no horário de Brasília, só pela internet, no site da Fundação Carlos Chagas.
+### As inscrições da DPE-PB foram reabertas?
+Sim. O Edital nº 04/2026 de Retificação reabriu as inscrições de 02/12/2026 a 04/01/2027, só pela internet, no site da Fundação Carlos Chagas. A taxa de R$ 103,00 pode ser paga até 05/01/2027.
 
-### Até quando posso pagar a taxa da DPE-PB?
-O boleto de R$ 103,00 pode ser gerado até as 22h de 16/11/2026 e precisa ser pago nesse mesmo dia, dentro do horário bancário.
+### Quem já se inscreveu precisa fazer de novo?
+Não. As inscrições feitas de 28/09/2026 a 13/11/2026 e as isenções deferidas depois dos recursos foram mantidas.
 
-### Ainda dá para pedir isenção da taxa?
-Não. Os pedidos de isenção foram feitos em setembro e outubro, e o resultado final, depois dos recursos, saiu em 15/10/2026.
+### A data da prova da DPE-PB mudou?
+Não. A prova objetiva continua em 28/02/2027, de manhã. O que mudou foi o edital de convocação com o local de prova, que passou para 18/02/2027.

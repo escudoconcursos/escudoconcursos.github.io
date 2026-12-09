@@ -82,7 +82,8 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - 30/11: PM-SC Soldado, locais de prova em 02/12.
 - ~~03/12: GM Campinas, resultado da isenção~~ (feito 03/12: resultado em 16/12; reescrever o post em 16 ou 17/12 com o resultado).
 - 05/12: DPE-AM Assistente, resultado da isenção em 10/12 (após recursos 18/12).
-- 09/12: DPE-PB Técnico, convocação com os locais de prova em 11/12.
+- ~~09/12: DPE-PB Técnico, convocação com os locais de prova em 11/12~~ (Retificação nº 04/2026 de 27/11 reabriu as inscrições até 04/01/2027 e passou a convocação para 18/02/2027; post de 11/11 reescrito em 09/12).
+- 16/02: DPE-PB Técnico, edital de convocação e Cartão Informativo em 18/02/2027.
 - 11/12: SEMUSA Porto Velho, prova e gabarito preliminar em 13/12.
 - 12/12: PM-SC Soldado, gabarito preliminar em 14/12; Curitiba Agente Administrativo, gabarito preliminar em 14/12.
 - 15/12: Banestes Técnico Bancário, convocação com os locais em 17/12.
