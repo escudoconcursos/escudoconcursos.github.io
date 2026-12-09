@@ -1,7 +1,7 @@
 ---
 curso_id: tecnico-defensoria-dpe-pb-2026
 pdf: assets/amostras/tecnico-defensoria-dpe-pb-2026.pdf
-atualizado_em: 2026-11-07
+atualizado_em: 2026-12-09
 ---
 
 ## Como é a prova e como usar esta apostila
@@ -33,20 +33,22 @@ Este material prepara você para o cargo de **Técnico da Defensoria, Sem Especi
 
 O Técnico da Defensoria faz, nas palavras do Anexo I do edital, **atribuições técnicas e administrativas de auxílio no atendimento ao público**, de suporte técnico e apoio administrativo em geral e de apoio às atividades do cargo de Analista da Defensoria. Na rotina isso significa receber e orientar o assistido, organizar o agendamento, protocolar e fazer tramitar documentos, apoiar o Defensor e o Analista nos núcleos de atuação e cuidar de tarefas administrativas da unidade, na capital ou no interior. Os capítulos usam essa rotina como cenário.
 
-São **9 vagas** para o cargo, das quais **2 ficam reservadas a candidatos negros**, e o concurso forma ainda **cadastro de reserva**. O requisito é o **ensino médio completo** (ou curso profissionalizante com habilitação de ensino médio), reconhecido pelo MEC, além de ter 18 anos e cumprir as demais condições do item 3.1 do edital. O **vencimento inicial é de R$ 4.042,50**, sem prejuízo das vantagens previstas em lei. A jornada é de seis horas diárias corridas ou de oito horas com intervalo de duas horas. O regime é o estatutário do Quadro de Pessoal Administrativo da DPE-PB, a **Lei Complementar estadual nº 205/2024**, com aplicação subsidiária da **Lei Complementar estadual nº 58/2003**.
+São **9 vagas** para o cargo, das quais **1 fica reservada a pessoa com deficiência** (incluída pela Retificação nº 04/2026) e **2 a candidatos negros**, e o concurso forma ainda **cadastro de reserva**. O requisito é o **ensino médio completo** (ou curso profissionalizante com habilitação de ensino médio), reconhecido pelo MEC, além de ter 18 anos e cumprir as demais condições do item 3.1 do edital. O **vencimento inicial é de R$ 4.042,50**, sem prejuízo das vantagens previstas em lei. A jornada é de seis horas diárias corridas ou de oito horas com intervalo de duas horas. O regime é o estatutário do Quadro de Pessoal Administrativo da DPE-PB, a **Lei Complementar estadual nº 205/2024**, com aplicação subsidiária da **Lei Complementar estadual nº 58/2003**.
 
 A taxa de inscrição para o nível médio é de **R$ 103,00**. O concurso vale por **2 anos** a partir da homologação, prorrogáveis uma vez por igual período.
 
 #### O calendário
 
-As inscrições são feitas só pela internet, no site da FCC, das 10h de **28/09/2026** às **23h59 de 13/11/2026**, com pagamento até **16/11/2026**. Os locais de prova saem no edital de convocação, previsto para 11/12/2026.
+As inscrições são feitas só pela internet, no site da FCC. O primeiro período foi de **28/09/2026** a **13/11/2026**, e a **Retificação nº 04/2026** (27/11/2026) reabriu as inscrições de **02/12/2026** a **04/01/2027**, com pagamento até **05/01/2027**. Quem se inscreveu no primeiro período não precisa fazer de novo. Os locais de prova saem no edital de convocação, previsto para 18/02/2027.
 
 - **16/09/2026:** Assinatura do Edital nº 01/2026
 - **18/09/2026:** Publicação no Diário Oficial Eletrônico da DPE-PB (data de corte da legislação)
 - **28/09/2026:** Início das inscrições
-- **13/11/2026:** Fim das inscrições, às 23h59
-- **16/11/2026:** Último dia para pagar a taxa
-- **11/12/2026:** Convocação para a prova, com os locais
+- **13/11/2026:** Fim do primeiro período de inscrições
+- **27/11/2026:** Retificação nº 04/2026, que reabre as inscrições
+- **02/12/2026 a 04/01/2027:** Inscrições reabertas
+- **05/01/2027:** Último dia para pagar a taxa
+- **18/02/2027:** Convocação para a prova, com os locais
 - **28/02/2027:** Prova objetiva, de manhã, em João Pessoa
 - **01/03/2027:** Gabarito e caderno de questões no site da FCC
 - **28/04/2027:** Resultado das provas objetivas
@@ -145,9 +147,9 @@ Leia o mapa antes da teoria. Na véspera, releia a revisão relâmpago e respond
 
 #### Revisão relâmpago
 
-- Cargo A01, Técnico da Defensoria, ensino médio completo, 9 vagas (2 para candidatos negros) e cadastro de reserva.
+- Cargo A01, Técnico da Defensoria, ensino médio completo, 9 vagas (1 para pessoa com deficiência e 2 para candidatos negros) e cadastro de reserva.
 - Vencimento inicial de R$ 4.042,50; taxa de R$ 103,00.
-- Inscrições até 23h59 de 13/11/2026; pagamento até 16/11/2026.
+- Inscrições reabertas até 04/01/2027; pagamento até 05/01/2027.
 - Prova em 28/02/2027, de manhã, 3 horas, 60 questões de A a E, em João Pessoa.
 - Gerais (20 questões) têm peso 1; Específicos (40 questões) têm peso 2.
 - Nota final = (NG + 2 × NE) ÷ 3, que equivale a acertos ÷ 6; aprovação com 6,00, ou 36 acertos, sem mínimo por prova.
