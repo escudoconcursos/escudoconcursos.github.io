@@ -5,15 +5,17 @@ titulo_seo: "DPE-AM Assistente: inscrições abrem hoje, 30/11, às 10h"
 descricao: "Inscrições da DPE-AM para Assistente Técnico Administrativo abrem hoje, 30/11, às 10h, no site da FCC. Taxa de R$ 100,00, isenção até 04/12 e prova em 07/03/2027."
 h1: "DPE-AM Assistente: inscrições abrem hoje, 30/11, às 10h, e o polo escolhido decide a cidade da prova"
 publicado: 2026-11-30
-atualizado_em: 2026-11-30
+atualizado_em: 2026-12-10
 curso_id: assistente-tecnico-dpe-am-2026
 guia: concurso-dpe-am-assistente
 capa_titulo: "DPE-AM Assistente: inscrições abrem 30/11"
 capa_destaque: "30/11"
 valido_ate: 2027-01-04
-resumo: [["Órgão", "Defensoria Pública do Estado do Amazonas, Assistente Técnico Administrativo (código A)"], ["Banca", "Fundação Carlos Chagas (Edital nº 01/2026)"], ["Vagas e salário", "1 vaga imediata em Manacapuru e cadastro de reserva em 12 polos do interior; R$ 4.713,02"], ["Inscrições", "10h de 30/11/2026 até 23h59 de 04/01/2027; taxa de R$ 100,00 paga até 05/01/2027"], ["Isenção da taxa", "pedido de 30/11 a 04/12/2026; resultado em 10/12/2026"], ["Prova objetiva", "07/03/2027, domingo, de manhã"]]
-fontes: [{"nome": "Edital nº 01/2026 do VI Concurso Público para o Quadro de Servidores Auxiliares da DPE-AM, Diário Oficial Eletrônico da DPE-AM, Edição 2763, de 30/10/2026 (inscrições no site da Fundação Carlos Chagas)", "url": "https://www.concursosfcc.com.br/"}]
+resumo: [["Órgão", "Defensoria Pública do Estado do Amazonas, Assistente Técnico Administrativo (código A)"], ["Banca", "Fundação Carlos Chagas (Edital nº 01/2026)"], ["Vagas e salário", "1 vaga imediata em Manacapuru e cadastro de reserva em 12 polos do interior; R$ 4.713,02"], ["Inscrições", "10h de 30/11/2026 até 23h59 de 04/01/2027; taxa de R$ 100,00 paga até 05/01/2027"], ["Isenção da taxa", "pedido de 30/11 a 04/12/2026; resultado em 11/12/2026, recurso em 14 e 15/12/2026"], ["Prova objetiva", "07/03/2027, domingo, de manhã"]]
+fontes: [{"nome": "Edital nº 01/2026 do VI Concurso Público para o Quadro de Servidores Auxiliares da DPE-AM, Diário Oficial Eletrônico da DPE-AM, Edição 2763, de 30/10/2026 (inscrições no site da Fundação Carlos Chagas)", "url": "https://www.concursosfcc.com.br/"}, {"nome": "Comunicado da Fundação Carlos Chagas de 08/12/2026 com as datas atualizadas da isenção", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/comunicado_divulgacao_novas_datas_isencao.pdf"}]
 ---
+
+**Atualização em 10/12/2026:** a FCC adiou o resultado da isenção de 10/12 para **11/12/2026**, com recurso de 14/12/2026 a 15/12/2026; o resultado após os recursos segue em 18/12/2026. Veja a [notícia do novo calendário da isenção](/noticias/dpeam-assistente-resultado-isencao-11-12/).
 
 As inscrições para **Assistente Técnico Administrativo** da **Defensoria Pública do Amazonas** abrem **hoje, 30/11/2026, às 10h**, pela internet, no site da Fundação Carlos Chagas, e vão até as **23h59 de 04/01/2027** (horário de Brasília). A taxa é de **R$ 100,00**, paga até 05/01/2027, e quem quer pedir isenção tem só até **04/12/2026**. A remuneração inicial é de **R$ 4.713,02** e a prova objetiva é em **07/03/2027**, domingo, de manhã.
 
@@ -39,7 +41,8 @@ O pedido de isenção da taxa de R$ 100,00 corre junto com o começo das inscri�
 | Etapa | Data |
 |---|---|
 | Pedido de isenção | 30/11 a 04/12/2026 |
-| Resultado da isenção | 10/12/2026 |
+| Resultado da isenção | 11/12/2026 |
+| Recurso contra o indeferimento | 14/12/2026 a 15/12/2026 |
 | Resultado após os recursos | 18/12/2026 |
 | Fim das inscrições | 23h59 de 04/01/2027 |
 | Último dia para pagar | 05/01/2027 |

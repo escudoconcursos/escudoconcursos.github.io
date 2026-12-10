@@ -57,7 +57,7 @@ O cargo exige **certificado de conclusão de ensino médio**, inclusive técnico
 |---|---|
 | Publicação do Edital nº 01/2026 | 30/10/2026 |
 | Pedido de isenção da taxa | 30/11 a 04/12/2026 |
-| Resultado da isenção / após recursos | 10/12/2026 / 18/12/2026 |
+| Resultado da isenção / recurso / após recursos | 11/12/2026 / 14 e 15/12/2026 / 18/12/2026 |
 | **Inscrições (internet)** | **10h de 30/11/2026 a 23h59 de 04/01/2027 (Brasília)** |
 | Último dia para pagar | 05/01/2027 |
 | Convocação e cartão informativo | 05/02/2027 |
@@ -81,7 +81,7 @@ A seleção do Assistente Técnico Administrativo tem **uma única prova**, a ob
 
 Cada prova vale de 0 a 10, e a nota final é a média ponderada, com peso 1 para os Gerais e peso 2 para os Específicos. **É habilitado quem tem nota final igual ou superior a 6,00** (item 9.3). O edital não fixa mínimo por prova nem por disciplina. No desempate, depois do critério do Estatuto da Pessoa Idosa, vale quem acertou mais questões de Conhecimentos Específicos, depois quem acertou mais de Língua Portuguesa e depois a maior idade.
 
-O edital não diz quantas questões cada disciplina tem dentro dos blocos. Na prova anterior do mesmo cargo (FCC, DPE-AM 2022), foram 14 de Língua Portuguesa, 6 de conhecimentos jurídicos e institucionais, 14 de Direito Administrativo, 15 de Direito Constitucional e 11 de Noções de Administração. É só uma referência: em 2026 o programa separou a Legislação da Defensoria e acrescentou Direito Antidiscriminatório.
+A Retificação nº 02/2026 (02/12/2026) passou a dividir os Conhecimentos Gerais: 12 questões de Língua Portuguesa, 4 de Legislação da Defensoria e 4 de Conhecimentos Jurídicos e Institucionais. Os Conhecimentos Específicos seguem com 40 questões, sem divisão por disciplina. Na prova anterior do mesmo cargo (FCC, DPE-AM 2022), foram 14 de Língua Portuguesa, 6 de conhecimentos jurídicos e institucionais, 14 de Direito Administrativo, 15 de Direito Constitucional e 11 de Noções de Administração. Em 2026 o programa separou a Legislação da Defensoria e acrescentou Direito Antidiscriminatório.
 
 ## O que cai em cada matéria?
 
