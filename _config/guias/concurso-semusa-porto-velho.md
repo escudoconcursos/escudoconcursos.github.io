@@ -12,9 +12,9 @@ atualizado_em: 2026-11-07
 fontes: ["Edital nº 25/2026 (publicado em 30/09/2026)", "Retificação nº 01, Edital nº 28/2026 (09/10/2026), republicada no AROM em 21/10/2026"]
 ---
 
-O Concurso Público da Saúde do Município de Porto Velho/RO tem 243 vagas para Assistente Administrativo e 209 para Técnico em Enfermagem, com prova do IBGP em 13 de dezembro de 2026, à tarde. As inscrições ainda estão abertas até 11 de novembro, às 16h (horário de Rondônia). Este guia cobre os dois cargos, que fazem a mesma prova, com 35 das 50 questões iguais.
+O Concurso Público da Saúde do Município de Porto Velho/RO tem 243 vagas para Assistente Administrativo e 209 para Técnico em Enfermagem, com prova do IBGP em 13 de dezembro de 2026, à tarde. As inscrições terminaram em 16 de novembro, às 16h (horário de Rondônia), depois da prorrogação da Retificação nº 02. Este guia cobre os dois cargos, que fazem a mesma prova, com 35 das 50 questões iguais.
 
-> **Resposta rápida:** Assistente Administrativo: 243 vagas (38 imediatas e 205 de cadastro), R$ 1.831,91, ensino médio e informática básica. Técnico em Enfermagem: 209 vagas (43 imediatas e 166 de cadastro), R$ 1.397,16, curso técnico e registro no Coren. Jornada de 40 horas, banca IBGP, taxa de R$ 105,00, inscrições até 11/11/2026. Prova objetiva em 13/12/2026, das 14h45 às 17h45, com 50 questões de A a E.
+> **Resposta rápida:** Assistente Administrativo: 243 vagas (38 imediatas e 205 de cadastro), R$ 1.831,91, ensino médio e informática básica. Técnico em Enfermagem: 209 vagas (43 imediatas e 166 de cadastro), R$ 1.397,16, curso técnico e registro no Coren. Jornada de 40 horas, banca IBGP, taxa de R$ 105,00, inscrições encerradas em 16/11/2026. Prova objetiva em 13/12/2026, das 14h45 às 17h45, com 50 questões de A a E.
 
 **Cursos ESCUDO para o concurso da SEMUSA em PDF:** [Assistente Administrativo](/assistente-semusa-porto-velho-2026/) (138 capítulos e 685 questões comentadas) e [Técnico em Enfermagem](/tecnico-enfermagem-porto-velho-2026/) (125 capítulos e 620 questões comentadas). Cada um custa R$ 47.
 
@@ -66,15 +66,15 @@ Pelo item 4.1.12.1 do edital, é possível se inscrever em mais de uma lotação
 
 ## Qual é o cronograma?
 
-O próprio edital avisa que o cronograma é preliminar e que as datas podem mudar. A Retificação nº 01 não alterou nenhuma delas, e as fontes consultadas não registram prorrogação.
+O próprio edital avisa que o cronograma é preliminar e que as datas podem mudar. A Retificação nº 02 (Edital nº 39/2026, de 11/11/2026) prorrogou as inscrições e o pagamento do boleto até 16/11/2026.
 
 | Etapa | Data |
 |---|---|
 | Publicação do Edital nº 25/2026 | 30/09/2026 |
 | Retificação nº 01 (Edital nº 28/2026) | 09/10/2026 |
 | Pedido de isenção da taxa | 13/10 a 15/10/2026 |
-| Inscrições | 13/10 a 11/11/2026, até as 16h |
-| Último dia para pagar o boleto | 12/11/2026 |
+| Inscrições | 13/10 a 16/11/2026, até as 16h |
+| Último dia para pagar o boleto | 16/11/2026 |
 | Prova objetiva e gabarito preliminar | 13/12/2026 |
 | Recurso contra as questões | 14/12 a 16/12/2026 |
 | Homologação do resultado final | Depois de 07/04/2027 |
@@ -140,7 +140,7 @@ O Assistente Administrativo tem 243 vagas (38 imediatas e 205 de cadastro). O T�
 O Assistente recebe R$ 1.831,91 e o Técnico em Enfermagem, R$ 1.397,16, com nota do edital garantindo o piso da enfermagem (Lei 14.434/2022). Como o piso será aplicado ao servidor municipal, confirme com a SEMUSA na nomeação.
 
 ### Ainda dá tempo de se inscrever?
-Sim, até as 16h (horário de Rondônia) de 11/11/2026, com boleto pago até 12/11. A taxa é de R$ 105,00.
+Não. As inscrições, prorrogadas pela Retificação nº 02, terminaram às 16h (horário de Rondônia) de 16/11/2026, com boleto pago até 16/11. A taxa era de R$ 105,00.
 
 ### Posso me inscrever em mais de uma lotação?
 Sim, no mesmo cargo, pagando a taxa de cada inscrição. A prova é a mesma.
