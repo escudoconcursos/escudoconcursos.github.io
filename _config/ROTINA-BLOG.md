@@ -84,8 +84,8 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - ~~05/12: DPE-AM Assistente, resultado da isenção em 10/12~~ (comunicado FCC de 08/12 passou para 11/12, recurso 14 e 15/12, após recursos 18/12; post `dpeam-assistente-resultado-isencao-11-12` de 10/12: reescrever em 11 ou 12/12 com o resultado e em 18/12 com o final).
 - ~~09/12: DPE-PB Técnico, convocação com os locais de prova em 11/12~~ (Retificação nº 04/2026 de 27/11 reabriu as inscrições até 04/01/2027 e passou a convocação para 18/02/2027; post de 11/11 reescrito em 09/12).
 - 16/02: DPE-PB Técnico, edital de convocação e Cartão Informativo em 18/02/2027.
-- 11/12: SEMUSA Porto Velho, prova e gabarito preliminar em 13/12.
-- 12/12: PM-SC Soldado, gabarito preliminar em 14/12; Curitiba Agente Administrativo, gabarito preliminar em 14/12.
+- ~~11/12: SEMUSA Porto Velho, prova e gabarito preliminar em 13/12~~ (feito 11/12).
+- ~~12/12: PM-SC Soldado, gabarito preliminar em 14/12; Curitiba Agente Administrativo, gabarito preliminar em 14/12~~ (feito 12/12: reescrever os dois posts em 14/12 com o gabarito).
 - 17/12: Unificado MA, isenção de 14 a 16/12 e resultado em 18/01/2027.
 - 19/12: UFBA Assistente, gabarito preliminar e caderno de questões em 21/12.
 - 28/12: PM-AL Soldado, locais de prova em 30/12.
