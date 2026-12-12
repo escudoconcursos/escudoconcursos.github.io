@@ -86,12 +86,12 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - 16/02: DPE-PB Técnico, edital de convocação e Cartão Informativo em 18/02/2027.
 - 11/12: SEMUSA Porto Velho, prova e gabarito preliminar em 13/12.
 - 12/12: PM-SC Soldado, gabarito preliminar em 14/12; Curitiba Agente Administrativo, gabarito preliminar em 14/12.
-- 15/12: Banestes Técnico Bancário, convocação com os locais em 17/12.
 - 17/12: Unificado MA, isenção de 14 a 16/12 e resultado em 18/01/2027.
 - 19/12: UFBA Assistente, gabarito preliminar e caderno de questões em 21/12.
 - 28/12: PM-AL Soldado, locais de prova em 30/12.
 - 02/01: CFO PMMG, locais de prova em 04/01/2027.
 - 04/01: GCM Santana/AP, locais de prova em 06/01/2027.
+- 04/01: Banestes Técnico Bancário, convocação com os locais em 06/01/2027 (corrigido em 12/12: o guia já trazia 06/01/2027, não 17/12).
 - 13/01: GCM Angra dos Reis e PC-AC, locais de prova em 15/01/2027.
 - 16/01: GCM Salvador e GCM Santana, gabarito preliminar em 18/01/2027; GM Marabá e GM Pedra Branca, cartão com o local de prova em 18/01/2027.
 - 23/01: GCM Angra, GM Marabá, GM São Gonçalo e PC-AC, gabarito preliminar em 25/01/2027.
