@@ -5,16 +5,19 @@ titulo_seo: "PC-AC Oficial Investigador: inscrições até 14/12 no IDECAN"
 descricao: "Inscrições do concurso PC-AC para Oficial Investigador abertas até 14/12 no IDECAN: 74 vagas, R$ 6.342,07 e taxa de R$ 105,00 paga até 15/12. Prova em 24/01/2027."
 h1: "PC-AC Oficial Investigador: inscrições abertas até 14/12 no IDECAN"
 publicado: 2026-11-10
-atualizado_em: 2026-11-23
+atualizado_em: 2026-12-13
 curso_id: pcac-oficial-investigador-2026
 guia: concurso-pc-ac
 ficha: 64-PCAC-Oficial-Investigador
 capa_titulo: "PC-AC: inscrições até 14/12"
 capa_destaque: "14/12"
 valido_ate: 2026-12-14
+calculado: ["13/12/2026", "23/11/2026"]
 resumo: [["Órgão", "Polícia Civil do Estado do Acre (PCAC), com a SEAD/AC"], ["Banca", "IDECAN"], ["Vagas", "74 imediatas (7 PcD) e cadastro reserva"], ["Remuneração", "R$ 6.342,07"], ["Inscrições", "11/11 a 14/12/2026; taxa de R$ 105,00 paga até 15/12"], ["Isenção", "Só em 11 e 12/11/2026"]]
 fontes: [{"nome": "Edital nº 001 SEAD/PCAC, de 05/11/2026, publicado no DOE/AC nº 14.388 em 06/11/2026 (IDECAN)", "url": "https://idecan.org.br/"}]
 ---
+
+**Atualização em 13/12/2026:** As inscrições terminam amanhã, segunda-feira, **14/12/2026**, no site do IDECAN, e a taxa de R$ 105,00 pode ser paga até 15/12/2026. Os locais de prova saem em 15/01/2027 e a prova é em 24/01/2027.
 
 **Atualização em 23/11/2026:** As inscrições abriram em 11/11 e seguem até **14/12/2026** no site do IDECAN, com a taxa de R$ 105,00 paga até 15/12. O prazo da isenção (11 e 12/11) já terminou. A prova é em 24/01/2027.
 
