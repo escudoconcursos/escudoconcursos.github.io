@@ -768,6 +768,33 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "pref-sjp-agente-administrativo-2027": [
+  {
+   "item": "Estatuto dos Servidores de São José dos Pinhais em 9",
+   "img": "assets/img/sjp-agente/b-leg",
+   "alt": "Sumário da disciplina Legislação, com o Estatuto dos Servidores e o ECA"
+  },
+  {
+   "item": "Redação em 5 capítulos",
+   "img": "assets/img/sjp-agente/b-redacao",
+   "alt": "Abertura da disciplina Prova Discursiva: Redação"
+  },
+  {
+   "item": "Teoria com recursos para memorizar",
+   "img": "assets/img/sjp-agente/nao-confunda",
+   "alt": "Quadro de atenção no meio da teoria do capítulo sobre o Estatuto dos Servidores"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/sjp-agente/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "2 simulados inéditos de 50",
+   "img": "assets/img/sjp-agente/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
  "agente-administrativo-curitiba-2026": [
   {
    "item": "Legislação Municipal de Curitiba em 17",

@@ -47,6 +47,7 @@
     "escrevente-tjsp-2026": {"sigla": "TJSP", "cargo": "Escrevente Técnico Judiciário", "uf": "SP"},
     "oficial-justica-tjsp-2026": {"sigla": "TJSP", "cargo": "Oficial de Justiça", "uf": "SP"},
     "assistente-administrativo-contagem-2026": {"sigla": "Contagem", "cargo": "Assistente Administrativo", "uf": "MG"},
+    "pref-sjp-agente-administrativo-2027": {"sigla": "São José dos Pinhais", "cargo": "Agente Administrativo", "uf": "PR", "ano": "2027"},
     "agente-administrativo-curitiba-2026": {"sigla": "Curitiba", "cargo": "Agente Administrativo", "uf": "PR"},
     "tecnico-bancario-banestes-2026": {"sigla": "Banestes", "cargo": "Técnico Bancário", "uf": "ES"},
     "tecnico-defensoria-dpe-pb-2026": {"sigla": "DPE-PB", "cargo": "Técnico da Defensoria", "uf": "PB"},

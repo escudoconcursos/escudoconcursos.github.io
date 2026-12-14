@@ -784,6 +784,30 @@
       "inscricoes_ate": "2027-01-04"
     },
     {
+      "id": "pref-sjp-agente-administrativo-2027",
+      "atalho": "sjp",
+      "carreira": "administrativo",
+      "tema": "tema-petroleo",
+      "tag": "Prefeitura de São José dos Pinhais/PR 2027 · Instituto AOCP",
+      "titulo": "Agente Administrativo de São José dos Pinhais",
+      "itens": [
+        "136 capítulos e 650 questões comentadas",
+        "Estatuto dos Servidores do município, redação e 2 simulados"
+      ],
+      "imagem": "assets/img/produto-pref-sjp-agente-administrativo-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Agente Administrativo, Prefeitura de São José dos Pinhais/PR 2027, 136 capítulos e 650 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "SJP37",
+        "preco": 37,
+        "ate": "2026-12-31"
+      },
+      "inscricoes_ate": "2027-02-11",
+      "prova": "2027-04-04",
+      "link": "pref-sjp-agente-administrativo-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "agente-administrativo-curitiba-2026",
       "atalho": "curitiba",
       "carreira": "administrativo",

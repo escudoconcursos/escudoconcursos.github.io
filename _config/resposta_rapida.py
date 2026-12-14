@@ -68,6 +68,13 @@ RAPIDAS = {
         "prova": "São 70 questões de múltipla escolha com cinco alternativas, de A a E: 30 de Conhecimentos Gerais (peso 1) e 40 de Específicos (peso 2). A nota final é (Gerais + 2 x Específicos) dividido por 3, e a média mínima é 6,00, sem nota mínima por disciplina.",
         "curso": "139 capítulos, 690 questões comentadas e 2 simulados",
     },
+    "pref-sjp-agente-administrativo-2027": {
+        "nome": "Prefeitura de São José dos Pinhais Agente Administrativo",
+        "quando": "A prova objetiva e a redação do concurso de Agente Administrativo da Prefeitura de São José dos Pinhais/PR estão previstas para 04/04/2027, de manhã, em Curitiba/PR, no mesmo turno de 4 horas, aplicadas pelo Instituto AOCP (Edital nº 545/2026). As inscrições vão de 14/12/2026 a 11/02/2027.",
+        "vagas": "São 15 vagas (12 de ampla concorrência, 1 para pessoa com deficiência e 2 para negros e indígenas) mais cadastro de reserva, com vencimento de R$ 3.563,92 para 40 horas semanais, vale-alimentação de R$ 1.250,04 e exigência de Ensino Médio completo. A taxa de inscrição é de R$ 100,00.",
+        "prova": "A objetiva tem 50 questões de múltipla escolha com cinco alternativas, de A a E, de 2 pontos cada: 10 de Língua Portuguesa, 10 de Matemática/Raciocínio Lógico, 5 de Informática, 10 de Legislação e 15 de Conhecimentos Específicos. É preciso fazer 60 dos 100 pontos e não zerar nenhuma disciplina. A redação vale 20 pontos (15 a 25 linhas, mínimo de 12). O curso em PDF da ESCUDO segue o edital item por item, com 136 capítulos, 650 questões comentadas e 2 simulados, e tem 7 dias de garantia pela Hotmart.",
+        "curso": "136 capítulos, 650 questões comentadas e 2 simulados",
+    },
     "agente-administrativo-curitiba-2026": {
         "nome": "Prefeitura de Curitiba Agente Administrativo",
         "quando": "A prova objetiva do concurso de Agente Administrativo da Prefeitura de Curitiba é em 13/12/2026, em fase única, aplicada pela Fundação FAFIPA (Edital Normativo nº 4/2026).",
