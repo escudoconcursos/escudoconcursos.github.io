@@ -201,12 +201,9 @@
         "Lei Seca do Edital",
         "Planilha de Estudos + App"
       ]
-    }
-  },
-  "_pendentes": {
-    "_leia": "Kits ainda sem checkout. Quando a Hotmart gerar a oferta do kit, mover o objeto para 'kits', preencher 'link' (https://pay.hotmart.com/D108475290L?checkoutMode=10&off=<oferta>&src=site) e rodar conversao.py, que troca o bloco escondido (data-kit-pendente) da página.",
+    },
     "gm-balneario-camboriu-2027": {
-      "link": "",
+      "link": "https://pay.hotmart.com/D108475290L?checkoutMode=10&off=1uoxqotx&src=site",
       "preco": "89,90",
       "separado": "112,60",
       "itens": [
@@ -217,5 +214,8 @@
         "Planilha de Estudos + App (R$ 9,90)"
       ]
     }
+  },
+  "_pendentes": {
+    "_leia": "Kits ainda sem checkout. Quando a Hotmart gerar a oferta do kit, mover o objeto para 'kits', preencher 'link' (https://pay.hotmart.com/D108475290L?checkoutMode=10&off=<oferta>&src=site) e rodar conversao.py, que troca o bloco escondido (data-kit-pendente) da página."
   }
 }
