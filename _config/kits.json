@@ -213,11 +213,9 @@
         "Lei Seca do Edital (R$ 12,90)",
         "Planilha de Estudos + App (R$ 9,90)"
       ]
-    }
-  },
-  "_pendentes": {
+    },
     "pmerj-cfo-2027": {
-      "link": "",
+      "link": "https://pay.hotmart.com/E108542323H?checkoutMode=10&off=6a7b0e5d&src=site",
       "preco": "129,90",
       "separado": "152,60",
       "itens": [
@@ -227,7 +225,9 @@
         "Lei Seca do Edital (R$ 12,90)",
         "Planilha de Estudos + App (R$ 9,90)"
       ]
-    },
+    }
+  },
+  "_pendentes": {
     "_leia": "Kits ainda sem checkout. Quando a Hotmart gerar a oferta do kit, mover o objeto para 'kits', preencher 'link' (https://pay.hotmart.com/D108475290L?checkoutMode=10&off=<oferta>&src=site) e rodar conversao.py, que troca o bloco escondido (data-kit-pendente) da página."
   }
 }
