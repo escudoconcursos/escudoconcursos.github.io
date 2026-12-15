@@ -1,5 +1,5 @@
 {
-  "_leia": "Vitrine da página inicial. Um objeto por curso. Depois de editar, rode: PYTHONIOENCODING=utf-8 python _config/vitrine.py && PYTHONIOENCODING=utf-8 python _config/aplicar.py. Datas em AAAA-MM-DD. A ordem da lista não importa: a vitrine ordena pela data mais próxima (cupom, inscrições, prova) e esconde o curso no dia seguinte à prova. carreira: policial (inclui PM, PC, PF, PRF, DEPEN, Polícia Penal, Guarda Municipal e Bombeiro), administrativo, saude, educacao, tribunais, fiscal.",
+  "_leia": "Vitrine da página inicial. Um objeto por curso. Depois de editar, rode: PYTHONIOENCODING=utf-8 python _config/vitrine.py && PYTHONIOENCODING=utf-8 python _config/aplicar.py. Datas em AAAA-MM-DD. A ordem da lista não importa: a vitrine ordena pela data mais próxima (cupom, inscrições, prova) e esconde o curso no dia seguinte à prova. suspenso (AAAA-MM-DD): concurso suspenso (ex.: Unificado MA, TCE-MA 14/12/2026); tirar inscricoes_ate, guardar em inscricoes_ate_suspensa e o cartão diz \"nova data a definir\". carreira: policial (inclui PM, PC, PF, PRF, DEPEN, Polícia Penal, Guarda Municipal e Bombeiro), administrativo, saude, educacao, tribunais, fiscal.",
   "carreiras": {
     "policial": "Policial",
     "administrativo": "Administrativo",
@@ -1081,8 +1081,10 @@
         "preco": 37,
         "ate": "2027-02-04"
       },
-      "inscricoes_ate": "2027-02-04",
+      "inscricoes_ate_suspensa": "2027-02-04",
       "prova": "2027-04-11",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "aged-ma-auxiliar-fiscalizacao-2027/",
       "botao": "Ver o curso"
     },
@@ -1177,8 +1179,10 @@
         "preco": 44.88,
         "ate": "2026-12-31"
       },
-      "inscricoes_ate": "2027-02-04",
+      "inscricoes_ate_suspensa": "2027-02-04",
       "prova": "2027-04-11",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "detranma-analista-2027/",
       "botao": "Ver o curso"
     },
@@ -1201,8 +1205,10 @@
         "preco": 37,
         "ate": "2026-12-31"
       },
-      "inscricoes_ate": "2027-02-04",
+      "inscricoes_ate_suspensa": "2027-02-04",
       "prova": "2027-04-11",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "detranma-assistente-2027/",
       "botao": "Ver o curso"
     },
@@ -1393,8 +1399,10 @@
         "preco": 37,
         "ate": "2027-01-29"
       },
-      "inscricoes_ate": "2027-01-29",
+      "inscricoes_ate_suspensa": "2027-01-29",
       "prova": "2027-04-04",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "professor-seduc-ma-2026/",
       "botao": "Ver o curso"
     },
@@ -1417,8 +1425,10 @@
         "preco": 37,
         "ate": "2027-01-29"
       },
-      "inscricoes_ate": "2027-01-29",
+      "inscricoes_ate_suspensa": "2027-01-29",
       "prova": "2027-04-04",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "assistente-tecnico-sead-ma-2026/",
       "botao": "Ver o curso"
     },
@@ -1441,8 +1451,10 @@
         "preco": 37,
         "ate": "2027-01-29"
       },
-      "inscricoes_ate": "2027-01-29",
+      "inscricoes_ate_suspensa": "2027-01-29",
       "prova": "2027-04-04",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "professor-lingua-portuguesa-seduc-ma-2026/",
       "botao": "Ver o curso"
     },
@@ -1465,8 +1477,10 @@
         "preco": 37,
         "ate": "2027-01-29"
       },
-      "inscricoes_ate": "2027-01-29",
+      "inscricoes_ate_suspensa": "2027-01-29",
       "prova": "2027-04-04",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "professor-geografia-seduc-ma-2026/",
       "botao": "Ver o curso"
     },
@@ -1489,8 +1503,10 @@
         "preco": 37,
         "ate": "2027-01-29"
       },
-      "inscricoes_ate": "2027-01-29",
+      "inscricoes_ate_suspensa": "2027-01-29",
       "prova": "2027-04-04",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "professor-matematica-seduc-ma-2026/",
       "botao": "Ver o curso"
     },
@@ -1513,8 +1529,10 @@
         "preco": 37,
         "ate": "2027-01-29"
       },
-      "inscricoes_ate": "2027-01-29",
+      "inscricoes_ate_suspensa": "2027-01-29",
       "prova": "2027-04-04",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "supervisao-escolar-seduc-ma-2026/",
       "botao": "Ver o curso"
     },

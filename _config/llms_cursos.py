@@ -47,7 +47,9 @@ def main():
             if isinstance(cupom, dict) and cupom.get("preco") and cupom.get("ate", "9999") >= HOJE:
                 txt += (" (R$ %s na pré-venda com o cupom %s, até sair o edital)" if p.get("prevenda") else " (R$ %s com o cupom %s)") % (("%.2f" % cupom["preco"]).replace(".", ",").replace(",00", ""), cupom.get("codigo", ""))
             partes.append(txt)
-        if p.get("prova") and p["prova"] != "2099-12-31":
+        if p.get("suspenso"):  # 15/12/2026: concurso suspenso (Unificado MA, TCE-MA)
+            partes.append("Concurso suspenso%s desde %s, sem data nova de inscrição e de prova" % ((" pelo " + p["suspenso_por"]) if p.get("suspenso_por") else "", data_br(p["suspenso"])))
+        elif p.get("prova") and p["prova"] != "2099-12-31":
             partes.append("Prova em " + data_br(p["prova"]))
         if p.get("inscricoes_ate"):
             partes.append(("Inscrições até " if p["inscricoes_ate"] >= HOJE else "Inscrições encerradas em ") + data_br(p["inscricoes_ate"]))
