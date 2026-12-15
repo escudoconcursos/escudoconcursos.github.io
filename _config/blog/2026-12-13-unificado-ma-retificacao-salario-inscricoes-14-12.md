@@ -1,20 +1,22 @@
 ---
 slug: unificado-ma-retificacao-salario-inscricoes-14-12
 tipo: noticia
-titulo_seo: "Unificado MA: Professor vai a R$ 4.219,88; inscrição 14/12"
-descricao: "Retificação de 11/12 do Concurso Unificado MA (FCC) sobe o vencimento de Professor e Supervisão para R$ 4.219,88. Isenção de 14 a 16/12 e inscrição até 29/01."
-h1: "Concurso Unificado MA: retificação sobe Professor e Supervisão para R$ 4.219,88, e isenção e inscrições abrem amanhã, 14/12"
+titulo_seo: "Unificado MA: Professor vai a R$ 4.219,88; concurso suspenso"
+descricao: "Retificação de 11/12 do Concurso Unificado MA (FCC) sobe o vencimento de Professor e Supervisão para R$ 4.219,88. Em 14/12 o concurso foi suspenso pelo TCE-MA."
+h1: "Concurso Unificado MA: retificação sobe Professor e Supervisão para R$ 4.219,88, e o concurso é suspenso em 14/12"
 publicado: 2026-12-13
-atualizado_em: 2026-12-13
+atualizado_em: 2026-12-15
 curso_id: professor-seduc-ma-2026
 guia: concurso-unificado-ma
 capa_titulo: "Unificado MA: Professor a R$ 4.219,88"
 capa_destaque: "R$ 4.219,88"
 valido_ate: 2026-12-16
 calculado: ["R$ 383,63", "R$ 2.301,76", "120,32%", "R$ 5.077,36", "R$ 9.297,24"]
-resumo: [["Órgão", "Governo do Maranhão (SEAD), vagas da SEDUC, IMESC, SEPLAN, STC e SEAD"], ["Banca", "Fundação Carlos Chagas (FCC)"], ["Professor e Supervisão Escolar", "R$ 4.219,88 de vencimento inicial, 40h (Edital nº 03/2026)"], ["Pedido de isenção", "das 10h de 14/12 às 23h59 de 16/12/2026"], ["Inscrições", "das 10h de 14/12/2026 às 23h59 de 29/01/2027; pagamento até 01/02/2027"], ["Prova", "04/04/2027"]]
+resumo: [["Órgão", "Governo do Maranhão (SEAD), vagas da SEDUC, IMESC, SEPLAN, STC e SEAD"], ["Banca", "Fundação Carlos Chagas (FCC)"], ["Professor e Supervisão Escolar", "R$ 4.219,88 de vencimento inicial, 40h (Edital nº 03/2026)"], ["Situação", "suspenso em 14/12/2026 por decisão do TCE-MA; isenção e inscrições não abriram"], ["Prova", "04/04/2027"]]
 fontes: [{"nome": "Edital nº 03/2026 de Retificação (SEAD/MA), de 11/12/2026, publicado no Diário Oficial do Estado em 11/12/2026", "url": "https://www.concursosfcc.com.br/concursos/seadm226/retificacao_-_concurso_1_assinado.pdf"}, {"nome": "Página do concurso na FCC (períodos de isenção e inscrição e valores da taxa)", "url": "https://www.concursosfcc.com.br/concursos/seadm226/index.html"}]
 ---
+
+**Atualização em 15/12/2026:** A SEAD e a FCC suspenderam o concurso em 14/12/2026, por decisão do TCE-MA: a isenção e as inscrições que abririam em 14/12 não abriram e ainda não há data nova. Veja [o que se sabe sobre a suspensão](../unificado-ma-suspenso-inscricoes-nao-abriram/). O salário e o conteúdo da retificação, abaixo, continuam valendo.
 
 O Governo do Maranhão publicou na sexta-feira, 11/12/2026, o **Edital nº 03/2026 de Retificação** do Concurso Unificado, e a mudança que mais pesa é no salário: o vencimento inicial de **Professor III (todas as áreas)** e de **Especialista em Educação, Supervisão Escolar** passa a ser **R$ 4.219,88** para 40 horas. E o prazo começa amanhã: o pedido de isenção vai das **10h de 14/12 às 23h59 de 16/12/2026**, e as inscrições, das **10h de 14/12/2026 às 23h59 de 29/01/2027**, no site da FCC.
 
@@ -61,6 +63,8 @@ A retificação também corrige trechos que tinham vindo de outro edital: onde o
 
 ## Como pedir a isenção de 14 a 16/12?
 
+**Este período foi suspenso em 14/12/2026, junto com o concurso.** As regras de isenção abaixo são as do edital e devem continuar valendo quando a FCC divulgar o novo prazo.
+
 A janela é curta: três dias, das 10h de segunda-feira, 14/12, às 23h59 de quarta-feira, 16/12/2026, no horário de Brasília. A taxa é de R$ 120,00 para Professor e Supervisão e de R$ 60,00 para Assistente Técnico. O edital admite a isenção para desempregado com renda familiar por pessoa de até R$ 100,00, doador de medula óssea, doador regular de sangue, eleitor convocado pela Justiça Eleitoral, jurado do Tribunal do Júri, doadora de leite materno e família do CadÚnico com renda de até meio salário-mínimo. O resultado dos pedidos sai em 18/01/2027.
 
 | Etapa | Data |
@@ -81,7 +85,7 @@ Para quem vai disputar Professor, o curso [Professor SEDUC/MA](/professor-seduc-
 Depois do Edital nº 03/2026, de 11/12/2026, o vencimento inicial de Professor III, em todas as áreas, é de R$ 4.219,88 para 40 horas. O Anexo VI lista ainda a Gratificação de Atividade de Magistério (GAM) de 120,32%.
 
 ### Quando abrem as inscrições do Concurso Unificado MA?
-Às 10h de 14/12/2026, no site da FCC, e vão até as 23h59 de 29/01/2027. O pagamento do DARE vai até 01/02/2027.
+Estavam marcadas para as 10h de 14/12/2026, mas não abriram: a SEAD e a FCC suspenderam o concurso em 14/12/2026, por decisão do TCE-MA, e a data nova ainda não foi divulgada.
 
 ### Até quando posso pedir isenção da taxa?
-Das 10h de 14/12 às 23h59 de 16/12/2026. O resultado dos pedidos sai em 18/01/2027.
+O período de 14/12 a 16/12/2026 foi suspenso junto com o concurso. O novo prazo sai no site da FCC e no Diário Oficial do Estado.
