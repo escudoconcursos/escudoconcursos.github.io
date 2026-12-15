@@ -18,6 +18,7 @@ CSS_VERSAO = "21"  # versão de assets/css/escudo.css que tem o estilo .liberaca
 
 SIMULADO1_PADRAO = "30 dias após a compra, para medir onde você está no meio da preparação."
 SIMULADO1 = {  # exceções por página: "slug": "texto"
+    "pmerj-cfo-2027": "na compra, para medir onde você está logo no início do estudo.",
     "policial-penal-pe-2026": "na compra, para medir onde você está logo no início do estudo.",
     "pmesp-soldado-2026": "na compra, para medir onde você está logo no início do estudo.",
     "gm-campinas-2026": "na compra, para medir onde você está logo no início do estudo.",
@@ -72,7 +73,7 @@ SIMULADO2 = {
     "policial-penal-pe-2026": "em 14/03/2027, 7 dias antes da prova, para o último teste.",
     "policial-penal-pr-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",
     "pmerj-soldado-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",
-    "pmerj-cfo-2027": "60 dias após a compra, porque ainda não há data de prova marcada.",
+    "pmerj-cfo-2027": "em 06/02/2027, 14 dias antes da prova, para o último teste.",
     "cbmerj-cadete-2027": "60 dias após a compra, porque ainda não há data de prova marcada.",
     "pmpa-soldado-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",
     "cbm-al-soldado-2026": "em 17/01/2027, 7 dias antes da prova, para o último teste.",
