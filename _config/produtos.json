@@ -1039,25 +1039,27 @@
       "inscricoes_ate": "2026-12-14"
     },
     {
-      "id": "gm-balneario-camboriu-2026",
+      "id": "gm-balneario-camboriu-2027",
       "atalho": "balneario",
       "carreira": "policial",
       "tema": "tema-laranja",
-      "tag": "GM Balneário Camboriú 2026 · Pré-edital",
+      "tag": "GM Balneário Camboriú 2027 · FURB",
       "titulo": "Guarda Municipal de Balneário Camboriú",
       "itens": [
-        "91 capítulos e 450 questões comentadas",
-        "2 simulados de 50 questões no molde da FURB"
+        "92 capítulos e 455 questões comentadas",
+        "2 simulados de 50 questões, no formato do Edital 001/2026"
       ],
-      "imagem": "assets/img/produto-gm-balneario-camboriu-2026.webp",
-      "alt": "Curso em PDF ESCUDO: Guarda Municipal de Balneário Camboriú/SC, GM Balneário Camboriú 2026, 91 capítulos e 450 questões comentadas",
-      "preco": 47,
+      "imagem": "assets/img/produto-gm-balneario-camboriu-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Guarda Municipal de Balneário Camboriú/SC, GM Balneário Camboriú 2026, 92 capítulos e 455 questões comentadas",
+      "preco": 57,
       "cupom": {
-        "codigo": "GMBC37",
-        "preco": 37,
-        "ate": "2026-12-31"
+        "codigo": "GMBC47",
+        "preco": 47,
+        "ate": "2027-02-03"
       },
-      "link": "gm-balneario-camboriu-2026/",
+      "inscricoes_ate": "2027-02-03",
+      "prova": "2027-02-28",
+      "link": "gm-balneario-camboriu-2027/",
       "botao": "Ver o curso"
     },
     {

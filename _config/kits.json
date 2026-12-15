@@ -202,5 +202,20 @@
         "Planilha de Estudos + App"
       ]
     }
+  },
+  "_pendentes": {
+    "_leia": "Kits ainda sem checkout. Quando a Hotmart gerar a oferta do kit, mover o objeto para 'kits', preencher 'link' (https://pay.hotmart.com/D108475290L?checkoutMode=10&off=<oferta>&src=site) e rodar conversao.py, que troca o bloco escondido (data-kit-pendente) da página.",
+    "gm-balneario-camboriu-2027": {
+      "link": "",
+      "preco": "89,90",
+      "separado": "112,60",
+      "itens": [
+        "Curso completo em PDF",
+        "Revisão Expressa (R$ 17,90)",
+        "Bateria Extra de Questões (R$ 14,90)",
+        "Lei Seca do Edital (R$ 12,90)",
+        "Planilha de Estudos + App (R$ 9,90)"
+      ]
+    }
   }
 }

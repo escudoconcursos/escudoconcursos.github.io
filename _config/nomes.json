@@ -11,7 +11,7 @@
     "gcm-salvador-2026": {"sigla": "GCM Salvador", "cargo": "Guarda Civil Municipal", "uf": "BA"},
     "gm-recife-2026": {"sigla": "GM Recife", "cargo": "Guarda Municipal", "uf": "PE"},
     "gm-joinville-2026": {"sigla": "GM Joinville", "cargo": "Guarda Municipal", "uf": "SC"},
-    "gm-balneario-camboriu-2026": {"sigla": "GM Balneário Camboriú", "cargo": "Guarda Municipal", "uf": "SC"},
+    "gm-balneario-camboriu-2027": {"sigla": "GM Balneário Camboriú", "cargo": "Guarda Municipal", "uf": "SC", "ano": "2027"},
     "gm-maraba-2026": {"sigla": "GCM Marabá", "cargo": "Guarda Municipal", "uf": "PA"},
     "gm-pedra-branca-do-amapari-2026": {"sigla": "GM Pedra Branca", "cargo": "Guarda Municipal", "uf": "AP"},
     "detranma-assistente-2027": {"sigla": "DETRAN/MA", "cargo": "Assistente de Trânsito", "uf": "MA", "ano": "2027"},
