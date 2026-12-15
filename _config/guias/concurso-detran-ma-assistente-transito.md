@@ -1,20 +1,22 @@
 ---
 slug: concurso-detran-ma-assistente-transito
 titulo_seo: "Concurso DETRAN-MA 2027: 55 vagas de Assistente de Trânsito"
-descricao: "Concurso DETRAN-MA 2027 para Assistente de Trânsito: 55 vagas, R$ 2.080,24 mais GAT, banca FCC, inscrições de 05/01 a 04/02/2027 e prova provável em 11/04/2027."
-h1: "Concurso DETRAN-MA 2027: 55 vagas de Assistente de Trânsito, R$ 2.080,24 e prova da FCC em 11/04/2027"
+descricao: "Concurso DETRAN-MA 2027 para Assistente de Trânsito: 55 vagas, R$ 2.080,24 mais GAT, banca FCC, concurso suspenso pelo TCE-MA em 14/12/2026, sem data nova de inscrição."
+h1: "Concurso DETRAN-MA 2027: 55 vagas de Assistente de Trânsito, R$ 2.080,24 e concurso suspenso pelo TCE-MA"
 curso_id: detranma-assistente-2027
 orgao: Departamento Estadual de Trânsito do Maranhão (DETRAN-MA), pela SEAD-MA
 banca: Fundação Carlos Chagas (FCC)
-situacao: edital aberto
+situacao: suspenso pelo TCE-MA
 data_prova: 2027-04-11
-atualizado_em: 2026-12-02
+atualizado_em: 2026-12-15
 fontes: ["Edital nº 01/2026 de Abertura de Inscrições, Secretaria de Estado da Administração do Maranhão (SEAD-MA), banca Fundação Carlos Chagas (código SEADM126), publicado no DOE-MA em 01/12/2026, com o Anexo V (conteúdo programático) e o Anexo VII (cronograma, datas previstas)"]
 ---
 
-O DETRAN-MA abriu concurso para Assistente de Trânsito, cargo de nível médio, com 55 vagas, vencimento inicial de R$ 2.080,24 mais a Gratificação de Atividade de Trânsito (GAT) e jornada de 30 horas. A banca é a Fundação Carlos Chagas (FCC), as inscrições vão de 5 de janeiro a 4 de fevereiro de 2027 e a prova objetiva está prevista para 11 de abril de 2027, pela manhã. O edital é o 2º do Concurso Unificado do Maranhão e reúne também AGED, IPREV, SEMA e FASE/MA. Um detalhe que decide muita gente: os Conhecimentos Específicos têm peso 2 e valem dois terços da nota.
+O DETRAN-MA abriu concurso para Assistente de Trânsito, cargo de nível médio, com 55 vagas, vencimento inicial de R$ 2.080,24 mais a Gratificação de Atividade de Trânsito (GAT) e jornada de 30 horas. A banca é a Fundação Carlos Chagas (FCC). Pelo cronograma original, as inscrições iriam de 5 de janeiro a 4 de fevereiro de 2027 e a prova objetiva seria em 11 de abril de 2027, pela manhã. O concurso, porém, foi suspenso pelo TCE-MA em 14/12/2026 e ainda não há data nova. O edital é o 2º do Concurso Unificado do Maranhão e reúne também AGED, IPREV, SEMA e FASE/MA. Um detalhe que decide muita gente: os Conhecimentos Específicos têm peso 2 e valem 75% da nota.
 
-> **Resposta rápida:** 55 vagas de Assistente de Trânsito (38 de ampla concorrência, 6 para pessoas com deficiência e 11 para pessoas negras), vencimento inicial de R$ 2.080,24 mais GAT, 30 horas semanais, ensino médio. Banca FCC, Edital nº 01/2026 da SEAD-MA. Inscrições de 05/01 a 04/02/2027, taxa de R$ 60,00. Prova objetiva provável em 11/04/2027, de manhã, com 50 questões de cinco alternativas (A a E): 20 de Conhecimentos Gerais (peso 1) e 30 de Específicos (peso 2), sem redação, habilitado com nota 6,00.
+> **Concurso suspenso.** Em 14/12/2026 a SEAD/MA e a FCC suspenderam o 2º edital do Concurso Unificado do Maranhão (AGED, DETRAN, IPREV, SEMA e FASE), em cumprimento a uma decisão do Tribunal de Contas do Estado (TCE-MA) de 11/12/2026. A isenção e as inscrições previstas para 05/01/2027 não serão recebidas enquanto durar a suspensão, e ainda não há data nova. A suspensão não mudou o conteúdo cobrado, então dá para seguir estudando enquanto sai a decisão. [Leia a notícia](/noticias/unificado-ma-suspenso-inscricoes-nao-abriram/)
+
+> **Resposta rápida:** 55 vagas de Assistente de Trânsito (38 de ampla concorrência, 6 para pessoas com deficiência e 11 para pessoas negras), vencimento inicial de R$ 2.080,24 mais GAT, 30 horas semanais, ensino médio. Banca FCC, Edital nº 01/2026 da SEAD-MA. Concurso suspenso pelo TCE-MA em 14/12/2026: as inscrições previstas de 05/01 a 04/02/2027 (taxa de R$ 60,00) e a prova de 11/04/2027 aguardam data nova. A prova objetiva terá, com 50 questões de cinco alternativas (A a E): 20 de Conhecimentos Gerais (peso 1) e 30 de Específicos (peso 2), sem redação, habilitado com nota 6,00.
 
 **Curso ESCUDO DETRAN-MA 2027 em PDF:** 141 capítulos, 700 questões comentadas e 2 simulados de 50 questões, com o CTB completo. De R$ 47 por R$ 37 com o cupom DETRANMA37 até 31/12/2026. [Ver o curso](/detranma-assistente-2027/)
 
@@ -47,7 +49,7 @@ O pedido de isenção é feito só pela internet, das 10h de 05/01 às 23h59 de 
 |---|---|
 | Publicação do edital | 01/12/2026 |
 | Pedido de isenção | 05/01 a 07/01/2027 |
-| Inscrições | 05/01 a 04/02/2027 |
+| Inscrições | 05/01 a 04/02/2027 (suspensas desde 14/12/2026) |
 | Último dia para pagar a inscrição | 05/02/2027 |
 | Convocação para as provas | 23/03/2027 |
 | Prova objetiva (de manhã, nível médio) | 11/04/2027 |
@@ -56,7 +58,7 @@ O pedido de isenção é feito só pela internet, das 10h de 05/01 às 23h59 de 
 | Heteroidentificação | 24/09 a 27/09/2027 |
 | Resultado final | 11/11/2027 |
 
-Todas as datas são previstas no Anexo VII e o cronograma está sujeito a alterações. As provas serão aplicadas em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís.
+Todas as datas são as do cronograma original (Anexo VII) e ficam sem efeito enquanto durar a suspensão de 14/12/2026. As provas serão aplicadas em Balsas, Barra do Corda, Caxias, Colinas, Imperatriz, Pinheiro e São Luís.
 
 ## Como é a prova?
 

@@ -1,20 +1,22 @@
 ---
 slug: concurso-aged-ma-auxiliar-fiscalizacao
 titulo_seo: "Concurso AGED-MA 2027: 37 vagas, R$ 2.132 e prova"
-descricao: "Concurso AGED-MA 2027 para Auxiliar de Fiscalização Agropecuária: 37 vagas, R$ 2.132,33, banca FCC, inscrições de 05/01 a 04/02/2027 e prova prevista em 11/04/2027."
-h1: "Concurso AGED-MA 2027: 37 vagas, R$ 2.132,33 e prova da FCC em 11/04/2027"
+descricao: "Concurso AGED-MA 2027 para Auxiliar de Fiscalização Agropecuária: 37 vagas, R$ 2.132,33, banca FCC, concurso suspenso pelo TCE-MA em 14/12/2026, sem data nova de inscrição."
+h1: "Concurso AGED-MA 2027: 37 vagas, R$ 2.132,33 e concurso suspenso pelo TCE-MA"
 curso_id: aged-ma-auxiliar-fiscalizacao-2027
 orgao: Agência Estadual de Defesa Agropecuária do Maranhão (AGED-MA)
 banca: FCC
-situacao: edital aberto
+situacao: suspenso pelo TCE-MA
 data_prova: 2027-04-11
-atualizado_em: 2026-12-02
+atualizado_em: 2026-12-15
 fontes: ["Edital nº 01/2026 de Abertura de Inscrições da SEAD-MA (2º edital do Concurso Unificado do Maranhão: AGED, DETRAN, IPREV, SEMA e FASE/MA), assinado em 30/11/2026 e publicado em 01/12/2026, com o Anexo I (atribuições), o Anexo V (conteúdo programático) e o Anexo VII (cronograma)"]
 ---
 
-A Agência Estadual de Defesa Agropecuária do Maranhão (AGED) abriu 37 vagas para o cargo 36, Auxiliar de Fiscalização Agropecuária, de nível médio, com vencimento inicial de R$ 2.132,33. O concurso é o 2º edital do Concurso Unificado do Maranhão, aplicado pela FCC: as inscrições vão de 05 de janeiro a 04 de fevereiro de 2027 e a prova objetiva está prevista para 11 de abril de 2027, pela manhã. Um detalhe que decide muita gente: 75% da nota vêm dos Específicos (30 questões de peso 2), e o programa traz um bloco de defesa animal e vegetal que um curso genérico não cobre.
+A Agência Estadual de Defesa Agropecuária do Maranhão (AGED) abriu 37 vagas para o cargo 36, Auxiliar de Fiscalização Agropecuária, de nível médio, com vencimento inicial de R$ 2.132,33. O concurso é o 2º edital do Concurso Unificado do Maranhão, aplicado pela FCC: pelo cronograma original, as inscrições iriam de 05 de janeiro a 04 de fevereiro de 2027 e a prova objetiva seria em 11 de abril de 2027, pela manhã. O concurso, porém, foi suspenso pelo TCE-MA em 14/12/2026 e ainda não há data nova. Um detalhe que decide muita gente: 75% da nota vêm dos Específicos (30 questões de peso 2), e o programa traz um bloco de defesa animal e vegetal que um curso genérico não cobre.
 
-> **Resposta rápida:** 37 vagas, contando o cadastro reserva (26 de ampla concorrência, 4 para pessoas com deficiência e 7 para pessoas negras), vencimento inicial de R$ 2.132,33, ensino médio e 40 horas semanais. Banca FCC, Edital nº 01/2026 da SEAD-MA. Inscrições das 10h de 05/01/2027 às 23h59 de 04/02/2027, taxa de R$ 60,00. Prova objetiva prevista para 11/04/2027, com 50 questões de cinco alternativas (A a E): 20 de Gerais (peso 1) e 30 de Específicos (peso 2), e nota mínima de 6,00.
+> **Concurso suspenso.** Em 14/12/2026 a SEAD/MA e a FCC suspenderam o 2º edital do Concurso Unificado do Maranhão (AGED, DETRAN, IPREV, SEMA e FASE), em cumprimento a uma decisão do Tribunal de Contas do Estado (TCE-MA) de 11/12/2026. A isenção e as inscrições previstas para 05/01/2027 não serão recebidas enquanto durar a suspensão, e ainda não há data nova. A suspensão não mudou o conteúdo cobrado, então dá para seguir estudando enquanto sai a decisão. [Leia a notícia](/noticias/unificado-ma-suspenso-inscricoes-nao-abriram/)
+
+> **Resposta rápida:** 37 vagas, contando o cadastro reserva (26 de ampla concorrência, 4 para pessoas com deficiência e 7 para pessoas negras), vencimento inicial de R$ 2.132,33, ensino médio e 40 horas semanais. Banca FCC, Edital nº 01/2026 da SEAD-MA. Concurso suspenso pelo TCE-MA em 14/12/2026: as inscrições previstas das 10h de 05/01/2027 às 23h59 de 04/02/2027 (taxa de R$ 60,00) e a prova de 11/04/2027 aguardam data nova. A prova objetiva terá com 50 questões de cinco alternativas (A a E): 20 de Gerais (peso 1) e 30 de Específicos (peso 2), e nota mínima de 6,00.
 
 **Curso ESCUDO AGED-MA 2027 em PDF:** 125 capítulos, questões comentadas de A a E, a legislação de defesa agropecuária (GTA, e-GTS, PTV, Lei 7.386/1999, Decretos 30.608/2014 e 22.806/2006) e a Lei 6.107/1994. De R$ 47 por R$ 37 com o cupom AGED37 até 04/02/2027. [Ver o curso](/aged-ma-auxiliar-fiscalizacao-2027/)
 
@@ -49,7 +51,7 @@ Datas prováveis do Anexo VII do edital:
 | Resultado da isenção | 22/01/2027 |
 | Recurso da isenção | 26 e 27/01/2027 |
 | Resultado final da isenção | 01/02/2027 |
-| Inscrições | 05/01 a 04/02/2027 |
+| Inscrições | 05/01 a 04/02/2027 (suspensas desde 14/12/2026) |
 | Edital de convocação para a prova | 23/03/2027 |
 | **Prova objetiva** | **11/04/2027** |
 | Gabarito e questões (a partir das 17h) | 12/04/2027 |

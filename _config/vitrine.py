@@ -123,6 +123,8 @@ def cartao(p):
     ev = json.dumps(eventos(p), ensure_ascii=False, separators=(",", ":"))
     brasao = ('<img class="tag-orgao" src="%s" width="61" height="80" alt="">' % e(p["brasao"])) if p.get("brasao") else ""
     prova = ("Prova %s %s" % ("provável em" if p.get("prova_provavel") else "em", ddmm(p["prova"], True))) if (p.get("prova") and p["prova"] != SEM_DATA) else "Prova: aguardando o edital novo"
+    if p.get("suspenso"):  # 15/12/2026 (Unificado MA suspenso pelo TCE-MA): sem inscrições e sem data de prova confirmada
+        prova = "Concurso suspenso%s desde %s: nova data a definir" % ((" pelo " + p["suspenso_por"]) if p.get("suspenso_por") else "", ddmm(p["suspenso"], True))
     itens = "".join("<li>%s</li>" % e(i) for i in p["itens"]) + "<li>%s</li>" % prova
     if c and p.get("prevenda"):
         valor = ('<p class="valor" data-cupom-ate="%sT23:59:59-03:00">De <s>R$ %s</s> por R$ %s na pré-venda (cupom %s)</p>\n'

@@ -103,7 +103,11 @@ def titulo_curto(meta, prods, limite=60):
     itens = [i.strip() for i in re.split(r",\s+|\s+e\s+", resto) if i.strip()]
     hoje = datetime.date.today().isoformat()
     fins = sorted(p.get("inscricoes_ate", "") for p in prods if p.get("inscricoes_ate", "") >= hoje)
-    if fins:
+    if any(p.get("suspenso") for p in prods):
+        # 15/12/2026: concurso suspenso (Unificado MA, TCE-MA): o título avisa a suspensão no lugar do prazo e da prova
+        por = next((p.get("suspenso_por") for p in prods if p.get("suspenso_por")), "")
+        itens = ["suspenso" + (" pelo " + por if por else "")] + [i for i in itens if "prova" not in i.lower() and "inscri" not in i.lower()]
+    elif fins:
         prazo = "inscrições até " + data_br(fins[0])[:5]
         itens = [prazo] + [i for i in itens if "edital" not in i.lower() and "inscri" not in i.lower()]
     else:
