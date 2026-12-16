@@ -46,6 +46,7 @@ RECRUTAMENTO = {
     "investigador-policia-civil-mg-pcmg-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/2102P108238085",
     "gm-recife-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/4551G108328444",
     "soldado-pmpr-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/9752P108251402",
+    "ses-df-especialista-saude-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/5548S109013890",
     "pref-sjp-agente-administrativo-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/0429A108949360",
     "agente-administrativo-curitiba-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/1323C108255689",
     "policial-penal-pr-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/0975P108171821",
