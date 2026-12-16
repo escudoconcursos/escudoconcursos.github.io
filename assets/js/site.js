@@ -335,7 +335,7 @@
         site_url: f.elements.site_url.value });
       var botao = f.querySelector("button"); botao.disabled = true; ok.textContent = "Enviando...";
       fetch(url, { method: "POST", mode: "no-cors", body: dados }).then(function () {
-        ok.textContent = "Pronto! Você está na lista do edital " + concurso + ". Avisamos no dia em que ele sair.";
+        ok.textContent = caixa.getAttribute("data-msg-ok") || ("Pronto! Você está na lista do edital " + concurso + ". Avisamos no dia em que ele sair.");
         f.reset();
       }).catch(porEmail).then(function () { botao.disabled = false; });
     });
