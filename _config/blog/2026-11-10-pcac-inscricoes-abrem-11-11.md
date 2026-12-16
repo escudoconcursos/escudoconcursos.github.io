@@ -1,66 +1,91 @@
 ---
 slug: pcac-inscricoes-abrem-11-11
 tipo: noticia
-titulo_seo: "PC-AC Oficial Investigador: inscrições até 14/12 no IDECAN"
-descricao: "Inscrições do concurso PC-AC para Oficial Investigador abertas até 14/12 no IDECAN: 74 vagas, R$ 6.342,07 e taxa de R$ 105,00 paga até 15/12. Prova em 24/01/2027."
-h1: "PC-AC Oficial Investigador: inscrições abertas até 14/12 no IDECAN"
+titulo_seo: "PC-AC: inscrições prorrogadas até 14/01 e prova em 28/02"
+descricao: "Concurso PC-AC prorrogado: inscrições no IDECAN até 14/01/2027, boleto até 15/01, isenção reaberta só até 16/12 e prova adiada para 28/02/2027."
+h1: "PC-AC Oficial Investigador: inscrições prorrogadas até 14/01/2027 e prova adiada para 28/02"
 publicado: 2026-11-10
-atualizado_em: 2026-12-13
+atualizado_em: 2026-12-16
 curso_id: pcac-oficial-investigador-2026
 guia: concurso-pc-ac
 ficha: 64-PCAC-Oficial-Investigador
-capa_titulo: "PC-AC: inscrições até 14/12"
-capa_destaque: "14/12"
-valido_ate: 2026-12-14
-calculado: ["13/12/2026", "23/11/2026"]
-resumo: [["Órgão", "Polícia Civil do Estado do Acre (PCAC), com a SEAD/AC"], ["Banca", "IDECAN"], ["Vagas", "74 imediatas (7 PcD) e cadastro reserva"], ["Remuneração", "R$ 6.342,07"], ["Inscrições", "11/11 a 14/12/2026; taxa de R$ 105,00 paga até 15/12"], ["Isenção", "Só em 11 e 12/11/2026"]]
-fontes: [{"nome": "Edital nº 001 SEAD/PCAC, de 05/11/2026, publicado no DOE/AC nº 14.388 em 06/11/2026 (IDECAN)", "url": "https://idecan.org.br/"}]
+capa_titulo: "PC-AC: inscrição até 14/01"
+capa_destaque: "14/01"
+valido_ate: 2027-01-14
+calculado: ["13/12/2026", "23/11/2026", "16/12/2026"]
+resumo: [["Órgão", "Polícia Civil do Estado do Acre (PCAC), com a SEAD/AC"], ["Banca", "IDECAN"], ["Vagas", "74 imediatas (7 PcD) e cadastro reserva"], ["Inscrições", "Prorrogadas até 14/01/2027; boleto pago até 15/01/2027"], ["Isenção reaberta", "15 e 16/12/2026; resultado preliminar em 29/12/2026"], ["Prova", "28/02/2027, objetiva e discursiva; locais em 19/02/2027"]]
+fontes: [{"nome": "Edital nº 002 SEAD/PCAC, de 10/12/2026: resultado final das isenções e retificação do cronograma", "url": "https://agencia.ac.gov.br/wp-content/uploads/2026/12/Edital-no-002-PCAC-Resultado-final-das-isencoes-e-retificacao-do-cronograma-10-12-2026.pdf"}, {"nome": "Agência de Notícias do Acre, 11/12/2026: governo prorroga as inscrições até janeiro", "url": "https://agencia.ac.gov.br/governo-prorroga-as-inscricoes-para-concurso-da-policia-civil-ate-janeiro/"}, {"nome": "Edital nº 001 SEAD/PCAC, de 05/11/2026, publicado no DOE/AC nº 14.388 em 06/11/2026 (IDECAN)", "url": "https://idecan.org.br/"}]
 ---
 
-**Atualização em 13/12/2026:** As inscrições terminam amanhã, segunda-feira, **14/12/2026**, no site do IDECAN, e a taxa de R$ 105,00 pode ser paga até 15/12/2026. Os locais de prova saem em 15/01/2027 e a prova é em 24/01/2027.
+**Atualização em 16/12/2026:** O Edital nº 002 SEAD/PCAC, de 10/12/2026, prorrogou as inscrições até **14/01/2027**, reabriu o pedido de isenção em **15 e 16/12/2026** e adiou a prova para **28/02/2027**. Esta página foi reescrita com o cronograma novo.
 
-**Atualização em 23/11/2026:** As inscrições abriram em 11/11 e seguem até **14/12/2026** no site do IDECAN, com a taxa de R$ 105,00 paga até 15/12. O prazo da isenção (11 e 12/11) já terminou. A prova é em 24/01/2027.
+**Atualização em 13/12/2026:** As inscrições terminariam em 14/12/2026, com a prova em 24/01/2027. Esse cronograma foi trocado pelo Edital nº 002 SEAD/PCAC (veja abaixo).
 
-Abrem nesta **quarta-feira, 11/11/2026**, no site do IDECAN, as inscrições do concurso da **Polícia Civil do Acre** para **Oficial Investigador de Polícia**: 74 vagas imediatas, remuneração de R$ 6.342,07 e taxa de **R$ 105,00**. O prazo de inscrição vai até 14/12/2026, mas o pedido de isenção da taxa tem janela curta: **só 11 e 12/11/2026**.
+**Atualização em 23/11/2026:** As inscrições abriram em 11/11 e o prazo da isenção (11 e 12/11) terminou.
 
-## Por que os dois primeiros dias importam
+Quem ia ficar de fora da **Polícia Civil do Acre** ganhou mais um mês. O Edital nº 002 SEAD/PCAC, de 10/12/2026, prorrogou as inscrições para **Oficial Investigador de Polícia** até **14/01/2027**, no site do IDECAN, com o boleto de **R$ 105,00** pago até 15/01/2027. O pedido de isenção foi reaberto, mas só em **15 e 16/12/2026**, e a prova objetiva e discursiva passou para **28/02/2027**.
 
-A maioria dos prazos deste concurso é longa: são mais de quatro semanas de inscrição e o boleto pode ser pago até 15/12/2026. A exceção é a isenção. Quem pretende pedir que a taxa não seja cobrada precisa fazer isso logo na abertura, em 11 ou 12/11, seguindo as hipóteses e os comprovantes que o Edital nº 001 SEAD/PCAC exige. Leia esse item do edital hoje, separe os documentos e deixe tudo pronto para enviar amanhã.
+## O que mudou no cronograma
+
+O Edital nº 002 mexeu só no Anexo II, o cronograma. Vagas, requisitos, conteúdo e taxa continuam os do Edital nº 001 SEAD/PCAC.
+
+| Etapa | Antes | Agora |
+|---|---|---|
+| Fim das inscrições | 14/12/2026 | 14/01/2027 |
+| Pagamento do boleto | 15/12/2026 | 15/01/2027 |
+| Locais de prova | 15/01/2027 | 19/02/2027 |
+| Prova objetiva e discursiva | 24/01/2027 | 28/02/2027 |
+
+## Isenção reaberta: o prazo é hoje
+
+Quem não pediu isenção em novembro tem uma segunda chance, mas curta: a reabertura vai de 15 a 16/12/2026. Confira no item de isenção do Edital nº 001 se você se encaixa em alguma hipótese e envie o pedido na Área do Candidato do IDECAN ainda hoje.
+
+| Etapa da isenção (reabertura) | Data |
+|---|---|
+| Pedido | 15 e 16/12/2026 |
+| Resultado preliminar | 29/12/2026 |
+| Recurso | 30 e 31/12/2026 |
+| Resultado definitivo | 13/01/2027 |
+
+Quem pediu isenção em novembro já pode ver o resultado definitivo, publicado em 10/12/2026, na Área do Candidato.
+
+## Datas até a prova
+
+| Etapa | Data |
+|---|---|
+| Inscrições | Até 14/01/2027 |
+| Envio de laudo (PcD) e pedido de atendimento especial | 14/01/2027 |
+| Último dia para pagar o boleto | 15/01/2027 |
+| Resultado preliminar das inscrições (PcD e atendimento especial) | 27/01/2027 |
+| Resultado definitivo das inscrições | 05/02/2027 |
+| Locais de prova | 19/02/2027 |
+| Prova objetiva e discursiva | 28/02/2027 |
+| Gabarito preliminar | 01/03/2027 |
 
 ## O cargo que você vai disputar
 
 O Oficial Investigador nasceu da unificação dos antigos cargos de escrivão e de agente de polícia, pela Lei Complementar estadual nº 496/2025. O perfil é de investigação apoiada em dados, documentos e movimentações financeiras. A lotação é por município, com preferência pelo interior do Acre, e o edital prevê permanência mínima de 5 anos.
-
-## Confira os requisitos antes de pagar
 
 | Requisito | O que o edital pede |
 |---|---|
 | Escolaridade | Curso superior completo em qualquer área |
 | Habilitação | CNH categoria mínima "AB" |
 | Idade | 18 anos, sem idade máxima |
-| Taxa | R$ 105,00, paga até 15/12/2026 |
+| Taxa | R$ 105,00 |
 
-Atenção à habilitação: categoria mínima "AB" quer dizer carro e moto. Quem tem só a categoria B não cumpre o requisito, então vale ler no edital em que etapa a CNH é cobrada antes de pagar a taxa.
+Atenção à habilitação: categoria mínima "AB" quer dizer carro e moto. Quem tem só a categoria B não cumpre o requisito.
 
-## Datas até a prova
+## Como usar as semanas a mais
 
-| Etapa | Data |
-|---|---|
-| Pedido de isenção | 11 e 12/11/2026 |
-| Inscrições | 11/11 a 14/12/2026 |
-| Pagamento da taxa | Até 15/12/2026 |
-| Locais de prova | 15/01/2027 |
-| Prova objetiva e discursiva | 24/01/2027, das 7h às 12h (horário do Acre) |
-
-As provas serão aplicadas em 13 cidades do estado, de Rio Branco a Cruzeiro do Sul, Tarauacá e Sena Madureira. São 100 questões objetivas e uma redação no mesmo turno de cinco horas, e os Conhecimentos Específicos respondem por 75% da nota objetiva. O detalhe de cada matéria está no [guia do concurso PC-AC](../../concurso-pc-ac/).
+O adiamento dá cerca de cinco semanas extras até a prova. São 100 questões objetivas e uma redação no mesmo turno, e os Conhecimentos Específicos respondem por 75% da nota objetiva: o tempo a mais rende mais ali e em simulados completos no tempo real de prova. O detalhe de cada matéria está no [guia do concurso PC-AC](../../concurso-pc-ac/).
 
 ## Perguntas frequentes
 
-### Quando abrem as inscrições da PC-AC?
-Em 11/11/2026, no site do IDECAN, e vão até 14/12/2026. A taxa de R$ 105,00 pode ser paga até 15/12/2026.
+### Até quando vão as inscrições da PC-AC?
+Até 14/01/2027, no site do IDECAN. O boleto de R$ 105,00 pode ser pago até 15/01/2027.
 
-### Até quando posso pedir isenção da taxa?
-Só em 11 e 12/11/2026. Depois disso, a inscrição só vale com o pagamento da taxa.
+### Ainda dá para pedir isenção da taxa?
+Só em 15 e 16/12/2026, na reabertura prevista no Edital nº 002 SEAD/PCAC. O resultado preliminar sai em 29/12/2026.
 
 ### Quando é a prova da PC-AC?
-Em 24/01/2027, domingo, das 7h às 12h no horário do Acre, com prova objetiva e discursiva no mesmo turno.
+Em 28/02/2027, com prova objetiva e discursiva no mesmo turno. Os locais saem em 19/02/2027.
