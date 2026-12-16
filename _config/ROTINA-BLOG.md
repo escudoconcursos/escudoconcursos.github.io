@@ -92,7 +92,10 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - 02/01: CFO PMMG, locais de prova em 04/01/2027.
 - 04/01: GCM Santana/AP, locais de prova em 06/01/2027.
 - 04/01: Banestes Técnico Bancário, convocação com os locais em 06/01/2027 (corrigido em 12/12: o guia já trazia 06/01/2027, não 17/12).
-- 13/01: GCM Angra dos Reis e PC-AC, locais de prova em 15/01/2027.
+- 13/01: GCM Angra dos Reis, locais de prova em 15/01/2027.
 - 16/01: GCM Salvador e GCM Santana, gabarito preliminar em 18/01/2027; GM Marabá e GM Pedra Branca, cartão com o local de prova em 18/01/2027.
-- 23/01: GCM Angra, GM Marabá, GM São Gonçalo e PC-AC, gabarito preliminar em 25/01/2027.
+- 23/01: GCM Angra, GM Marabá e GM São Gonçalo, gabarito preliminar em 25/01/2027.
+- 27/12: PC-AC, resultado preliminar da isenção reaberta em 29/12/2026 (Edital nº 002 SEAD/PCAC; reescrever pcac-inscricoes-abrem-11-11).
+- 17/02: PC-AC, locais de prova em 19/02/2027 (prova adiada para 28/02/2027 pelo Edital nº 002 SEAD/PCAC).
+- 26/02: PC-AC, gabarito preliminar em 01/03/2027.
 A cada nova etapa achada num edital ou retificação, acrescentar a linha aqui na ordem da data.
