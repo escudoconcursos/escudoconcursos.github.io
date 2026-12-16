@@ -784,6 +784,30 @@
       "inscricoes_ate": "2027-01-04"
     },
     {
+      "id": "ses-df-especialista-saude-2027",
+      "atalho": "sesdf",
+      "carreira": "saude",
+      "tema": "tema-jade",
+      "tag": "SES/DF 2027 · Cebraspe",
+      "titulo": "Especialista em Saúde da SES/DF",
+      "itens": [
+        "101 capítulos e 940 itens certo ou errado comentados",
+        "Conhecimentos gerais, discursiva e 2 simulados"
+      ],
+      "imagem": "assets/img/produto-ses-df-especialista-saude-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Especialista em Saúde, SES/DF 2027, 101 capítulos e 940 itens comentados",
+      "preco": 47,
+      "cupom": {
+        "codigo": "SESDF37",
+        "preco": 37,
+        "ate": "2027-03-09"
+      },
+      "inscricoes_ate": "2027-03-09",
+      "prova": "2027-05-02",
+      "link": "ses-df-especialista-saude-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "pref-sjp-agente-administrativo-2027",
       "atalho": "sjp",
       "carreira": "administrativo",

@@ -68,6 +68,13 @@ RAPIDAS = {
         "prova": "São 70 questões de múltipla escolha com cinco alternativas, de A a E: 30 de Conhecimentos Gerais (peso 1) e 40 de Específicos (peso 2). A nota final é (Gerais + 2 x Específicos) dividido por 3, e a média mínima é 6,00, sem nota mínima por disciplina.",
         "curso": "139 capítulos, 690 questões comentadas e 2 simulados",
     },
+    "ses-df-especialista-saude-2027": {
+        "nome": "SES/DF Especialista em Saúde",
+        "quando": "A prova objetiva e a discursiva do concurso de Especialista em Saúde da SES/DF estão previstas para 02/05/2027, à tarde, horário de Brasília, em 4 horas e 30 minutos, aplicadas pelo Cebraspe (Edital nº 1 SES/DF, de 15/12/2026). As inscrições vão de 17/02 a 09/03/2027.",
+        "vagas": "São 322 vagas imediatas e 2.057 de cadastro reserva, em 25 especialidades de nível superior, com remuneração de R$ 4.191,37 para 20 horas semanais. A taxa de inscrição é de R$ 108,00.",
+        "prova": "A P1, de conhecimentos gerais, tem 50 itens certo ou errado, iguais para todas as especialidades, e exige 10,00 pontos; cada item certo vale mais 1 e cada item errado vale menos 1. A P2, de conhecimentos específicos, tem 70 itens e é por especialidade. A discursiva (P3) é um texto de até 30 linhas, de 30 pontos, sobre tema comum. O curso em PDF da ESCUDO cobre a P1 e a P3, com 101 capítulos, 940 itens comentados e 2 simulados, e tem 7 dias de garantia pela Hotmart.",
+        "curso": "101 capítulos, 940 itens comentados e 2 simulados",
+    },
     "pref-sjp-agente-administrativo-2027": {
         "nome": "Prefeitura de São José dos Pinhais Agente Administrativo",
         "quando": "A prova objetiva e a redação do concurso de Agente Administrativo da Prefeitura de São José dos Pinhais/PR estão previstas para 04/04/2027, de manhã, em Curitiba/PR, no mesmo turno de 4 horas, aplicadas pelo Instituto AOCP (Edital nº 545/2026). As inscrições vão de 14/12/2026 a 11/02/2027.",

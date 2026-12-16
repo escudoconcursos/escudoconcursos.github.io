@@ -768,6 +768,33 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "ses-df-especialista-saude-2027": [
+  {
+   "item": "SUS e saúde pública em 37",
+   "img": "assets/img/sesdf-especialista/b-sus",
+   "alt": "Sumário da disciplina SUS e saúde pública, com 37 capítulos"
+  },
+  {
+   "item": "Discursiva e atualidades em 6",
+   "img": "assets/img/sesdf-especialista/b-discursiva",
+   "alt": "Abertura da disciplina Discursiva e atualidades"
+  },
+  {
+   "item": "Teoria com recursos para memorizar",
+   "img": "assets/img/sesdf-especialista/nao-confunda",
+   "alt": "Quadro Não confunda no meio da teoria do capítulo sobre a Lei 8.080/1990"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/sesdf-especialista/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "2 simulados inéditos de 50",
+   "img": "assets/img/sesdf-especialista/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
  "pref-sjp-agente-administrativo-2027": [
   {
    "item": "Estatuto dos Servidores de São José dos Pinhais em 9",
