@@ -112,7 +112,7 @@ RAPIDAS = {
     },
     "gm-pedra-branca-do-amapari-2026": {
         "nome": "GM Pedra Branca do Amapari Guarda Municipal",
-        "quando": "A prova objetiva do concurso da Guarda Municipal de Pedra Branca do Amapari é em 31/01/2027, à tarde, aplicada pelo Instituto Nazaré (Edital nº 01/2026, de 5 de novembro de 2026). As inscrições vão até 23/12/2026.",
+        "quando": "A prova objetiva do concurso da Guarda Municipal de Pedra Branca do Amapari estava marcada para 31/01/2027, à tarde, aplicada pelo Instituto Nazaré (Edital nº 01/2026, de 5 de novembro de 2026). Pelo cronograma original, as inscrições iriam até 23/12/2026. O concurso, porém, foi suspenso pela Prefeitura em 14/12/2026 (Decreto Municipal nº 270/2026), por 30 dias a princípio, e ainda não há data nova.",
         "vagas": "São 45 vagas: 28 de ampla concorrência, 2 para pessoas com deficiência e 15 de cadastro de reserva, com vencimento-base de R$ 1.972,19, nível médio e jornada de 40 horas semanais.",
         "prova": "A prova objetiva tem 60 questões de múltipla escolha com cinco alternativas, de A a E, com peso: Conhecimentos Específicos e Legislação valem 60 dos 100 pontos. É preciso fazer o mínimo em cada disciplina e pelo menos 50 pontos no total.",
         "curso": "123 capítulos, 610 questões comentadas e 2 simulados de 60 questões",
