@@ -1280,8 +1280,9 @@
         "preco": 37,
         "ate": "2026-12-23"
       },
-      "inscricoes_ate": "2026-12-23",
+      "inscricoes_ate_suspensa": "2026-12-23",
       "prova": "2027-01-31",
+      "suspenso": "2026-12-14",
       "link": "gm-pedra-branca-do-amapari-2026/",
       "botao": "Ver o curso"
     },
