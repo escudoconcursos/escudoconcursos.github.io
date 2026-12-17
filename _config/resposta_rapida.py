@@ -75,6 +75,13 @@ RAPIDAS = {
         "prova": "A P1, de conhecimentos gerais, tem 50 itens certo ou errado, iguais para todas as especialidades, e exige 10,00 pontos; cada item certo vale mais 1 e cada item errado vale menos 1. A P2, de conhecimentos específicos, tem 70 itens e é por especialidade. A discursiva (P3) é um texto de até 30 linhas, de 30 pontos, sobre tema comum. O curso em PDF da ESCUDO cobre a P1 e a P3, com 101 capítulos, 940 itens comentados e 2 simulados, e tem 7 dias de garantia pela Hotmart.",
         "curso": "101 capítulos, 940 itens comentados e 2 simulados",
     },
+    "trt23-tecnico-administrativo-2027": {
+        "nome": "TRT-23 Técnico Judiciário, Área Administrativa",
+        "quando": "As provas objetivas e a Redação do concurso de Técnico Judiciário, Área Administrativa, do TRT da 23ª Região (Mato Grosso) estão previstas para 16/05/2027, pela manhã, em Cuiabá, com duração total de 4 horas e 30 minutos, aplicadas pela FCC (Edital 01/2026, publicado em 16/12/2026). As inscrições vão de 11/01 a 12/02/2027.",
+        "vagas": "O edital forma cadastro reserva, sem vagas imediatas informadas para o cargo, e exige nível superior completo em qualquer área. A remuneração inicial é de R$ 9.776,71, mais auxílio-alimentação, e a taxa de inscrição é de R$ 100,00.",
+        "prova": "São 20 questões de Conhecimentos Básicos (peso 1), 40 de Conhecimentos Específicos (peso 3), todas de 5 alternativas, de A a E, sem desconto por erro, e uma Redação de 20 a 30 linhas. A nota das objetivas é a média ponderada, com mínimo de 6,00. O curso em PDF da ESCUDO cobre as 12 disciplinas e a Redação, com 211 capítulos e 1.040 questões comentadas, e tem 7 dias de garantia pela Hotmart.",
+        "curso": "211 capítulos e 1.040 questões comentadas",
+    },
     "pref-sjp-agente-administrativo-2027": {
         "nome": "Prefeitura de São José dos Pinhais Agente Administrativo",
         "quando": "A prova objetiva e a redação do concurso de Agente Administrativo da Prefeitura de São José dos Pinhais/PR estão previstas para 04/04/2027, de manhã, em Curitiba/PR, no mesmo turno de 4 horas, aplicadas pelo Instituto AOCP (Edital nº 545/2026). As inscrições vão de 14/12/2026 a 11/02/2027.",

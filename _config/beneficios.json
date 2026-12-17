@@ -795,6 +795,28 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "trt23-tecnico-administrativo-2027": [
+  {
+   "item": "Noções de Legislação em 13 capítulos:",
+   "img": "assets/img/trt23-tecnico/b-legislacao",
+   "alt": "Sumário de Noções de Legislação (TRT-23, CNJ e CSJT), com 13 capítulos"
+  },
+  {
+   "item": "Os Conhecimentos Específicos, que pesam o",
+   "img": "assets/img/trt23-tecnico/b-especificos",
+   "alt": "Sumário de Direito Constitucional, que abre os Conhecimentos Específicos"
+  },
+  {
+   "item": "A Redação do TRT-23:",
+   "img": "assets/img/trt23-tecnico/b-redacao",
+   "alt": "Capítulo 29, a Redação do TRT-23"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/trt23-tecnico/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  }
+ ],
  "pref-sjp-agente-administrativo-2027": [
   {
    "item": "Estatuto dos Servidores de São José dos Pinhais em 9",

@@ -808,6 +808,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "trt23-tecnico-administrativo-2027",
+      "atalho": "trt23",
+      "carreira": "tribunais",
+      "tema": "tema-pantanal",
+      "tag": "TRT-23/MT 2027 · FCC",
+      "titulo": "Técnico Judiciário do TRT-23, Área Administrativa",
+      "itens": [
+        "211 capítulos e 1.040 questões comentadas",
+        "Conhecimentos Específicos com peso 3 e Redação"
+      ],
+      "imagem": "assets/img/produto-trt23-tecnico-administrativo-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Técnico Judiciário, Área Administrativa, TRT-23/MT 2027, 211 capítulos e 1.040 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "TRT23MT37",
+        "preco": 37,
+        "ate": "2027-02-12"
+      },
+      "inscricoes_ate": "2027-02-12",
+      "prova": "2027-05-16",
+      "link": "trt23-tecnico-administrativo-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "pref-sjp-agente-administrativo-2027",
       "atalho": "sjp",
       "carreira": "administrativo",
