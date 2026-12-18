@@ -2052,21 +2052,22 @@
       "atalho": "pcto",
       "carreira": "policial",
       "tema": "tema-bordo",
-      "tag": "PC/TO 2026 · Pré-edital",
+      "tag": "PC/TO 2026 · Edital 1/2026 · Cebraspe",
       "titulo": "Oficial Investigador da PC do Tocantins",
       "itens": [
-        "160 capítulos e 780 questões comentadas",
-        "Estatuto da Polícia Civil do Tocantins e 2 simulados de 80 questões"
+        "204 capítulos e 1.000 questões comentadas",
+        "2 simulados de 80 questões e redação de até 15 linhas, no formato do Edital 1/2026"
       ],
       "imagem": "assets/img/produto-pcto-oficial-investigador-2026.webp",
-      "alt": "Curso em PDF ESCUDO: Oficial Investigador da Polícia Civil do Tocantins, PC/TO 2026, 160 capítulos e 780 questões comentadas",
-      "preco": 47,
+      "alt": "Curso em PDF ESCUDO: Oficial Investigador da Polícia Civil do Tocantins, PC/TO 2026, Edital 1/2026, 204 capítulos e 1.000 questões comentadas",
+      "preco": 57,
       "cupom": {
-        "codigo": "PCTO37",
-        "preco": 37,
-        "ate": "2026-12-31"
+        "codigo": "PCTO47",
+        "preco": 47,
+        "ate": "2027-02-01"
       },
-      "prova": "2099-12-31",
+      "inscricoes_ate": "2027-02-01",
+      "prova": "2027-04-25",
       "link": "pcto-oficial-investigador-2026/",
       "botao": "Ver o curso"
     },

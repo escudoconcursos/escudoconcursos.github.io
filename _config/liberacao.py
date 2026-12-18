@@ -89,7 +89,7 @@ SIMULADO2 = {
     "policial-penal-pb-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",
     "pmac-soldado-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",
     "cbmes-soldado-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",
-    "pcto-oficial-investigador-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",
+    "pcto-oficial-investigador-2026": "60 dias após a compra, para conferir a evolução antes da prova de 25/04/2027.",
     "pcpa-investigador-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",
     "pcpa-escrivao-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",
     "detranpr-agente-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",
