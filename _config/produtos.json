@@ -9,7 +9,7 @@
     "fiscal": "Fiscal",
     "bancaria": "Bancária",
     "oab": "OAB",
-    "contabilidade": "Contabilidade"
+    "contabilidade": "Contabilidade", "militar": "Forças Armadas"
   },
   "produtos": [
     {
@@ -829,6 +829,30 @@
       "inscricoes_ate": "2027-02-12",
       "prova": "2027-05-16",
       "link": "trt23-tecnico-administrativo-2027/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "eam-aprendiz-marinheiro-2027",
+      "atalho": "eam",
+      "carreira": "militar",
+      "tema": "tema-naval",
+      "tag": "EAM 2027 · Marinha do Brasil",
+      "titulo": "Aprendiz-Marinheiro da Marinha do Brasil",
+      "itens": [
+        "93 capítulos e 543 questões comentadas",
+        "Português, Matemática, Física, Química e Inglês"
+      ],
+      "imagem": "assets/img/produto-eam-aprendiz-marinheiro-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Aprendiz-Marinheiro, EAM 2027, Marinha do Brasil, 93 capítulos e 543 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "EAM37",
+        "preco": 37,
+        "ate": "2027-02-24"
+      },
+      "inscricoes_ate": "2027-02-24",
+      "prova": "2027-04-25",
+      "link": "eam-aprendiz-marinheiro-2027/",
       "botao": "Ver o curso"
     },
     {

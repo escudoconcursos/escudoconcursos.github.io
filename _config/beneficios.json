@@ -817,6 +817,28 @@
    "alt": "Sumário geral clicável da apostila"
   }
  ],
+ "eam-aprendiz-marinheiro-2027": [
+  {
+   "item": "Abertura sobre o concurso:",
+   "img": "assets/img/eam-aprendiz-marinheiro/b-prova",
+   "alt": "Capítulo 1: a tabela da prova objetiva e o que elimina"
+  },
+  {
+   "item": "A estratégia dos 40 pontos:",
+   "img": "assets/img/eam-aprendiz-marinheiro/b-estrategia",
+   "alt": "Capítulo 4: estratégia para os 40 pontos sem zerar disciplina"
+  },
+  {
+   "item": "Ciências com Física e Química,",
+   "img": "assets/img/eam-aprendiz-marinheiro/b-ciencias",
+   "alt": "Sumário de Física, que abre as Ciências"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/eam-aprendiz-marinheiro/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  }
+ ],
  "pref-sjp-agente-administrativo-2027": [
   {
    "item": "Estatuto dos Servidores de São José dos Pinhais em 9",

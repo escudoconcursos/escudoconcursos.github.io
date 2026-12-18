@@ -82,6 +82,13 @@ RAPIDAS = {
         "prova": "São 20 questões de Conhecimentos Básicos (peso 1), 40 de Conhecimentos Específicos (peso 3), todas de 5 alternativas, de A a E, sem desconto por erro, e uma Redação de 20 a 30 linhas. A nota das objetivas é a média ponderada, com mínimo de 6,00. O curso em PDF da ESCUDO cobre as 12 disciplinas e a Redação, com 211 capítulos e 1.040 questões comentadas, e tem 7 dias de garantia pela Hotmart.",
         "curso": "211 capítulos e 1.040 questões comentadas",
     },
+    "eam-aprendiz-marinheiro-2027": {
+        "nome": "EAM 2027 Aprendiz-Marinheiro",
+        "quando": "A prova escrita objetiva do CPAEAM/2027, da Marinha do Brasil, está marcada para 25/04/2027, com início às 10h30 (horário de Brasília) e duração de 4 horas, segundo o cronograma do edital de 17/12/2026. As inscrições vão de 25/01 a 24/02/2027, pela internet, com taxa de R$ 56,00.",
+        "vagas": "O edital oferece 1.000 vagas (840 para homens e 160 para mulheres) nas Escolas de Aprendizes-Marinheiros de Fortaleza, Vila Velha, Florianópolis e Olinda. Exige ensino médio concluído ou em conclusão e idade de 18 anos completos a menos de 22 em 30/06/2028. O Aprendiz-Marinheiro recebe bolsa-auxílio de R$ 1.424,26 durante o curso de formação.",
+        "prova": "São 50 questões de 2 pontos, em 4 horas: 15 de Língua Portuguesa, 15 de Matemática, 15 de Ciências (Física e Química) e 5 de Inglês. Fica eliminado quem tirar menos de 40 de 100 pontos ou zero em qualquer disciplina. O curso em PDF da ESCUDO cobre as 5 disciplinas, com 93 capítulos e 543 questões comentadas, e tem 7 dias de garantia pela Hotmart.",
+        "curso": "93 capítulos e 543 questões comentadas",
+    },
     "pref-sjp-agente-administrativo-2027": {
         "nome": "Prefeitura de São José dos Pinhais Agente Administrativo",
         "quando": "A prova objetiva e a redação do concurso de Agente Administrativo da Prefeitura de São José dos Pinhais/PR estão previstas para 04/04/2027, de manhã, em Curitiba/PR, no mesmo turno de 4 horas, aplicadas pelo Instituto AOCP (Edital nº 545/2026). As inscrições vão de 14/12/2026 a 11/02/2027.",
