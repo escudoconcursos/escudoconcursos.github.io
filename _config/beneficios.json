@@ -935,6 +935,12 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "bnb-analista-bancario-2027": [
+  {"item": "Operações de crédito em 12 capítulos,", "img": "assets/img/bnb-analista-bancario/b-credito", "alt": "Sumário de Crédito e Operações de Crédito"},
+  {"item": "Matemática e Raciocínio Lógico e Quantitativo em 26 capítulos", "img": "assets/img/bnb-analista-bancario/b-matematica", "alt": "Sumário de Matemática e Raciocínio Lógico e Quantitativo"},
+  {"item": "Navegação clicável: do sumário você vai", "img": "assets/img/bnb-analista-bancario/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "2 simulados inéditos de 60 questões", "img": "assets/img/bnb-analista-bancario/b-simulado", "alt": "Primeira página do Simulado 1"}
+ ],
  "tecnico-banco-central-2027": [
   {"item": "Fundamentos de Contabilidade em 20 capítulos,", "img": "assets/img/banco-central-tecnico/b-contabilidade", "alt": "Sumário de Fundamentos de Contabilidade"},
   {"item": "Sistema Financeiro Nacional e Banco Central em 7 capítulos", "img": "assets/img/banco-central-tecnico/b-sfn", "alt": "Sumário de Sistema Financeiro Nacional e Banco Central"},

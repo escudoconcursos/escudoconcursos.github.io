@@ -71,6 +71,7 @@ SIMULADO2 = {
     "trt4-tecnico-administrativo-2026": "60 dias após a compra, para o último teste.",
     "inss-tecnico-seguro-social-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",
     "tecnico-banco-central-2027": "60 dias após a compra, porque ainda não há data de prova marcada.",
+    "bnb-analista-bancario-2027": "60 dias após a compra, porque ainda não há data de prova marcada.",
     "policial-penal-pe-2026": "em 14/03/2027, 7 dias antes da prova, para o último teste.",
     "policial-penal-pr-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",
     "pmerj-soldado-2026": "60 dias após a compra, porque ainda não há data de prova marcada.",

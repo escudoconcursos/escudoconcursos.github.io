@@ -591,3 +591,6 @@ a.chip{text-decoration:none}
 .guia .pedido .btn{color:var(--cbtn-txt,#0B1A33);text-decoration:none}
 .guia .pedido .pedido-ok{color:var(--goldb);font-weight:700}
 .guia div.guia-curso p{color:var(--cream)}
+
+/* urucum, BNB Analista Bancario 1 2027 (18/12/2026): vermelho-alaranjado do Nordeste, botao com texto navy. Acrescentar ao fim de 07-site/assets/css/escudo.css no lancamento */
+.tema-urucum{--c:#E2492F; --cb:#F5A08E; --cd:#9A2412; --cbtn1:#F5A08E; --cbtn2:#E2492F; --cbtn-txt:#0B1A33}

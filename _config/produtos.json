@@ -511,6 +511,29 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "bnb-analista-bancario-2027",
+      "atalho": "bnb",
+      "carreira": "bancaria",
+      "tema": "tema-urucum",
+      "tag": "BNB 2027 · Pré-edital",
+      "titulo": "Analista Bancário do Banco do Nordeste",
+      "itens": [
+        "100 capítulos e 495 questões comentadas de A a E",
+        "2 simulados de 60 questões, no formato da prova de 2024"
+      ],
+      "imagem": "assets/img/produto-bnb-analista-bancario-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Analista Bancário do Banco do Nordeste, pré-edital 2027, 100 capítulos e 495 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "BNB37",
+        "preco": 37,
+        "ate": "2027-01-31"
+      },
+      "prova": "2099-12-31",
+      "link": "bnb-analista-bancario-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "inss-tecnico-seguro-social-2026",
       "atalho": "inss",
       "carreira": "administrativo",
