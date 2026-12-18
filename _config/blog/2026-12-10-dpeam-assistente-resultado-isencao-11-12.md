@@ -1,35 +1,43 @@
 ---
 slug: dpeam-assistente-resultado-isencao-11-12
 tipo: noticia
-titulo_seo: "DPE-AM Assistente: resultado da isenção sai em 11/12"
-descricao: "A FCC adiou para 11/12 o resultado da isenção da taxa da DPE-AM, com recurso em 14 e 15/12. E a Retificação nº 02 fixou 12 questões de Português na prova."
-h1: "DPE-AM Assistente: resultado da isenção passa para 11/12, e a retificação fixa 12 questões de Português"
+titulo_seo: "DPE-AM Assistente: isenção após recursos sai hoje, 18/12"
+descricao: "A FCC divulga em 18/12 o resultado final da isenção da DPE-AM. Quem seguir sem isenção gera o boleto de R$ 100,00 até 22h de 05/01/2027 e paga até 05/01."
+h1: "DPE-AM Assistente: resultado da isenção após os recursos sai hoje, 18/12; quem não conseguir paga até 05/01"
 publicado: 2026-12-10
-atualizado_em: 2026-12-10
+atualizado_em: 2026-12-18
 curso_id: assistente-tecnico-dpe-am-2026
 guia: concurso-dpe-am-assistente
-capa_titulo: "DPE-AM: isenção sai em 11/12"
-capa_destaque: "11/12"
-valido_ate: 2026-12-11
-calculado: ["02/12/2026", "08/12/2026"]
-resumo: [["Órgão", "Defensoria Pública do Estado do Amazonas, Assistente Técnico Administrativo"], ["Banca", "Fundação Carlos Chagas (Edital nº 01/2026 e Edital nº 02/2026, de retificação)"], ["Resultado da isenção", "11/12/2026, no site da FCC (antes previsto para 10/12)"], ["Recurso da isenção", "14 e 15/12/2026"], ["Resultado após recursos", "18/12/2026"], ["Inscrições", "até 23h59 de 04/01/2027; taxa de R$ 100,00 paga até 05/01/2027"]]
-fontes: [{"nome": "Comunicado da Fundação Carlos Chagas de 08/12/2026 com as datas atualizadas da isenção (VI Concurso de Servidores Auxiliares da DPE-AM)", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/comunicado_divulgacao_novas_datas_isencao.pdf"}, {"nome": "Edital nº 02/2026, de Retificação, de 02/12/2026 (capítulo 7, item 7.1)", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/edital_02_2026_retificacao_assinado.pdf"}]
+capa_titulo: "DPE-AM: isenção final sai hoje"
+capa_destaque: "18/12"
+valido_ate: 2027-01-05
+calculado: ["02/12/2026", "08/12/2026", "14/12/2026"]
+resumo: [["Órgão", "Defensoria Pública do Estado do Amazonas, Assistente Técnico Administrativo"], ["Banca", "Fundação Carlos Chagas (Edital nº 01/2026 e Edital nº 02/2026, de retificação)"], ["Resultado da isenção após os recursos", "18/12/2026, no site da FCC"], ["Isenção negada em definitivo", "boleto gerado até 22h de 05/01/2027; taxa de R$ 100,00 paga até 05/01/2027"], ["Inscrições", "até 23h59 de 04/01/2027"], ["Prova objetiva", "07/03/2027 (prevista no cronograma)"]]
+fontes: [{"nome": "Comunicado da Fundação Carlos Chagas de 08/12/2026 com as datas atualizadas da isenção (VI Concurso de Servidores Auxiliares da DPE-AM)", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/comunicado_divulgacao_novas_datas_isencao.pdf"}, {"nome": "Edital nº 02/2026, de Retificação, de 02/12/2026 (capítulo 7, item 7.1)", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/edital_02_2026_retificacao_assinado.pdf"}, {"nome": "Página do concurso DPE-AM na Fundação Carlos Chagas (cronograma da isenção, atualizada em 14/12/2026)", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/index.html"}, {"nome": "Edital nº 01/2026, de abertura (itens 4.4.2.3, 4.16 a 4.18 e Anexo III, cronograma)", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/edital_de_abertura_dpeam_servidores_revisado_30_10_2026__2_.pdf"}]
 ---
+Atualização em 18/12/2026: o resultado da isenção saiu em 11/12 e o prazo de recurso terminou em 15/12. Este texto passou a tratar do resultado após os recursos, que a FCC divulga hoje, e do boleto para quem não conseguiu a isenção.
 
-Quem pediu isenção da taxa de **R$ 100,00** no concurso de **Assistente Técnico Administrativo da Defensoria Pública do Amazonas** vai esperar um dia a mais: em comunicado de **08/12/2026**, a Fundação Carlos Chagas passou a divulgação do resultado de 10/12 para **11/12/2026**, sexta-feira, no site da FCC. O prazo de recurso contra o indeferimento é de **14/12/2026 a 15/12/2026**, e o resultado após os recursos continua em **18/12/2026**. As inscrições seguem até as **23h59 de 04/01/2027**.
+O resultado final dos pedidos de **isenção da taxa** do concurso de **Assistente Técnico Administrativo da Defensoria Pública do Amazonas** sai **hoje, 18/12/2026**, no site da Fundação Carlos Chagas, depois da análise dos recursos apresentados em 14 e 15/12. Quem teve a isenção **deferida** já está com a inscrição validada e não recebe boleto. Quem teve o pedido **negado** e o recurso julgado improcedente ainda pode concorrer: basta gerar o boleto até as **22h de 05/01/2027** e pagar os **R$ 100,00** até **05/01/2027**. As inscrições seguem abertas até as **23h59 de 04/01/2027**, e a prova objetiva está prevista para **07/03/2027**.
 
-## Como fica o calendário da isenção?
+## Onde ver o resultado da isenção após os recursos?
+
+Na página do concurso da DPE-AM no site da FCC (www.concursosfcc.com.br), no link "Consulta ao Requerimento de Isenção do Pagamento do Valor da Inscrição", com os dados da inscrição. A data de 18/12/2026 está no item 4.16 do Edital nº 01/2026 e foi mantida no comunicado da FCC de 08/12/2026, que só mudou o resultado inicial e o prazo de recurso.
 
 | Etapa | Data |
 |---|---|
 | Pedido de isenção (encerrado) | 30/11 a 04/12/2026 |
-| **Resultado da isenção** | **11/12/2026** |
-| Recurso contra o indeferimento | 14/12/2026 a 15/12/2026 |
-| Resultado após os recursos | 18/12/2026 |
+| Resultado da isenção (divulgado) | 11/12/2026 |
+| Recurso contra o indeferimento (encerrado) | 14/12/2026 a 15/12/2026 |
+| **Resultado após os recursos** | **18/12/2026** |
 | Fim das inscrições | 23h59 de 04/01/2027 |
-| Último dia para pagar | 05/01/2027 |
+| Boleto e pagamento | boleto até 22h de 05/01/2027, pagamento até 05/01/2027 |
+| Prova objetiva | 07/03/2027 |
 
-Quem tiver o pedido negado e não conseguir revertê-lo no recurso ainda tem tempo de sobra: depois do resultado de 18/12/2026, restam mais de duas semanas para gerar o boleto e pagar até 05/01/2027.
+## E se a isenção foi negada de vez?
+
+Não cabe novo recurso. Pelo item 4.17 do edital, quem quiser participar precisa gerar o boleto no site da FCC e pagar a inscrição até 05/01/2027, sob pena de exclusão do concurso. O edital pede que o candidato espere o resultado de hoje antes de pagar: quem paga o boleto e depois aparece com a isenção deferida tem a isenção cancelada e a inscrição confirmada pelo pagamento (item 4.17.1.1).
+
+Um cuidado prático: não deixe o boleto para a última hora. O pagamento tem de ser feito dentro do horário bancário do dia 05/01/2027, e a FCC não se responsabiliza por falha de conexão ou congestionamento do site.
 
 ## O que mudou na prova com a Retificação nº 02?
 
@@ -54,13 +62,13 @@ O [curso ESCUDO DPE-AM Assistente Técnico Administrativo](/assistente-tecnico-d
 
 ## Perguntas frequentes
 
-### Quando sai o resultado da isenção da DPE-AM?
+### Quando sai o resultado final da isenção da DPE-AM?
 
-Em 11/12/2026, no site da Fundação Carlos Chagas. A data antes prevista era 10/12/2026 e foi alterada por comunicado da FCC de 08/12/2026.
+Em 18/12/2026, no site da Fundação Carlos Chagas, depois da análise dos recursos apresentados de 14/12/2026 a 15/12/2026.
 
-### Qual é o prazo de recurso contra a isenção negada na DPE-AM?
+### Quem teve a isenção negada ainda pode fazer a prova da DPE-AM?
 
-De 14/12/2026 a 15/12/2026, no site da FCC. O resultado após os recursos sai em 18/12/2026.
+Pode. Basta gerar o boleto no site da FCC até as 22h de 05/01/2027 e pagar a taxa de R$ 100,00 até 05/01/2027.
 
 ### Quantas questões de Português tem a prova de Assistente da DPE-AM?
 
