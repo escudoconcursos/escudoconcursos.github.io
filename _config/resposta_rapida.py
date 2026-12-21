@@ -89,6 +89,13 @@ RAPIDAS = {
         "prova": "São 50 questões de 2 pontos, em 4 horas: 15 de Língua Portuguesa, 15 de Matemática, 15 de Ciências (Física e Química) e 5 de Inglês. Fica eliminado quem tirar menos de 40 de 100 pontos ou zero em qualquer disciplina. O curso em PDF da ESCUDO cobre as 5 disciplinas, com 93 capítulos e 543 questões comentadas, e tem 7 dias de garantia pela Hotmart.",
         "curso": "93 capítulos e 543 questões comentadas",
     },
+    "pgeba-assistente-procuradoria-2027": {
+        "nome": "PGE-BA Assistente de Procuradoria",
+        "quando": "A prova objetiva (de manhã) e a Discursiva (à tarde) do concurso de Assistente de Procuradoria da Procuradoria Geral do Estado da Bahia estão previstas para 25/04/2027, em Salvador, aplicadas pela FCC (Edital SAEB nº 06/2026, publicado no Diário Oficial do Estado em 19/12/2026). As inscrições vão de 11/01 a 19/02/2027.",
+        "vagas": "São 50 vagas (33 de ampla concorrência, 2 para pessoas com deficiência e 15 para negros), para quem tem ensino médio completo. A remuneração inicial informada no edital é de R$ 1.950,40, e a taxa de inscrição é de R$ 120,00.",
+        "prova": "São 40 questões de Conhecimentos Gerais e 60 de Conhecimentos Específicos, todas de 5 alternativas, de A a E, valendo 1 ponto cada, sem desconto por erro, com mínimo de 70 pontos no total da objetiva. A Discursiva é uma Redação de 20 a 30 linhas, de 0 a 100, também com mínimo de 70. O curso em PDF da ESCUDO cobre as 7 disciplinas e a Redação, com 136 capítulos e 660 questões comentadas, e tem 7 dias de garantia pela Hotmart.",
+        "curso": "136 capítulos e 660 questões comentadas",
+    },
     "pref-sjp-agente-administrativo-2027": {
         "nome": "Prefeitura de São José dos Pinhais Agente Administrativo",
         "quando": "A prova objetiva e a redação do concurso de Agente Administrativo da Prefeitura de São José dos Pinhais/PR estão previstas para 04/04/2027, de manhã, em Curitiba/PR, no mesmo turno de 4 horas, aplicadas pelo Instituto AOCP (Edital nº 545/2026). As inscrições vão de 14/12/2026 a 11/02/2027.",

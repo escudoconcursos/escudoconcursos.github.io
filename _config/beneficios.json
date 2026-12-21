@@ -839,6 +839,28 @@
    "alt": "Sumário geral clicável da apostila"
   }
  ],
+ "pgeba-assistente-procuradoria-2027": [
+  {
+   "item": "Direito Administrativo com as leis da Bahia e a PGE-BA:",
+   "img": "assets/img/pgeba-assistente/b-especificos",
+   "alt": "Sumário de Direito Administrativo, leis da Bahia e PGE, com 30 capítulos"
+  },
+  {
+   "item": "Direito Constitucional com a Constituição da Bahia inteira:",
+   "img": "assets/img/pgeba-assistente/b-bahia",
+   "alt": "Sumário de Direito Constitucional e Constituição da Bahia, com 18 capítulos"
+  },
+  {
+   "item": "A Redação da PGE-BA:",
+   "img": "assets/img/pgeba-assistente/b-redacao",
+   "alt": "Capítulo 29, temas e modelos comentados para a Redação"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/pgeba-assistente/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  }
+ ],
  "pref-sjp-agente-administrativo-2027": [
   {
    "item": "Estatuto dos Servidores de São José dos Pinhais em 9",

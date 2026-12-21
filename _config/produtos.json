@@ -879,6 +879,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "pgeba-assistente-procuradoria-2027",
+      "atalho": "pgeba",
+      "carreira": "administrativo",
+      "tema": "tema-malva",
+      "tag": "PGE-BA 2027 · FCC",
+      "titulo": "Assistente de Procuradoria da PGE-BA",
+      "itens": [
+        "136 capítulos e 660 questões comentadas",
+        "Constituição da Bahia, leis do Estado e Redação"
+      ],
+      "imagem": "assets/img/produto-pgeba-assistente-procuradoria-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Assistente de Procuradoria, PGE-BA 2027, 136 capítulos e 660 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "PGEBA37",
+        "preco": 37,
+        "ate": "2027-02-19"
+      },
+      "inscricoes_ate": "2027-02-19",
+      "prova": "2027-04-25",
+      "link": "pgeba-assistente-procuradoria-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "pref-sjp-agente-administrativo-2027",
       "atalho": "sjp",
       "carreira": "administrativo",
