@@ -50,6 +50,7 @@ RECRUTAMENTO = {
     "trt23-tecnico-administrativo-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/7459T109019438",
     "ses-df-especialista-saude-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/5548S109013890",
     "eam-aprendiz-marinheiro-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/2082E109052123",
+    "pgeba-assistente-procuradoria-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/8628P109109828",
     "pref-sjp-agente-administrativo-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/0429A108949360",
     "agente-administrativo-curitiba-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/1323C108255689",
     "policial-penal-pr-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/0975P108171821",
