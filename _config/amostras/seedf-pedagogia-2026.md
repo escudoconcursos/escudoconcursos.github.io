@@ -1,33 +1,31 @@
 ---
 curso_id: seedf-pedagogia-2026
 pdf: assets/amostras/seedf-pedagogia-2026.pdf
-atualizado_em: 2026-11-12
+atualizado_em: 2026-12-22
 ---
 
 ## Como é a prova e como usar esta apostila
 
-Esta apostila prepara o bloco **específico de Pedagogia** do concurso de Professor de Educação Básica da Secretaria de Estado de Educação do Distrito Federal (SEEDF): 50 dos 120 itens da prova objetiva, aplicada à tarde. Este capítulo mostra como a prova funciona, como a nota é calculada, quando deixar um item em branco, como esta apostila se liga ao material de Básicos e Complementares e como distribuir os 30 capítulos no tempo. Uma advertência de honestidade: o edital do novo concurso ainda não saiu (a previsão do Termo de Referência é dezembro de 2026). Tudo o que segue vem do Termo de Referência 3/2026 e do último edital do cargo, o Edital SEE/DF nº 31/2022, aplicado pelo Instituto Quadrix. Onde as duas fontes divergem, o texto avisa.
+Esta apostila prepara o programa **específico de Pedagogia** (cargo 68) do concurso de Professor de Educação Básica da Secretaria de Estado de Educação do Distrito Federal (SEEDF), do Edital 50/2026, organizado pelo Instituto Quadrix. O bloco de específicos tem 50 dos 120 itens da prova objetiva, aplicada a Pedagogia à tarde, e esses 50 somam os específicos comuns a todo o magistério e os de Pedagogia. Este capítulo mostra como a prova funciona, como a nota é calculada, quando deixar um item em branco, como esta apostila se liga ao material de Básicos e Complementares e como distribuir os 40 capítulos de conteúdo no tempo.
 
 #### Mapa do capítulo
 
 **Prova específica de Pedagogia**
 
 - O concurso
-    - banca Quadrix
-    - Pedagogia: 624 vagas imediatas e 3.716 de cadastro de reserva
-    - 57 componentes curriculares no total
+    - banca Quadrix, Edital 50/2026
+    - cargo 68: 611 vagas imediatas e 3.658 de cadastro de reserva
 - A prova objetiva
-    - 120 itens certo ou errado
+    - 16/05/2027, à tarde
     - 30 básicos, 40 complementares, 50 específicos
-    - Pedagogia faz o específico à tarde
+    - mínimo de 16 nos específicos e 38 no total
 - A nota
     - certo soma, errado subtrai, branco vale zero
-    - um errado anula um certo
 - Decisão em cada item
     - marcar só com mais de 50% de confiança
     - palavra absoluta é sinal de alerta
 - Esta apostila
-    - 30 capítulos, 290 itens
+    - 40 capítulos de conteúdo, 400 itens
     - liga-se ao material de Básicos e Complementares
 - Plano de estudo
     - três passadas por capítulo
@@ -35,42 +33,46 @@ Esta apostila prepara o bloco **específico de Pedagogia** do concurso de Profes
 
 #### O concurso e a sua prova
 
-Os dados vêm do Termo de Referência 3/2026 da SEEDF (processo SEI 00080-00147864/2026-43). A banca contratada é o Instituto Quadrix. O cargo de Professor de Educação Básica, na Carreira Magistério Público, tem jornada de 40 horas e vencimento inicial de R$ 6.749,10 (padrão 1), conforme o Termo de Referência. No total, são 1.879 vagas imediatas e 5.638 de cadastro de reserva, em 57 componentes curriculares. **Pedagogia é o maior deles**, com 624 vagas imediatas e 3.716 de cadastro de reserva. Nenhum desses números substitui o edital, que pode alterá-los.
+O Edital 50/2026 da SEEDF foi publicado em 22/12/2026. O Professor de Educação Básica, na carreira Magistério Público, tem vencimento básico de R$ 6.749,10, e o concurso oferece 1.879 vagas imediatas e 5.638 de cadastro de reserva. Para **Pedagogia** são **611 vagas imediatas** e **3.658 de cadastro de reserva**. A inscrição vai de 26/01 a 08/03/2027, com taxa de R$ 190,00.
 
-A prova objetiva reúne 120 itens do tipo **certo ou errado**, em três blocos:
+A prova objetiva reúne 120 itens do tipo **certo ou errado**, para resolver em 3 horas, em três blocos:
 
-| Bloco | Edital de 2022 | Termo de Referência 2026 |
+| Bloco | Itens | Mínimo |
 |---|---|---|
-| Conhecimentos Básicos | 40 itens | 30 itens |
-| Conhecimentos Complementares | 30 itens | 40 itens |
-| Conhecimentos Específicos | 50 itens | 50 itens |
+| Conhecimentos básicos | 30 | 8 |
+| Conhecimentos complementares | 40 | 12 |
+| Conhecimentos específicos (comuns mais Pedagogia) | 50 | 16 |
+| Total | 120 | 38 |
 
-Os básicos e os complementares são **iguais para todas as 57 áreas** (70 itens, perto de 58% da prova). O bloco **específico** (50 itens, perto de 42%) depende do componente curricular. Para Pedagogia, o Termo de Referência prevê que o específico é aplicado à tarde, enquanto as demais áreas fazem o seu pela manhã.
+O edital não informa quantos dos 50 itens específicos saem do programa comum e quantos saem do programa de Pedagogia. Estude os dois: os comuns estão no material de Básicos e Complementares, e os de Pedagogia, aqui.
 
-O programa do específico de Pedagogia é o do cargo "Atividades" do edital de 2022, item 3.1.4, que se espera repetir. Ele tem 12 grandes assuntos, e esta apostila os cobre em 29 capítulos de conteúdo:
+Repare na conta dos mínimos: 8, 12 e 16 somam 36, e a nota final exige 38. Quem faz exatamente o mínimo em cada bloco está eliminado.
 
-Item 1 e 2: educação e sociedade; concepções pedagógicas (capítulos 002 e 003)
-Currículo e produção do conhecimento: teorias de currículo, diversidade, sujeitos e realidades, trabalho educativo (004 a 006)
-Processo de ensino e de aprendizagem: relação professor/aluno, bases psicológicas, planejamento, avaliação (006 a 014)
-Teoria e prática, interdisciplinaridade, dificuldades do cotidiano, formação continuada, metodologia (015 a 020)
-Andragogia e Educação de Jovens e Adultos (021 a 023)
-Prática pedagógica e áreas do conhecimento (024 a 028)
-Competências e habilidades da BNCC para a Educação Infantil e o Ensino Fundamental (029 e 030)
+O programa de Pedagogia é o item 22.2.4.3.31 do edital, coberto pelos capítulos 002 a 041:
 
-
-O Termo de Referência torna obrigatórios, em toda prova, alguns temas que a apostila de Básicos e Complementares trata: a realidade do Distrito Federal e da RIDE, a Lei Orgânica do DF, a LC 840/2011, o Plano Distrital de Política para Mulheres, noções de primeiros socorros e a Lei Maria da Penha, com no mínimo três itens por prova. Eles não fazem parte do específico de Pedagogia.
+- Fundamentos da educação: capítulos 002 e 003
+- Currículo e produção do conhecimento: 004 a 006
+- Ensino e aprendizagem, planejamento, avaliação, práxis e metodologia: 007 a 020
+- Prática na Educação Infantil: 021 e 022
+- Andragogia e Educação de Jovens e Adultos: 023 a 025
+- Áreas do conhecimento nos anos iniciais: 026 a 035
+- BNCC: 036 e 037
+- Educação Precoce, Criança Alfabetizada e Estratégia de Matrícula: 038 a 041
 
 ### As outras etapas
 
-A objetiva é a porta de entrada. Depois dela vêm, para o Magistério, a **discursiva** (dissertação de até 30 linhas) e o **Estudo de Caso** (uma questão prática com até quatro itens, sobre conhecimentos complementares ou específicos), no mesmo dia, e a avaliação de **títulos**. A discursiva só é corrigida para os mais bem classificados na objetiva. Os capítulos 108 a 110 do material de Básicos e Complementares preparam a dissertação e o Estudo de Caso. Neste material, o foco é a objetiva, e o conteúdo dos 30 capítulos serve também de repertório para o Estudo de Caso, que pode ser sobre conhecimentos específicos.
+As **provas discursivas** são em 01/08/2027, também à tarde para Pedagogia: uma **redação** e um **estudo de caso**, cada uma com 40 pontos, mínimo de 20 e texto de 20 a 30 linhas, em 3 horas para as duas. Elas podem tratar de qualquer assunto dos básicos, dos complementares e dos específicos, e Atualidades não está no programa. Vão às discursivas os classificados na objetiva até o limite que o edital fixa, que em Pedagogia é de 12.807 candidatos. Depois há a avaliação de **títulos**. Os capítulos 116 a 118 do material de Básicos e Complementares preparam as discursivas, e o conteúdo desta apostila serve de repertório para elas.
 
-1. Prova objetiva (120 itens, à tarde para o específico de Pedagogia) -> Discursiva e Estudo de Caso, no mesmo dia -> Títulos -> Classificação final
+1. Prova objetiva (16/05/2027)
+2. Redação e estudo de caso (01/08/2027)
+3. Títulos
+4. Classificação final
 
 #### A nota: um item errado anula um certo
 
 O formato é o do julgamento: para cada item, você marca C (certo) ou E (errado). Cada item é uma afirmação, e não uma pergunta com cinco alternativas. Os itens vêm agrupados por comandos ("Julgue os itens a seguir, relativos a...") e, às vezes, com uma situação hipotética no comando.
 
-No edital de 2022, o item certo valia ponto positivo, o item errado valia ponto negativo do mesmo tamanho, e o item sem marcação ou com marcação dupla valia zero. O Termo de Referência confirma a **penalização por erro** em 2026. Na prática, e sem item anulado: **cada certo soma um ponto, cada errado tira um, e o branco vale zero**. É a regra resumida em "um item errado anula um certo". Os detalhes da pontuação do novo edital só saem com a publicação.
+Pelo edital, o item certo vale 1 ponto positivo, o item errado vale 1 ponto negativo e o item em branco ou com marcação dupla vale zero. Na prática, e sem item anulado: **cada certo soma um ponto, cada errado tira um, e o branco vale zero**. É a regra resumida em "um item errado anula um certo". Item anulado conta ponto para todos.
 
 Considere dois candidatos no bloco específico de 50 itens:
 
@@ -79,7 +81,7 @@ Considere dois candidatos no bloco específico de 50 itens:
 | Ana (respondeu a 50) | 30 | 20 | 10 |
 | Bruno (deixou 10 em branco) | 30 | 10 | 20 |
 
-Os dois acertaram 30 itens. Ana respondeu a tudo e terminou com 10 pontos; Bruno deixou 10 em branco e terminou com 20. A diferença está inteira nos erros. Em 2022, o edital eliminava quem ficasse abaixo de um mínimo em cada bloco (12 pontos nos específicos, como referência de 2022) e abaixo de um mínimo na nota final; o novo edital dirá os valores, sobretudo porque o número de itens por bloco mudou. A lição vale de qualquer modo: **o desempenho precisa ser equilibrado**, e zerar um bloco pode eliminar mesmo quem vai bem nos outros.
+Os dois acertaram 30 itens. Ana respondeu a tudo e terminou com 10 pontos, abaixo do mínimo de 16 dos específicos: eliminada. Bruno deixou 10 em branco e terminou com 20. A diferença está inteira nos erros. E o mínimo vale por bloco: **o desempenho precisa ser equilibrado**, porque ficar abaixo em um só elimina mesmo quem vai bem nos outros.
 
 > ⚠️ **Pegadinha:** a marcação dupla (C e E no mesmo item) vale zero, como a falta de marcação. Em ambos os casos o item não pontua. Marque um, e somente um, dos dois campos.
 
@@ -105,69 +107,71 @@ Três regras práticas para o específico de Pedagogia:
 
 #### Como esta apostila se liga ao material de Básicos e Complementares
 
-Esta apostila **se sustenta sozinha**: o essencial de cada tema do específico está nos 29 capítulos de conteúdo. Mas o específico de Pedagogia e o bloco de complementares falam dos mesmos assuntos em níveis diferentes, e por isso os dois materiais conversam.
+O essencial de cada tema de Pedagogia está nos 40 capítulos de conteúdo. O material de Básicos e Complementares cobre o restante da prova e também os específicos comuns, e alguns assuntos aparecem nos dois, em níveis diferentes.
 
-| Assunto | Neste material (nível do específico) | No material de Básicos e Complementares |
+| Assunto | Neste material | No material de Básicos e Complementares |
 |---|---|---|
-| Piaget, Vygotsky, Wallon | capítulos 007 e 008, com o aprofundamento | capítulo 090, em resumo |
-| Currículo em Movimento, pressupostos | aplicação por área (024 a 028) | capítulo 082 |
-| Avaliação | teoria geral nos capítulos 013 e 014 | Diretrizes de Avaliação da SEEDF, capítulo 083 |
-| Educação de Jovens e Adultos | princípios, Paulo Freire e políticas (022 e 023) | Resolução CNE/CEB 3/2025, capítulo 074 |
-| Interdisciplinaridade | capítulo 016 | capítulo 096 |
-| Compromisso social e ético, formação docente | capítulo 018 | capítulo 098 |
-| Tecnologias na educação | capítulo 012 | capítulo 099 |
+| Piaget, Vygotsky, Wallon | capítulos 007 e 008, com o aprofundamento | capítulo 106, em resumo |
+| Currículo em Movimento, pressupostos | aplicação por área | capítulo 102 |
+| Avaliação | capítulos 013 e 014 | capítulos 108 e 109 |
+| Recomposição das aprendizagens | a prática, no capítulo 017 | a norma, no capítulo 095 |
+| Educação de Jovens e Adultos | capítulos 023 a 025 | resoluções, no capítulo 049 |
+| Educação Infantil | capítulos 021, 022 e 036 | diretrizes curriculares, no capítulo 046 |
+| Educação especial | capítulos 038, 040 e 041 | capítulos 050 a 069 |
+| Interdisciplinaridade | capítulo 016 | capítulo 103 |
+| Tecnologias na educação | capítulo 012 | capítulo 115 |
 
-Onde o tema aparece nos dois, a regra é: **o texto da norma e o resumo ficam no material de Básicos e Complementares; a teoria, os autores e as distinções finas ficam aqui**. Estudar os dois na sequência (primeiro o resumo, depois o aprofundamento) rende mais que repetir o mesmo nível.
+Onde o tema aparece nos dois, estude primeiro o resumo e depois o aprofundamento: rende mais que repetir o mesmo nível.
 
 #### A estrutura de cada capítulo
 
-Do 002 ao 030, cada capítulo segue o mesmo esqueleto, e usá-lo na ordem é metade do método:
+Do 002 ao 041, cada capítulo segue o mesmo esqueleto, e usá-lo na ordem é metade do método:
 
 1. **Mapa do capítulo**: o resumo visual. Olhe antes de ler e refaça de memória depois.
 2. **Teoria com a norma ou o autor em destaque**: trechos de lei e de documentos oficiais vêm em citação, com as palavras que decidem o item em negrito.
-3. **Callouts**: dica, pegadinha, mnemônico e "como cai".
+3. **Destaques**: dica, pegadinha, mnemônico e "como cai".
 4. **Não confunda**: os pares de conceitos vizinhos que a banca embaralha.
 5. **Questão comentada**: um item resolvido passo a passo.
 6. **Revisão relâmpago e teste de memória**: o resumo final e as perguntas de fixação.
-7. **Dez itens certo ou errado**, com gabarito comentado. Ao todo, são **290 itens**. O comentário diz a fonte e, quando o item está errado, qual palavra o estragou.
+7. **Dez itens certo ou errado**, com gabarito comentado. Ao todo, são **400 itens**. Quando o item está errado, o comentário mostra qual palavra o estragou.
 
-#### O plano de estudo pelos 30 capítulos
+#### O plano de estudo pelos 40 capítulos
 
-O plano abaixo supõe de 3 a 4 capítulos por semana, o que dá de 6 a 8 horas semanais, em 12 semanas. Se você tem menos tempo, estique as semanas; se tem mais, compacte. A ordem acompanha a do programa, porque os primeiros capítulos dão o vocabulário dos seguintes.
+O plano abaixo supõe 3 capítulos por semana, o que dá de 6 a 8 horas semanais, em 15 semanas, com folga até 16/05/2027 para quem começa em janeiro. Se você tem menos tempo, estique as semanas; se tem mais, compacte.
 
 | Semana | Capítulos | Foco |
 |---|---|---|
-| 1 | 001 a 003 | prova; Educação e sociedade; concepções pedagógicas |
-| 2 | 004 e 005 | teorias de currículo; diversidade e relações entre sujeitos, conhecimentos e realidades |
-| 3 | 006 a 008 | trabalho educativo e relação professor/aluno; Piaget; Vygotsky e Wallon |
-| 4 | 009 a 011 | comportamentalismo e aprendizagem significativa; planejamento: objetivos, conteúdos, métodos e estratégias |
-| 5 | 012 a 014 | multimídia e recursos didáticos; avaliação: concepções, instrumentos e registro |
-| 6 | 015 a 017 | práxis pedagógica; interdisciplinaridade e projetos; dificuldades e potencialidades do cotidiano escolar |
-| 7 | 018 a 020 | formação continuada e coordenação pedagógica; metodologia de ensino; intencionalidade na prática |
-| 8 | 021 a 023 | andragogia; Educação de Jovens e Adultos: princípios e políticas |
-| 9 | 024 a 026 | alfabetização e letramento; oralidade, leitura e produção de texto; Matemática |
-| 10 | 027 e 028 | Ciências da Natureza; Ciências Humanas e Sociais Aplicadas |
-| 11 | 029 e 030 | BNCC: fundamentos, Educação Infantil, ensino fundamental, áreas e habilidades |
-| 12 | revisão geral | caderno de erros, mapas refeitos de memória e simulado de 50 itens |
+| 1 | 002 a 004 | educação e sociedade; concepções pedagógicas; teorias de currículo |
+| 2 | 005 a 007 | diversidade; relação professor/aluno; Piaget |
+| 3 | 008 a 010 | Vygotsky e Wallon; Gardner; objetivos e conteúdos |
+| 4 | 011 a 013 | métodos; multimídia; avaliação formativa |
+| 5 | 014 a 016 | instrumentos de avaliação; práxis; interdisciplinaridade |
+| 6 | 017 a 019 | cotidiano e recomposição; coordenação pedagógica; metodologia |
+| 7 | 020 a 022 | intencionalidade; Educação Infantil |
+| 8 | 023 a 025 | andragogia; Educação de Jovens e Adultos |
+| 9 | 026 e 027 | alfabetização e Linguagens |
+| 10 | 028 a 030 | Matemática |
+| 11 | 031 e 032 | Ciências da Natureza |
+| 12 | 033 a 035 | Ciências Humanas, Geografia e História |
+| 13 | 036 e 037 | BNCC |
+| 14 | 038 e 039 | Educação Precoce; Criança Alfabetizada |
+| 15 | 040 e 041 | Estratégia de Matrícula |
+
+Depois da semana 15, reserve o tempo que sobrar para o caderno de erros, os mapas refeitos de memória e simulados de 50 itens.
 
 Dentro de cada capítulo, faça **três passadas**:
 
-Passada 1 (leitura): leia a teoria e as citações em destaque, sem olhar os itens; marque o que não entendeu
-Passada 2 (itens): faça os dez itens com cronômetro e responda C, E ou em branco, com a decisão que tomaria na prova; só depois confira o gabarito
-Passada 3 (revisão): releia a revisão relâmpago, faça o teste de memória e anote no caderno de erros cada item que errou ou chutou
-
+- Passada 1 (leitura): leia a teoria e as citações em destaque, sem olhar os itens; marque o que não entendeu
+- Passada 2 (itens): faça os dez itens com cronômetro e responda C, E ou em branco, como faria na prova; só depois confira o gabarito
+- Passada 3 (revisão): releia a revisão relâmpago, faça o teste de memória e anote no caderno de erros cada item que errou ou chutou
 
 O **caderno de erros** é a ferramenta que mais rende. Para cada item errado, escreva a palavra que enganou você e a regra certa. Semanas depois, releia só o caderno: ele mostra os seus vícios, como cair em "somente" ou confundir dois autores. Registre também os itens que acertou por chute, pois eles não indicam domínio.
 
-Reserve a última hora de cada semana para refazer, sem consultar, os mapas dos capítulos estudados. Mapa que você consegue refazer de memória é conteúdo que você sabe.
-
 ### Prioridades quando o tempo aperta
 
-Se o tempo for curto, comece pelo que mais cai em provas de Pedagogia e que a banca costuma cobrar de forma literal: as **bases psicológicas da aprendizagem** (007 a 009), o **planejamento e a avaliação** (010 a 014), o **currículo** (004 e 005) e a **BNCC** (029 e 030), onde números, nomes de áreas e códigos viram item. Em seguida vêm EJA (022 e 023) e as áreas do conhecimento (024 a 028). Os capítulos de fundamentos (002 e 003) e de prática (015 a 021) completam a base e não devem ser pulados, porque as distinções finas aparecem neles.
+Todo o programa pode ser cobrado, e o edital não diz o peso de cada assunto. Se o tempo for curto, uma ordem razoável é começar pelas **bases psicológicas** (007 a 009), pelo **planejamento e pela avaliação** (010 a 014), pela **alfabetização e BNCC** (026, 036 e 037) e pelos temas em que a literalidade pesa (038 a 041). Depois, complete as áreas do conhecimento e os demais capítulos.
 
-#### Antes da publicação do edital
-
-Quando o edital sair, confira quatro coisas: o número de itens por bloco, as regras de pontuação e de mínimos, o programa do específico de Pedagogia (se mudou em relação ao de 2022) e a data de corte da legislação. Esta apostila usa a redação vigente em 12/11/2026; alteração posterior entra apenas como nota "fora da prova". Nos temas em que a norma mudou nos últimos anos, os capítulos avisam: a Resolução CNE/CEB 3/2025 no lugar da norma de EJA anterior, a Lei 15.388/2026 no lugar do PNE de 2014.
+Esta apostila usa a redação vigente em 22/12/2026, data de corte fixada pelo edital; alteração posterior entra apenas como nota "fora da prova".
 
 ## 10 questões comentadas
 
@@ -280,4 +284,3 @@ Segundo a Resolução CNE/CP 2/2017, a parte diversificada do currículo deve se
 - (E) Errado
 
 **Gabarito: Errado.** Comentário: Art. 7º e parágrafo único da Resolução: a parte diversificada integra o currículo e **não pode ser vista como bloco distinto justaposto**; deve ser planejada, executada e avaliada como um todo integrado. A palavra "facultativa" também contraria o art. 26 da LDB, que manda complementar a base com a parte diversificada.
-
