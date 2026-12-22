@@ -5,19 +5,21 @@ titulo_seo: "Prova PM SP Soldado 2026: como é e quanto acertar"
 descricao: "Prova da PM-SP Soldado (VUNESP) em 28/02/2027: 60 questões e redação em 5 horas. Veja a nota mínima, como dividir o tempo e onde buscar provas anteriores."
 h1: "Prova da PM-SP Soldado 2026: como é, quanto acertar e como dividir as 5 horas"
 publicado: 2026-12-02
-atualizado_em: 2026-12-02
+atualizado_em: 2026-12-22
 curso_id: pmesp-soldado-2026
 guia: concurso-pm-sp
 capa_titulo: "Prova PM-SP Soldado: quanto acertar"
 capa_destaque: "30 de 60"
 valido_ate: 2027-02-28
 fotos: [{"arquivo": "pmesp-formatura-soldados-2015.jpg", "credito": "Du Amorim/A2 Fotografia/Governo do Estado de São Paulo", "licenca": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Mulheres_da_PMESP.jpg", "alt": "Soldadas e soldados da PM-SP em formatura no Sambódromo do Anhembi", "legenda": "Soldadas e soldados da PM-SP na formatura no Sambódromo do Anhembi"}]
-resumo: [["Cargo", "Aluno-Soldado PM (Quadro de Praças)"], ["Banca", "Fundação VUNESP (Edital nº DP-4/321/26)"], ["Prova (prevista)", "28/02/2027, à tarde, objetiva e redação juntas em 5 horas"], ["Objetiva", "60 questões de cinco alternativas, mínimo de 30 pontos"], ["Redação", "até 30 linhas, de 0 a 40 pontos, mínimo de 20"], ["Inscrições", "até 22/12/2026, taxa de R$ 110,00"]]
+resumo: [["Cargo", "Aluno-Soldado PM (Quadro de Praças)"], ["Banca", "Fundação VUNESP (Edital nº DP-4/321/26)"], ["Prova (prevista)", "28/02/2027, à tarde, objetiva e redação juntas em 5 horas"], ["Objetiva", "60 questões de cinco alternativas, mínimo de 30 pontos"], ["Redação", "até 30 linhas, de 0 a 40 pontos, mínimo de 20"], ["Inscrições", "até 07/01/2027, taxa de R$ 110,00"]]
 calculado: ["300", "150", "1h30", "2h30"]
-fontes: [{"nome": "Edital de Concurso Público nº DP-4/321/26, Diário Oficial do Estado de São Paulo de 05/11/2026", "url": "https://www.concursopublico.sp.gov.br/"}, {"nome": "Fundação VUNESP, página do concurso", "url": "https://www.vunesp.com.br/"}]
+fontes: [{"nome": "Fundação VUNESP, Concurso Público Aluno-Soldado PM (PMES2603): inscrições até 07/01/2027 e Comunicado nº DP-34/321/26", "url": "https://www.vunesp.com.br/PMES2603"}, {"nome": "Edital de Concurso Público nº DP-4/321/26, Diário Oficial do Estado de São Paulo de 05/11/2026", "url": "https://www.concursopublico.sp.gov.br/"}, {"nome": "Fundação VUNESP, página do concurso", "url": "https://www.vunesp.com.br/"}]
 ---
 
-A prova do concurso de **Aluno-Soldado PM** da Polícia Militar do Estado de São Paulo está prevista para **28/02/2027, à tarde**, e junta numa mesma sessão de **5 horas** a prova objetiva de **60 questões** e a redação de até **30 linhas**. Para seguir no concurso é preciso fazer pelo menos **30 pontos** na objetiva e **20 dos 40 pontos** da redação. Quem ainda vai se inscrever tem até **22/12/2026**, no site da VUNESP. Abaixo, a prova por dentro, a conta da nota e um jeito de dividir o tempo no dia.
+**Atualização em 22/12/2026:** As inscrições foram prorrogadas até **07/01/2027, às 23h59**, com pagamento até 08/01/2027, pelo Comunicado nº DP-34/321/26, publicado no DOESP de 26/11/2026, que também reservou 5% das vagas (100) a pessoas com deficiência. A prova continua prevista para **28/02/2027**.
+
+A prova do concurso de **Aluno-Soldado PM** da Polícia Militar do Estado de São Paulo está prevista para **28/02/2027, à tarde**, e junta numa mesma sessão de **5 horas** a prova objetiva de **60 questões** e a redação de até **30 linhas**. Para seguir no concurso é preciso fazer pelo menos **30 pontos** na objetiva e **20 dos 40 pontos** da redação. Quem ainda vai se inscrever tem até **07/01/2027**, no site da VUNESP. Abaixo, a prova por dentro, a conta da nota e um jeito de dividir o tempo no dia.
 
 ## Como é a prova da PM-SP?
 

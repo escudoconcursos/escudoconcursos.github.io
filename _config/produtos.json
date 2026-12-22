@@ -57,8 +57,10 @@
         "preco": 37,
         "ate": "2026-12-31"
       },
-      "inscricoes_ate": "2026-11-18",
+      "inscricoes_ate_suspensa": "2026-12-23",
       "prova": "2027-01-24",
+      "suspenso": "2026-11-23",
+      "suspenso_por": "Judiciário",
       "link": "gm-sao-goncalo-2026/",
       "botao": "Ver o curso"
     },
@@ -1181,7 +1183,7 @@
       "link": "pmesp-soldado-2026/",
       "botao": "Ver o curso",
       "prova": "2027-02-28",
-      "inscricoes_ate": "2026-12-22"
+      "inscricoes_ate": "2027-01-07"
     },
     {
       "id": "gm-campinas-2026",
@@ -1229,8 +1231,8 @@
       },
       "link": "pcac-oficial-investigador-2026/",
       "botao": "Ver o curso",
-      "prova": "2027-01-24",
-      "inscricoes_ate": "2026-12-14"
+      "prova": "2027-02-28",
+      "inscricoes_ate": "2027-01-14"
     },
     {
       "id": "gm-balneario-camboriu-2027",

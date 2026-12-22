@@ -21,7 +21,7 @@ RAIZ = Path(__file__).resolve().parent.parent
 RAPIDAS = {
     "gm-sao-goncalo-2026": {
         "nome": "GM São Gonçalo Guarda Municipal",
-        "quando": "A prova objetiva do concurso da Guarda Municipal de São Gonçalo/RJ é em 24/01/2027, de manhã, aplicada pelo Instituto SELECON (Edital nº 001/PMSG/2026), em São Gonçalo, Niterói ou Rio de Janeiro, conforme a escolha feita na inscrição.",
+        "quando": "A prova objetiva do concurso da Guarda Municipal de São Gonçalo/RJ estava marcada para 24/01/2027, mas o cronograma foi suspenso pela Justiça e ainda não há data nova. A aplicação será do Instituto SELECON (Edital nº 001/PMSG/2026), em São Gonçalo, Niterói ou Rio de Janeiro, conforme a escolha feita na inscrição.",
         "vagas": "São 100 vagas imediatas (95 de ampla concorrência e 5 para pessoas com deficiência) e 500 de cadastro de reserva para Guarda Municipal Nível II, com vencimento de R$ 3.172,96, ensino médio e CNH AB, cobrada só na posse.",
         "prova": "São 80 questões de múltipla escolha com quatro alternativas, de A a D, somando 100 pontos: 15 de Português, 20 de Noções de Direito, 15 de Legislação Extravagante, 10 de Informática e 20 de Conhecimentos Específicos, que valem 2 pontos cada (40% da nota). É preciso fazer 50 pontos e não zerar nenhuma disciplina.",
         "curso": "131 capítulos, 650 questões comentadas e 2 simulados de 80 questões",
@@ -42,7 +42,7 @@ RAPIDAS = {
     },
     "pmesp-soldado-2026": {
         "nome": "PM/SP Soldado",
-        "quando": "A prova objetiva e a redação do concurso de Aluno-Soldado da PM de São Paulo estão previstas para 28/02/2027, à tarde, aplicadas pela Fundação VUNESP (Edital nº DP-4/321/26). As inscrições vão até 22/12/2026.",
+        "quando": "A prova objetiva e a redação do concurso de Aluno-Soldado da PM de São Paulo estão previstas para 28/02/2027, à tarde, aplicadas pela Fundação VUNESP (Edital nº DP-4/321/26). As inscrições foram prorrogadas até 07/01/2027.",
         "vagas": "São 2.000 cargos de Aluno-Soldado PM, com remuneração básica inicial de R$ 5.482,51, ensino médio e idade de 17 a 30 anos.",
         "prova": "A objetiva tem 60 questões de múltipla escolha com cinco alternativas, de A a E: 20 de Português, 15 de Matemática, 15 de Conhecimentos Gerais, 5 de Informática e 5 de Administração Pública. É preciso fazer 30 pontos, sem nota mínima por disciplina, e há redação no mesmo dia.",
         "curso": "75 capítulos, 345 questões comentadas e 2 simulados de 60 questões",

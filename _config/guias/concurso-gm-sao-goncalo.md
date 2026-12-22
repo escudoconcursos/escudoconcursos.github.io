@@ -1,20 +1,22 @@
 ---
 slug: concurso-gm-sao-goncalo
 titulo_seo: "Concurso GM São Gonçalo 2026: 100 vagas, R$ 3.172,96 e prova SELECON"
-descricao: "Concurso Guarda Municipal de São Gonçalo/RJ 2026: 100 vagas, R$ 3.172,96, banca SELECON, inscrições até 18/11 e prova em 24/01/2027. Veja o que cai."
-h1: "Concurso GM São Gonçalo 2026: 100 vagas, R$ 3.172,96 e prova do SELECON em 24/01/2027"
+descricao: "Concurso Guarda Municipal de São Gonçalo/RJ 2026: 100 vagas, R$ 3.172,96, banca SELECON, inscrições até 23/12 e cronograma de provas suspenso pela Justiça."
+h1: "Concurso GM São Gonçalo 2026: 100 vagas, R$ 3.172,96 e cronograma suspenso pela Justiça"
 curso_id: gm-sao-goncalo-2026
 orgao: Prefeitura de São Gonçalo/RJ (Guarda Municipal Nível II)
 banca: Instituto SELECON
-situacao: edital aberto
+situacao: cronograma suspenso pela Justiça
 data_prova: 2027-01-24
-atualizado_em: 2026-11-07
-fontes: ["Edital nº 001/PMSG/2026 (publicado em 23/09/2026), consolidado com a Retificação 01 (25/09/2026) e a Retificação 02 (Diário Oficial de 16/10/2026)"]
+atualizado_em: 2026-12-22
+fontes: ["Edital nº 001/PMSG/2026 (publicado em 23/09/2026), consolidado com a Retificação 01 (25/09/2026) e a Retificação 02 (Diário Oficial de 16/10/2026)", "Comunicado da Prefeitura e do SELECON de 23/11/2026 (Diário Oficial do Município, edição extra nº 1.814): cronograma suspenso e inscrições prorrogadas por decisão judicial"]
 ---
 
-O concurso da Guarda Municipal de São Gonçalo/RJ abriu 100 vagas imediatas e um cadastro de reserva de 500 para Guarda Municipal Nível II, com vencimento de R$ 3.172,96. A banca é o Instituto SELECON e as inscrições seguem abertas até 18 de novembro de 2026. A prova objetiva é em 24 de janeiro de 2027, e um detalhe a conhecer desde já: Conhecimentos Específicos, que são leis da própria Guarda, valem 40% da nota.
+O concurso da Guarda Municipal de São Gonçalo/RJ abriu 100 vagas imediatas e um cadastro de reserva de 500 para Guarda Municipal Nível II, com vencimento de R$ 3.172,96. A banca é o Instituto SELECON e as inscrições foram reabertas até 23 de dezembro de 2026. A prova objetiva, marcada para 24 de janeiro de 2027, está suspensa por decisão judicial e ainda não tem data nova. Um detalhe a conhecer desde já: Conhecimentos Específicos, que são leis da própria Guarda, valem 40% da nota.
 
-> **Resposta rápida:** 100 vagas imediatas (95 de ampla concorrência e 5 para pessoas com deficiência) mais 500 no cadastro de reserva, vencimento de R$ 3.172,96, ensino médio e CNH categoria AB ou superior. Banca SELECON, Edital nº 001/PMSG/2026. Inscrições de 28/09 a 18/11/2026, taxa de R$ 95,18. Prova objetiva em 24/01/2027, de manhã, com 80 questões de quatro alternativas e mínimo de 50 pontos de 100.
+> **Cronograma suspenso.** A Justiça, na Ação Civil Pública nº 3040954-15.2026.8.19.0004, mandou prorrogar as inscrições por 30 dias e suspendeu as datas das etapas. O comunicado da Prefeitura e do SELECON é de 23/11/2026. O concurso não foi cancelado e as inscrições já feitas continuam valendo.
+
+> **Resposta rápida:** 100 vagas imediatas (95 de ampla concorrência e 5 para pessoas com deficiência) mais 500 no cadastro de reserva, vencimento de R$ 3.172,96, ensino médio e CNH categoria AB ou superior. Banca SELECON, Edital nº 001/PMSG/2026. Inscrições até 23/12/2026, com pagamento até 28/12, taxa de R$ 95,18. A prova de 24/01/2027 está suspensa, sem data nova; ela terá 80 questões de quatro alternativas e mínimo de 50 pontos de 100.
 
 **Curso ESCUDO GM São Gonçalo 2026 em PDF:** 131 capítulos e 650 questões comentadas, de acordo com o Edital nº 001/PMSG/2026. R$ 47, com acesso imediato. [Ver o curso](/gm-sao-goncalo-2026/)
 
@@ -52,12 +54,12 @@ A idade merece atenção. A Retificação 02 mudou a regra: a idade máxima pass
 
 ## Qual é o cronograma?
 
-As inscrições estão abertas hoje, 7 de novembro. O prazo termina em 18 de novembro de 2026, com boleto pago até 19 de novembro.
+As inscrições vão até 23 de dezembro de 2026, às 23h59, com pagamento até 28 de dezembro. As datas das etapas abaixo são as do cronograma original e estão suspensas até sair um cronograma novo.
 
 | Etapa | Data |
 |---|---|
-| Inscrições | 28/09 a 18/11/2026 (boleto até 19/11) |
-| Prova objetiva | 24/01/2027, de manhã, 4 horas |
+| Inscrições | 28/09 a 23/12/2026 (pagamento até 28/12) |
+| Prova objetiva | suspensa, sem data nova (era 24/01/2027) |
 | Gabarito preliminar | 25/01/2027 |
 | Recurso contra o gabarito preliminar | 26 e 27/01/2027 |
 | Recurso contra o resultado preliminar da objetiva | 12 e 13/02/2027 |
@@ -137,15 +139,15 @@ O critério de prioridade combina três coisas: os pontos de cada disciplina, o 
 
 Quanto à banca, o SELECON usa quatro alternativas por questão. Como as retificações já mexeram em regras importantes, como a de idade, acompanhe as publicações no site da banca e no Diário Oficial de São Gonçalo.
 
-**Curso ESCUDO GM São Gonçalo 2026 em PDF:** 650 questões inéditas de quatro alternativas, no formato da prova, com gabarito comentado. O Simulado 2 é liberado em 17/01/2027, uma semana antes da prova. R$ 47, com acesso imediato. [Ver o curso](/gm-sao-goncalo-2026/)
+**Curso ESCUDO GM São Gonçalo 2026 em PDF:** 650 questões inéditas de quatro alternativas, no formato da prova, com gabarito comentado. O Simulado 2 é liberado em 17/01/2027. R$ 47, com acesso imediato. [Ver o curso](/gm-sao-goncalo-2026/)
 
 ## Perguntas frequentes
 
 ### Até quando posso me inscrever no concurso da GM de São Gonçalo?
-Até 18 de novembro de 2026. O boleto pode ser pago até 19 de novembro.
+Até 23 de dezembro de 2026, às 23h59, com pagamento até 28 de dezembro. O prazo foi prorrogado por decisão judicial.
 
 ### Quando é a prova da GM São Gonçalo?
-A prova objetiva é em 24 de janeiro de 2027, de manhã, com duração de 4 horas, em São Gonçalo, Niterói ou Rio de Janeiro.
+Ainda não há data. A prova estava marcada para 24 de janeiro de 2027, mas o cronograma foi suspenso pela Justiça. Ela terá 4 horas, em São Gonçalo, Niterói ou Rio de Janeiro.
 
 ### Quanto ganha um Guarda Municipal de São Gonçalo?
 O vencimento inicial é de R$ 3.172,96. No Curso de Formação, o valor é de R$ 1.586,48.

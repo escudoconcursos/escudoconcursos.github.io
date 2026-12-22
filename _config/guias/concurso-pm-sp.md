@@ -1,20 +1,20 @@
 ---
 slug: concurso-pm-sp
 titulo_seo: "Concurso PM SP Soldado 2026: edital, salário e o que cai"
-descricao: "Concurso PM-SP Soldado 2026: 2.000 cargos, salário de R$ 5.482,51, banca VUNESP, inscrições de 09/11 a 22/12/2026 e prova prevista para 28/02/2027."
+descricao: "Concurso PM-SP Soldado 2026: 2.000 cargos, salário de R$ 5.482,51, banca VUNESP, inscrições de 09/11/2026 a 07/01/2027 e prova prevista para 28/02/2027."
 h1: "Concurso PM SP Soldado 2026: 2.000 cargos, VUNESP e prova em 28/02/2027"
 curso_id: pmesp-soldado-2026
 orgao: Polícia Militar do Estado de São Paulo
 banca: Fundação VUNESP
 situacao: edital aberto
 data_prova: 2027-02-28
-atualizado_em: 2026-11-07
-fontes: ["Edital de Concurso Público nº DP-4/321/26, DOESP de 05/11/2026", "Sem retificações até 07/11/2026"]
+atualizado_em: 2026-12-22
+fontes: ["Edital de Concurso Público nº DP-4/321/26, DOESP de 05/11/2026", "Comunicado nº DP-34/321/26, publicado no DOESP de 26/11/2026: inscrições até 07/01/2027 e reserva de 5% das vagas a pessoas com deficiência"]
 ---
 
-O concurso da Polícia Militar do Estado de São Paulo para Aluno-Soldado PM está com edital publicado: são 2.000 cargos, banca Fundação VUNESP e salário inicial de R$ 5.482,51. As inscrições abrem em 09/11/2026 e a prova está prevista para 28/02/2027. Este guia reúne o que o edital diz sobre requisitos, prova, etapas e estudo.
+O concurso da Polícia Militar do Estado de São Paulo para Aluno-Soldado PM está com edital publicado: são 2.000 cargos, banca Fundação VUNESP e salário inicial de R$ 5.482,51. As inscrições, abertas em 09/11/2026, foram prorrogadas até 07/01/2027, e a prova está prevista para 28/02/2027. Este guia reúne o que o edital diz sobre requisitos, prova, etapas e estudo.
 
-> **Resposta rápida:** Edital nº DP-4/321/26, publicado no Diário Oficial do Estado em 05/11/2026. São 2.000 cargos de Aluno-Soldado PM, remuneração básica inicial de R$ 5.482,51, ensino médio e idade de 17 a 30 anos. Banca VUNESP, taxa de R$ 110,00, inscrições de 09/11 a 22/12/2026 e prova objetiva com redação prevista para 28/02/2027, à tarde.
+> **Resposta rápida:** Edital nº DP-4/321/26, publicado no Diário Oficial do Estado em 05/11/2026. São 2.000 cargos de Aluno-Soldado PM, remuneração básica inicial de R$ 5.482,51, ensino médio e idade de 17 a 30 anos. Banca VUNESP, taxa de R$ 110,00, inscrições de 09/11/2026 a 07/01/2027 e prova objetiva com redação prevista para 28/02/2027, à tarde.
 
 **Curso ESCUDO PM/SP Soldado 2026 em PDF:** 75 capítulos e 345 questões comentadas, de acordo com o edital, mais 2 simulados de 60 questões. De R$ 47 por R$ 37 com o cupom PMESP37 até 22/12/2026. [Ver o curso](/pmesp-soldado-2026/)
 
@@ -28,7 +28,7 @@ A Fundação VUNESP cuida das inscrições e dos Exames de Conhecimentos (prova 
 
 ## Quantas vagas e qual o salário?
 
-O edital oferece **2.000 cargos** de Aluno-Soldado PM e não divide esse total por região nem por sexo. Não há reserva de vagas para pessoas com deficiência. Existe, porém, o sistema de **pontuação diferenciada** para candidatos pretos, pardos e indígenas, previsto na Lei Complementar nº 1.259/15, pedida na ficha de inscrição e somada às notas dos Exames de Conhecimentos.
+O edital oferece **2.000 cargos** de Aluno-Soldado PM e não divide esse total por região nem por sexo. O Comunicado nº DP-34/321/26, de 26/11/2026, passou a reservar 5% das vagas (100) a pessoas com deficiência. Existe também o sistema de **pontuação diferenciada** para candidatos pretos, pardos e indígenas, previsto na Lei Complementar nº 1.259/15, pedida na ficha de inscrição e somada às notas dos Exames de Conhecimentos.
 
 A remuneração básica inicial é de **R$ 5.482,51**, composta assim:
 
@@ -52,20 +52,20 @@ Para tomar posse, entram outras condições: ensino médio concluído ou equival
 
 Tatuagem é permitida, exceto a que ofenda os valores da Polícia Militar ou faça alusão a ideologia extremista, discriminação, ato libidinoso ou ofensa aos direitos humanos (verificada nos Exames de Saúde).
 
-A taxa é de **R$ 110,00**. Há isenção total para doador de sangue (no mínimo 3 doações em 12 meses) e redução de 50% para estudante com renda inferior a 2 salários mínimos ou desempregado. O pedido de isenção ou redução vai das 14h de 09/11/2026 às 23h59 de 11/11/2026.
+A taxa é de **R$ 110,00**. Há isenção total para doador de sangue (no mínimo 3 doações em 12 meses) e redução de 50% para estudante com renda inferior a 2 salários mínimos ou desempregado. O pedido de isenção ou redução foi de 09 a 11/11/2026 e reabriu de 27/11 a 01/12/2026; os dois prazos já terminaram.
 
 ## Qual é o cronograma?
 
 | Etapa | Data |
 |---|---|
 | Publicação do edital (DOESP) | 05/11/2026 |
-| Pedido de isenção ou redução da taxa | das 14h de 09/11/2026 às 23h59 de 11/11/2026 |
-| Inscrições, só pelo site www.vunesp.com.br | das 10h de 09/11/2026 às 23h59 de 22/12/2026 |
-| Pagamento da taxa | até o 1º dia útil seguinte ao fim das inscrições |
+| Pedido de isenção ou redução da taxa | 09 a 11/11/2026 e, na reabertura, das 14h de 27/11 às 23h59 de 01/12/2026 (encerrado) |
+| Inscrições, só pelo site www.vunesp.com.br | das 10h de 09/11/2026 às 23h59 de 07/01/2027 (prazo prorrogado; antes era 22/12/2026) |
+| Pagamento da taxa | até 08/01/2027 |
 | Período recomendado para acompanhar a convocação para a prova | 15 a 19/02/2027 |
 | Prova objetiva e redação (data prevista) | 28/02/2027, à tarde |
 
-Em 07/11/2026 as inscrições ainda não abriram. A data da prova é **prevista**: a confirmação de data, horário e local sai em convocação no Diário Oficial do Estado e no Portal de Concursos Públicos do Estado (www.concursopublico.sp.gov.br). O local de prova é escolhido entre 51 municípios e não pode ser alterado depois da inscrição. O edital não traz datas para as etapas posteriores às provas escritas.
+A prorrogação das inscrições não mudou a prova. A data da prova é **prevista**: a confirmação de data, horário e local sai em convocação no Diário Oficial do Estado e no Portal de Concursos Públicos do Estado (www.concursopublico.sp.gov.br). O local de prova é escolhido entre 51 municípios e não pode ser alterado depois da inscrição. O edital não traz datas para as etapas posteriores às provas escritas.
 
 ## Como é a prova?
 
@@ -131,7 +131,7 @@ A classificação é a soma da objetiva com a redação. Um plano em quatro pass
 A data prevista para a prova objetiva e a redação é 28/02/2027, à tarde. A confirmação de data, horário e local sai em convocação no Diário Oficial do Estado e no Portal de Concursos Públicos do Estado.
 
 ### Quantas vagas tem o concurso da PM-SP?
-São 2.000 cargos de Aluno-Soldado PM do Quadro de Praças. O edital não divide esse total por região e não reserva vagas para pessoas com deficiência.
+São 2.000 cargos de Aluno-Soldado PM do Quadro de Praças. O edital não divide esse total por região e, desde o Comunicado nº DP-34/321/26, 5% das vagas (100) são reservadas a pessoas com deficiência.
 
 ### Qual é o salário de Soldado da PM-SP?
 A remuneração básica inicial informada no edital é de R$ 5.482,51, somando padrão, Regime Especial de Trabalho Policial e adicional de insalubridade.
@@ -140,6 +140,6 @@ A remuneração básica inicial informada no edital é de R$ 5.482,51, somando p
 São 60 questões de cinco alternativas, 1 ponto cada. É preciso fazer no mínimo 30 pontos para ser habilitado e ter a redação corrigida, que exige por sua vez 20 dos 40 pontos.
 
 ### Quanto custa a inscrição e há isenção?
-A taxa é de R$ 110,00. O edital prevê isenção total para doador de sangue e redução de 50% para estudantes com renda inferior a 2 salários mínimos ou desempregados, com pedido de 09/11 a 11/11/2026.
+A taxa é de R$ 110,00. O edital prevê isenção total para doador de sangue e redução de 50% para estudantes com renda inferior a 2 salários mínimos ou desempregados, com pedido já encerrado (09 a 11/11 e 27/11 a 01/12/2026).
 
 *Material independente, sem vínculo com a Polícia Militar do Estado de São Paulo nem com a Fundação VUNESP. Atualizado em 07/11/2026 com base no Edital nº DP-4/321/26.*

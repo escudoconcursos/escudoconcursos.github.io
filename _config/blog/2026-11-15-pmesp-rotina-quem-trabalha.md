@@ -5,17 +5,19 @@ titulo_seo: "PM-SP Soldado: rotina de estudos para quem trabalha"
 descricao: "Rotina semanal para quem trabalha e quer ser Soldado da PM-SP: 13 horas por semana em blocos curtos, dia a dia, até a prova de 28/02/2027."
 h1: "PM-SP Soldado: rotina de estudos para quem trabalha, dia a dia até a prova de 28/02/2027"
 publicado: 2026-11-15
-atualizado_em: 2026-11-15
+atualizado_em: 2026-12-22
 curso_id: pmesp-soldado-2026
 guia: concurso-pm-sp
 capa_titulo: "PM-SP Soldado: rotina para quem trabalha"
 capa_destaque: "quem trabalha"
 fotos: [{"arquivo": "pmesp-formatura-soldados-2014.jpg", "credito": "Diogo Moreira/Governo do Estado de São Paulo", "licenca": "CC BY 2.0", "url": "https://commons.wikimedia.org/wiki/File:Policiais_Militares_SP.jpg", "alt": "Soldados da PM-SP em formatura no Anhembi, em São Paulo", "legenda": "Formatura de soldados da PM-SP no Anhembi, em São Paulo"}]
 valido_ate: 2027-02-28
-resumo: [["Prova (prevista)", "28/02/2027, à tarde, 5 horas"], ["Tempo até a prova", "15 semanas a partir de 16/11/2026"], ["Carga da rotina", "13 horas por semana"], ["Dias úteis", "1h30 em três blocos: manhã, almoço e noite"], ["Fim de semana", "3 horas no sábado e 2h30 no domingo"], ["Inscrições", "até 22/12/2026, às 23h59, no site da VUNESP"]]
+resumo: [["Prova (prevista)", "28/02/2027, à tarde, 5 horas"], ["Tempo até a prova", "15 semanas a partir de 16/11/2026"], ["Carga da rotina", "13 horas por semana"], ["Dias úteis", "1h30 em três blocos: manhã, almoço e noite"], ["Fim de semana", "3 horas no sábado e 2h30 no domingo"], ["Inscrições", "até 07/01/2027, às 23h59, no site da VUNESP"]]
 calculado: ["16/11/2026", "17/01/2027", "18/01/2027", "14/02/2027", "15/02/2027", "13/02/2027", "20/02/2027"]
-fontes: [{"nome": "Edital de Concurso Público nº DP-4/321/26, Diário Oficial do Estado de São Paulo de 05/11/2026", "url": "https://www.concursopublico.sp.gov.br/"}]
+fontes: [{"nome": "Fundação VUNESP, Concurso Público Aluno-Soldado PM (PMES2603): inscrições até 07/01/2027 e Comunicado nº DP-34/321/26", "url": "https://www.vunesp.com.br/PMES2603"}, {"nome": "Edital de Concurso Público nº DP-4/321/26, Diário Oficial do Estado de São Paulo de 05/11/2026", "url": "https://www.concursopublico.sp.gov.br/"}]
 ---
+
+**Atualização em 22/12/2026:** As inscrições foram prorrogadas até **07/01/2027, às 23h59**, com pagamento até 08/01/2027, pelo Comunicado nº DP-34/321/26, publicado no DOESP de 26/11/2026, que também reservou 5% das vagas (100) a pessoas com deficiência. A prova continua prevista para **28/02/2027**.
 
 Quem trabalha o dia todo tem **15 semanas** entre segunda-feira, 16/11/2026, e a prova prevista para **28/02/2027**. Esta rotina cabe nisso com **13 horas por semana**: 1h30 por dia útil, quebrada em três blocos curtos, mais 3 horas no sábado e 2h30 no domingo. Cada bloco tem a matéria certa para o momento do dia, na proporção das questões do edital.
 
@@ -72,7 +74,7 @@ Entre 15 e 19/02/2027, confira a convocação com data, horário e local da prov
 
 Hora extra, plantão dobrado, filho doente: vai acontecer. A regra é simples. Perdeu um bloco do dia útil, não tente compensar à noite com o dobro; passe a matéria para o sábado e corte primeiro as questões de Conhecimentos Gerais. O que não se corta é o bloco de Português da manhã e a redação de domingo, porque Português e Matemática garantem os 30 pontos mínimos da objetiva e só com eles a redação é corrigida.
 
-E não esqueça a inscrição: ela vai até as 23h59 de 22/12/2026, só pelo site da VUNESP, com taxa de R$ 110,00. Quem quer vestir a farda cinza e passar pelo Curso de Formação de Praças precisa, antes, garantir o nome na lista de inscritos.
+E não esqueça a inscrição: ela vai até as 23h59 de 07/01/2027, só pelo site da VUNESP, com taxa de R$ 110,00. Quem quer vestir a farda cinza e passar pelo Curso de Formação de Praças precisa, antes, garantir o nome na lista de inscritos.
 
 ## Perguntas frequentes
 

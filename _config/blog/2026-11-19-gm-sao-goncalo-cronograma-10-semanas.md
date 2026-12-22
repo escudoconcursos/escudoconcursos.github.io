@@ -1,21 +1,23 @@
 ---
 slug: gm-sao-goncalo-cronograma-10-semanas
 tipo: rotina
-titulo_seo: "Cronograma GM São Gonçalo: 10 semanas até 24/01"
-descricao: "Plano de 10 semanas para a prova do SELECON de 24/01/2027 na Guarda Municipal de São Gonçalo/RJ: 15 horas por semana, com as leis da Guarda valendo 40%."
-h1: "Cronograma de estudos GM São Gonçalo: 10 semanas até a prova de 24/01/2027"
+titulo_seo: "Cronograma GM São Gonçalo: plano de 10 semanas"
+descricao: "Plano de 10 semanas para a prova do SELECON, hoje sem data, na Guarda Municipal de São Gonçalo/RJ: 15 horas por semana, com as leis da Guarda valendo 40%."
+h1: "Cronograma de estudos GM São Gonçalo: plano de 10 semanas, com a prova sem data"
 publicado: 2026-11-19
-atualizado_em: 2026-11-19
+atualizado_em: 2026-12-22
 curso_id: gm-sao-goncalo-2026
 guia: concurso-gm-sao-goncalo
 ficha: 34-GM-Sao-Goncalo-RJ
 capa_titulo: "GM São Gonçalo: cronograma de 10 semanas"
 capa_destaque: "10 semanas"
 valido_ate: 2027-01-24
-resumo: [["Cargo", "Guarda Municipal Nível II, Prefeitura de São Gonçalo/RJ"], ["Prova objetiva", "24/01/2027, de manhã, 4 horas"], ["Tempo até a prova", "10 semanas a partir de 19/11/2026"], ["Carga sugerida", "15 horas por semana"], ["Prova", "80 questões de A a D, 100 pontos, mínimo de 50 sem zerar disciplina"], ["Prova de Capacidade Física", "27 e 28/02/2027"]]
+resumo: [["Cargo", "Guarda Municipal Nível II, Prefeitura de São Gonçalo/RJ"], ["Prova objetiva", "Suspensa, sem data nova (era 24/01/2027)"], ["Tempo até a prova", "10 semanas a partir de 19/11/2026"], ["Carga sugerida", "15 horas por semana"], ["Prova", "80 questões de A a D, 100 pontos, mínimo de 50 sem zerar disciplina"], ["Prova de Capacidade Física", "Suspensa, sem data nova"]]
 calculado: ["19/11", "22/11", "23/11", "29/11", "30/11", "06/12", "07/12", "13/12", "14/12", "20/12", "21/12", "27/12", "28/12", "03/01", "04/01", "10/01", "11/01", "17/01", "18/01", "23/01", "19/11/2026"]
-fontes: [{"nome": "Edital nº 001/PMSG/2026, Prefeitura de São Gonçalo (Instituto SELECON), consolidado com as Retificações 01 e 02", "url": "https://selecon.selecao.net.br/informacoes/73/"}]
+fontes: [{"nome": "PCI Concursos: inscrições para Guarda Nível II até 23/12 e cronograma suspenso", "url": "https://www.pciconcursos.com.br/noticias/sao-goncalo-recebe-inscricoes-para-guarda-nivel-ii-ate-23-12"}, {"nome": "Edital nº 001/PMSG/2026, Prefeitura de São Gonçalo (Instituto SELECON), consolidado com as Retificações 01 e 02", "url": "https://selecon.selecao.net.br/informacoes/73/"}]
 ---
+
+**Atualização em 22/12/2026:** A Justiça suspendeu o cronograma do concurso (Ação Civil Pública nº 3040954-15.2026.8.19.0004) e as inscrições foram prorrogadas até **23/12/2026, às 23h59**, com pagamento até 28/12. A prova de 24/01/2027 está **sem data nova**, e as datas citadas abaixo são as do cronograma original. O concurso não foi cancelado e as inscrições já feitas continuam valendo.
 
 Quem se inscreveu para vestir o uniforme da **Guarda Municipal de São Gonçalo** como **Guarda Municipal Nível II** tem agora **10 semanas** até a prova objetiva do Instituto SELECON, no domingo, **24/01/2027**, de manhã. Pelo edital, as inscrições terminaram em 18/11/2026, e o boleto pode ser pago até hoje, 19/11. Este plano reparte 15 horas por semana pelos pontos de cada disciplina, começa pelas leis da própria Guarda e deixa as três últimas semanas para simulado e revisão.
 
@@ -80,7 +82,7 @@ Mantenha a ordem das semanas e corte em proporção: Específicos 3h, Noções d
 ## Perguntas frequentes
 
 ### Quando é a prova da Guarda Municipal de São Gonçalo?
-A prova objetiva é no domingo, 24/01/2027, de manhã, com 4 horas de duração, em São Gonçalo, Niterói ou Rio de Janeiro, conforme a escolha feita na inscrição.
+Ainda não há data: a prova de 24/01/2027 foi suspensa pela Justiça. Ela terá 4 horas de duração, em São Gonçalo, Niterói ou Rio de Janeiro, conforme a escolha feita na inscrição.
 
 ### Qual matéria estudar primeiro para a GM São Gonçalo?
 Os Conhecimentos Específicos, que valem 40 dos 100 pontos, começando pela Lei 13.022/2014 e pelo Estatuto da Guarda de São Gonçalo, a Lei 1.625/2026.
