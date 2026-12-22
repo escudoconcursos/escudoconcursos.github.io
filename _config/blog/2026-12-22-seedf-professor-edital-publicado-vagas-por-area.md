@@ -1,8 +1,8 @@
 ---
 slug: seedf-professor-edital-publicado-vagas-por-area
 tipo: noticia
-titulo_seo: "SEEDF Professor: edital publicado com 1.879 vagas"
-descricao: "Saiu o Edital nº 50/2026 da SEEDF: 1.879 vagas imediatas de Professor, 5.638 de cadastro e R$ 6.749,10. Veja as vagas por área e quem pode se inscrever."
+titulo_seo: "SEEDF Professor: edital com 1.879 vagas, prova em 16/05"
+descricao: "Saiu o edital da SEEDF: 1.879 vagas de Professor, R$ 6.749,10, inscrições de 26/01 a 08/03/2027 e prova em 16/05. Veja as vagas por área e o que mudou."
 h1: "SEEDF Professor: edital publicado com 1.879 vagas imediatas, veja quantas são da sua área"
 publicado: 2026-12-22
 atualizado_em: 2026-12-22
@@ -10,13 +10,27 @@ curso_id: seedf-professor-2026
 guia: concurso-seedf-professor
 capa_titulo: "SEEDF: saiu o edital com 1.879 vagas"
 capa_destaque: "1.879 vagas"
-resumo: [["Órgão", "Secretaria de Estado de Educação do Distrito Federal (SEEDF)"], ["Edital", "nº 50, de 21/12/2026, no Diário Oficial do DF nº 236, de 22/12/2026"], ["Banca", "Instituto Quadrix"], ["Vagas de Professor", "1.879 imediatas e 5.638 de cadastro de reserva"], ["Vencimento básico", "R$ 6.749,10, mais R$ 640,00 de vale-alimentação, 40 horas"], ["Inscrições e prova", "datas no Anexo I do edital"]]
-fontes: [{"nome": "Edital nº 50, de 21/12/2026, da SEEDF (Diário Oficial do DF nº 236, de 22/12/2026, páginas 61 a 68)", "url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/22053809/edital-sedf-2026.pdf"}, {"nome": "Página do concurso no Instituto Quadrix", "url": "https://quadrix.org.br/informacoes/3081/"}]
+valido_ate: 2027-03-08
+resumo: [["Órgão", "Secretaria de Estado de Educação do Distrito Federal (SEEDF)"], ["Edital", "nº 50, de 21/12/2026, no Diário Oficial do DF nº 236, de 22/12/2026"], ["Banca", "Instituto Quadrix"], ["Vagas de Professor", "1.879 imediatas e 5.638 de cadastro de reserva"], ["Vencimento básico", "R$ 6.749,10, mais R$ 640,00 de vale-alimentação, 40 horas"], ["Inscrições", "26/01 a 08/03/2027, taxa de R$ 190,00; isenção em 07 e 08/01/2027"], ["Prova objetiva", "16/05/2027; redação e estudo de caso em 01/08/2027"]]
+fontes: [{"nome": "Edital nº 50, de 21/12/2026, da SEEDF (Diário Oficial do DF nº 236, de 22/12/2026)", "url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/22053809/edital-sedf-2026.pdf"}, {"nome": "Página do concurso no Instituto Quadrix", "url": "https://quadrix.org.br/informacoes/3081/"}]
 ---
 
-**Saiu o edital do concurso da Secretaria de Educação do Distrito Federal.** O Edital nº 50, de 21/12/2026, está no Diário Oficial do DF desta terça-feira, **22/12/2026**, com o Instituto Quadrix como banca. Para Professor de Educação Básica são **1.879 vagas imediatas** e **5.638 de cadastro de reserva**, com vencimento básico de **R$ 6.749,10** para 40 horas semanais, mais R$ 640,00 de vale-alimentação.
+**Saiu o edital do concurso da Secretaria de Educação do Distrito Federal.** O Edital nº 50, de 21/12/2026, está no Diário Oficial do DF desta terça-feira, **22/12/2026**, com o Instituto Quadrix como banca. Para Professor de Educação Básica são **1.879 vagas imediatas** e **5.638 de cadastro de reserva**, com vencimento básico de **R$ 6.749,10** para 40 horas semanais, mais R$ 640,00 de vale-alimentação. As inscrições vão de **26/01 a 08/03/2027** e a prova objetiva é em **16/05/2027**.
 
-Se o seu plano é entrar em sala na rede pública do DF como professor efetivo, o primeiro passo é achar o código da sua área e conferir o requisito de formação dela. As datas de inscrição e de prova e a taxa ficam de fora deste texto por enquanto: o cronograma é o Anexo I do edital, e vamos atualizar a notícia com ele.
+Se o seu plano é entrar em sala na rede pública do DF como professor efetivo, o primeiro passo é achar o código da sua área e conferir o requisito de formação dela. O segundo é marcar a isenção, que é pedida em janeiro, antes de as inscrições abrirem.
+
+## Quais são as datas?
+
+| Etapa | Data prevista |
+|---|---|
+| Pedido de isenção da taxa | 07/01/2027 (10h) e 08/01/2027 (até 18h) |
+| Inscrições | 26/01/2027 (10h) a 08/03/2027 (23h) |
+| Pagamento da taxa de R$ 190,00 | até 09/03/2027 |
+| Locais da prova objetiva | 11/05/2027 |
+| Prova objetiva | 16/05/2027 |
+| Redação e estudo de caso | 01/08/2027 |
+
+Quem consegue a isenção ainda precisa fazer a inscrição no prazo. Pedagogia faz a prova à tarde e as demais áreas, de manhã, e o edital permite se inscrever nas duas, desde que você tenha a formação de cada uma e pague as duas taxas.
 
 ## Quantas vagas tem cada área?
 
@@ -49,9 +63,19 @@ A regra geral é ter licenciatura na área. Em muitos componentes o edital tamb�
 | Língua Portuguesa | licenciatura em Letras com habilitação em Português, ou bacharelado em Português com formação pedagógica |
 | Matemática | licenciatura em Matemática, licenciaturas afins com habilitação em Matemática ou bacharelado em Matemática com formação pedagógica, entre outras hipóteses do edital |
 
-## Quais são as etapas?
+## Como é a prova e o que mudou no programa?
 
-Todo candidato a Professor faz prova objetiva, redação e estudo de caso, e depois tem os títulos avaliados, só para classificação. Música, Libras, Alemão, Francês e Japonês têm ainda prova prática. Tudo acontece no Distrito Federal.
+São 120 itens de Certo ou Errado em 3 horas, e cada erro anula um acerto. É preciso fazer 38 pontos no total e o mínimo de cada bloco.
+
+| Bloco | Itens | Mínimo |
+|---|---:|---:|
+| Conhecimentos Básicos | 30 | 8 |
+| Conhecimentos Complementares | 40 | 12 |
+| Conhecimentos Específicos | 50 | 16 |
+
+Quem estudava pelo edital de 2022 precisa refazer o plano. Os Complementares agora são dois blocos: Educação Especial na Perspectiva da Educação Inclusiva e Equidade, Diversidade e Direitos Humanos na Educação. A legislação educacional e os temas pedagógicos foram para os Específicos, e informática e Direito Administrativo saíram do programa de Professor. Nos Básicos entrou o uso do SEI, o sistema de processos do governo do DF.
+
+Os mais bem classificados fazem a redação e o estudo de caso, de 40 pontos cada, com mínimo de 20 em cada um. Depois vêm os títulos e, em Música, Libras, Alemão, Francês e Japonês, a prova prática.
 
 ## Há vagas para outros cargos?
 
@@ -59,9 +83,9 @@ Sim. O concurso inteiro soma 10.604 vagas, com 2.650 imediatas. Além de Profess
 
 ## O que fazer agora?
 
-Baixe o edital, ache o seu código no item 4.1.1 e o requisito no item 2.1, e separe o diploma. Quem discordar de alguma regra pode impugnar o edital em até 5 dias úteis da publicação, pelo site da banca. No estudo, comece pelo que é comum a todas as áreas: Português, a Lei Complementar nº 840/2011, a legislação educacional e os temas pedagógicos.
+Baixe o edital, ache o seu código no item 4.1.1 e o requisito no item 2.1. Se tiver direito à isenção, separe os documentos agora, porque o prazo é de só dois dias. No estudo, comece pelos Complementares: são 40 itens iguais para todas as áreas, com muita norma recente. Só cai a legislação em vigor até a publicação do edital.
 
-O [guia do concurso SEEDF Professor](../../concurso-seedf-professor/) reúne vagas, requisitos e o que caiu na última prova da Quadrix. O [curso de Básicos e Complementares](/seedf-professor-2026/?src=blog-seedf-professor-edital-publicado-vagas-por-area) foi feito sobre o edital anterior e está sendo conferido com o novo, com atualização grátis.
+O [guia do concurso SEEDF Professor](../../concurso-seedf-professor/) reúne cronograma, requisitos e o programa resumido. O [curso de Básicos e Complementares](/seedf-professor-2026/?src=blog-seedf-professor-edital-publicado-vagas-por-area) foi feito sobre o edital de 2022, e a atualização pelo programa novo está em preparo, sem custo para quem já comprou.
 
 ## Perguntas frequentes
 
@@ -70,6 +94,9 @@ São 611 imediatas e 3.658 de cadastro de reserva, 4.269 no total. É a maior á
 
 ### Qual é o salário de professor da SEEDF no edital de 2026?
 O vencimento básico é de R$ 6.749,10 para 40 horas semanais, mais vale-alimentação de R$ 640,00 e gratificações conforme a lotação.
+
+### Quando são as inscrições da SEEDF?
+De 26/01/2027, às 10h, a 08/03/2027, às 23h, no site do Instituto Quadrix. A taxa de Professor é de R$ 190,00.
 
 ### Quem tem complementação pedagógica pode concorrer a Pedagogia?
 Não. Para essa área o edital exige licenciatura em Pedagogia, com a habilitação indicada, ou Normal Superior, e não aceita certificado de complementação pedagógica.
