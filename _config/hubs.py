@@ -107,6 +107,8 @@ def tabela(prods, G, V):
         g = G.get(p["id"], {})
         href = p["link"] if p["link"].startswith("http") else "../" + p["link"]
         prova = V["ddmm"](p["prova"], True) if p.get("prova") and p["prova"] != V["SEM_DATA"] else "a definir"
+        if p.get("suspenso"):
+            prova = "suspensa"
         guia = '<a href="../%s/">Guia</a>' % e(g["slug"]) if g.get("slug") else ""
         banca = re.sub(r"\s*\(.*?\)", "", g.get("banca", "")) or NOMES.get(p["id"], {}).get("banca") or "a definir"
         situ = g.get("situacao") or NOMES.get(p["id"], {}).get("situacao") or ("pré-edital" if prova == "a definir" else "")

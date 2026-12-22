@@ -37,6 +37,18 @@
    "edital": "Edital nº 01/2026, de 09/12/2026",
    "banca": "INQC"
   },
+  "gm-balneario-camboriu-2027": {
+   "edital": "Edital nº 001/2026, de 14/12/2026",
+   "banca": "FURB"
+  },
+  "pcto-oficial-investigador-2026": {
+   "edital": "Edital nº 1/2026, de 17/12/2026",
+   "banca": "Cebraspe"
+  },
+  "pmerj-cfo-2027": {
+   "edital": "Edital nº 001/2026, de 14/12/2026",
+   "banca": "Fundação Cesgranrio"
+  },
   "gcm-monte-mor-2027": {
    "edital": "Concurso CPPMMM 001/2026, de 02/12/2026",
    "banca": "IGECS"
@@ -181,6 +193,38 @@
    "edital": "Edital nº 1 SAD-SEAP/PE, de 03/11/2026",
    "banca": "Cebraspe"
   },
+  "ses-df-especialista-saude-2027": {
+   "edital": "Edital nº 1 SES/DF",
+   "banca": "Cebraspe"
+  },
+  "trt23-tecnico-administrativo-2027": {
+   "edital": "Edital nº 01/2026",
+   "banca": "FCC"
+  },
+  "eam-aprendiz-marinheiro-2027": {
+   "edital": "Edital de 17/12/2026",
+   "banca": "SSPM"
+  },
+  "seecdf-planejamento-urbano-gerais-2027": {
+   "edital": "Edital nº 001/2026-SEEC",
+   "banca": "Instituto Consulpam"
+  },
+  "pgeba-analista-juridico-2027": {
+   "edital": "Edital SAEB nº 06/2026",
+   "banca": "FCC"
+  },
+  "pgeba-analista-administrativo-2027": {
+   "edital": "Edital SAEB nº 06/2026",
+   "banca": "FCC"
+  },
+  "pgeba-assistente-procuradoria-2027": {
+   "edital": "Edital SAEB nº 06/2026",
+   "banca": "FCC"
+  },
+  "pref-sjp-agente-administrativo-2027": {
+   "edital": "Edital de Abertura nº 545/2026",
+   "banca": "Instituto AOCP"
+  },
   "agente-administrativo-curitiba-2026": {
    "edital": "Edital Normativo nº 4/2026",
    "banca": "Fundação FAFIPA"
@@ -216,9 +260,7 @@
   "pmba-soldado-2026": "SAEB nº 05/2022, FCC",
   "gm-recife-2026": "",
   "gm-joinville-2026": "nº 004/2019-SGP",
-  "gm-balneario-camboriu-2026": "da FURB para a GM de Itapema, nº 001/2022",
   "pmerj-soldado-2026": "",
-  "pmerj-cfo-2027": "nº 001/2024, FGV",
   "cbmerj-cadete-2027": "Edital CFO 2026, UERJ/DSEA",
   "pmmg-soldado-2026": "DRH/CRS nº 10/2024",
   "pmpa-soldado-2026": "",
@@ -226,7 +268,6 @@
   "policial-penal-pb-2026": "",
   "pmac-soldado-2026": "001/2017",
   "cbmes-soldado-2026": "001/2022",
-  "pcto-oficial-investigador-2026": "002/2014",
   "pcpa-investigador-2026": "C-207/2020",
   "pcpa-escrivao-2026": "C-207/2020",
   "detranpr-agente-2026": "@o programa estimado pelo edital de Agente de Trânsito do DETRAN-SP 2026",
@@ -241,13 +282,12 @@
   "ppms-policial-penal-2026": "nº 1/2015, FAPEMS",
   "pmmt-soldado-2026": "nº 003/2022, UFMT",
   "pjcmt-investigador-escrivao-2026": "nº 001/2022-SESP/PJC/MT, UFMT",
-  "seedf-pedagogia-2026": "nº 31/2022, Quadrix",
-  "seedf-professor-2026": "nº 31/2022, Quadrix",
   "pmrr-soldado-2026": "001/2018",
   "pmpb-soldado-2026": "001/2023",
   "cbmba-soldado-2026": "@o Edital SAEB nº 05/2022 (FCC). Concurso anunciado em 19/06/2026, com 600 vagas de soldado e banca ainda não definida",
   "pmba-cfo-2026": "@o Edital PM/BM nº 001-CG/2024 (UNEB). Concurso anunciado em 19/06/2026, com 200 vagas de oficial e banca em contratação",
   "inss-tecnico-seguro-social-2026": "nº 1/2022, Cebraspe",
-  "tecnico-banco-central-2027": "nº 1/2013, Cebraspe"
+  "tecnico-banco-central-2027": "nº 1/2013, Cebraspe",
+  "bnb-analista-bancario-2027": "nº 1/2024, Cesgranrio"
  }
 }

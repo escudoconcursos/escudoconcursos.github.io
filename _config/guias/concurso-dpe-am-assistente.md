@@ -98,7 +98,7 @@ Não há Informática, Raciocínio Lógico, Matemática nem Atualidades neste ca
 
 ## Como estudar para a prova da FCC?
 
-1. **Comece pelos Específicos.** São 40 questões com peso 2, ou seja, 80% da nota final, e o primeiro critério de desempate.
+1. **Comece pelos Específicos.** São 40 questões com peso 2, ou seja, dois terços da nota final (cada prova vale de 0 a 10, item 9.1), e o primeiro critério de desempate.
 2. **Leia a lei seca da Defensoria.** No bloco jurídico de nível médio, a FCC cobra a letra da lei: a LC nº 80/1994, a LC estadual nº 01/1990 e as vedações ao servidor da Lei nº 4.077/2014 apareceram assim em 2022.
 3. **Treine Português todo dia.** É a maior disciplina dos Gerais e o segundo critério de desempate.
 4. **Feche com simulados de 60 questões em 3 horas**, para treinar o ritmo de 3 minutos por questão.

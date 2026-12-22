@@ -16,7 +16,7 @@ A Polícia Civil de Pernambuco abriu 1.200 vagas para Agente de Polícia, com re
 
 > **Resposta rápida:** 1.200 vagas de Agente, remuneração de R$ 5.667,92 e taxa de R$ 250,00. Requisitos: diploma de nível superior em qualquer área (comprovado na posse), CNH categoria B e 18 anos na posse, sem idade máxima. Inscrições até 16/12/2026 (isenção até 12/11/2026). Provas em 07/03/2027, à tarde: 60 questões objetivas de A a E, sem desconto por erro, e uma redação de 30 pontos.
 
-**Curso ESCUDO PC-PE Agente de Polícia 2026 em PDF:** 139 capítulos e 665 questões comentadas, de acordo com o Edital nº 1 PCPE. Preço: R$ 47, ou R$ 37 com o cupom PCPE37 até 16/12/2026. [Ver o curso](/pcpe-agente-2026/)
+**Curso ESCUDO PC-PE Agente de Polícia 2026 em PDF:** 139 capítulos e 665 questões comentadas, de acordo com o Edital nº 1 PCPE. Preço: R$ 47, ou R$ 37 com o cupom PCPE37 até 19/12/2026. [Ver o curso](/pcpe-agente-2026/)
 
 ## O que é o concurso da PC-PE 2026?
 
@@ -101,7 +101,7 @@ A legislação cobrada é a vigente em 02/10/2026, data do edital, e alteraçõe
 - **Contabilidade Geral:** patrimônio, atos e fatos administrativos, contas, escrituração, balancete, balanço patrimonial, DRE e Normas Brasileiras de Contabilidade. É matéria rara em concurso de polícia, e só o Agente a tem.
 - **Estatística:** estatística descritiva, probabilidade, amostragem e tamanho da amostra.
 
-**Curso ESCUDO PC-PE Agente de Polícia 2026 em PDF:** as disciplinas do programa em módulos, com 139 capítulos, 665 questões no formato do Cebraspe com gabarito comentado, 2 simulados e bloco de discursiva. É 100% em PDF, sem videoaulas, e tem 7 dias de garantia pela Hotmart. Preço: R$ 47, ou R$ 37 com o cupom PCPE37 até 16/12/2026. [Ver o curso](/pcpe-agente-2026/)
+**Curso ESCUDO PC-PE Agente de Polícia 2026 em PDF:** as disciplinas do programa em módulos, com 139 capítulos, 665 questões no formato do Cebraspe com gabarito comentado, 2 simulados e bloco de discursiva. É 100% em PDF, sem videoaulas, e tem 7 dias de garantia pela Hotmart. Preço: R$ 47, ou R$ 37 com o cupom PCPE37 até 19/12/2026. [Ver o curso](/pcpe-agente-2026/)
 
 ## Quais são as outras etapas?
 
@@ -133,7 +133,7 @@ O Cebraspe cobra a letra da lei, e a opção errada costuma ser o dispositivo co
 
 Marque todas as questões da objetiva, porque o erro não desconta.
 
-**Curso ESCUDO PC-PE Agente de Polícia 2026 em PDF:** 139 capítulos, 665 questões comentadas, 2 simulados e redação, tudo conforme o Edital nº 1 PCPE. Preço: R$ 47, ou R$ 37 com o cupom PCPE37 até 16/12/2026. [Ver o curso](/pcpe-agente-2026/)
+**Curso ESCUDO PC-PE Agente de Polícia 2026 em PDF:** 139 capítulos, 665 questões comentadas, 2 simulados e redação, tudo conforme o Edital nº 1 PCPE. Preço: R$ 47, ou R$ 37 com o cupom PCPE37 até 19/12/2026. [Ver o curso](/pcpe-agente-2026/)
 
 ## Perguntas frequentes
 

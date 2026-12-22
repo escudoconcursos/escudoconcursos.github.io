@@ -1,5 +1,5 @@
 {
-  "_leia": "Vitrine da página inicial. Um objeto por curso. Depois de editar, rode: PYTHONIOENCODING=utf-8 python _config/vitrine.py && PYTHONIOENCODING=utf-8 python _config/aplicar.py. Datas em AAAA-MM-DD. A ordem da lista não importa: a vitrine ordena pela data mais próxima (cupom, inscrições, prova) e esconde o curso no dia seguinte à prova. carreira: policial (inclui PM, PC, PF, PRF, DEPEN, Polícia Penal, Guarda Municipal e Bombeiro), administrativo, saude, educacao, tribunais, fiscal.",
+  "_leia": "Vitrine da página inicial. Um objeto por curso. Depois de editar, rode: PYTHONIOENCODING=utf-8 python _config/vitrine.py && PYTHONIOENCODING=utf-8 python _config/aplicar.py. Datas em AAAA-MM-DD. A ordem da lista não importa: a vitrine ordena pela data mais próxima (cupom, inscrições, prova) e esconde o curso no dia seguinte à prova. suspenso (AAAA-MM-DD): concurso suspenso (ex.: Unificado MA, TCE-MA 14/12/2026); tirar inscricoes_ate, guardar em inscricoes_ate_suspensa e o cartão diz \"nova data a definir\". carreira: policial (inclui PM, PC, PF, PRF, DEPEN, Polícia Penal, Guarda Municipal e Bombeiro), administrativo, saude, educacao, tribunais, fiscal.",
   "carreiras": {
     "policial": "Policial",
     "administrativo": "Administrativo",
@@ -9,7 +9,7 @@
     "fiscal": "Fiscal",
     "bancaria": "Bancária",
     "oab": "OAB",
-    "contabilidade": "Contabilidade"
+    "contabilidade": "Contabilidade", "militar": "Forças Armadas"
   },
   "produtos": [
     {
@@ -139,7 +139,7 @@
       "cupom": {
         "codigo": "PCPE37",
         "preco": 37,
-        "ate": "2026-12-16"
+        "ate": "2026-12-19"
       },
       "inscricoes_ate": "2026-12-16",
       "prova": "2027-03-07",
@@ -200,21 +200,22 @@
       "atalho": "seedf-professor",
       "carreira": "educacao",
       "tema": "tema-turquesa",
-      "tag": "SEEDF 2026 · Pré-edital",
+      "tag": "SEEDF 2026 · Edital publicado",
       "titulo": "Professor da SEEDF: Básicos e Complementares",
       "itens": [
-        "110 capítulos e 1.060 itens comentados",
-        "2 simulados de 70 itens Certo ou Errado da Quadrix"
+        "118 capítulos e 1.140 itens comentados",
+        "2 simulados de 70 itens Certo ou Errado da Quadrix",
+        "atualizado pelo Edital nº 50/2026"
       ],
       "imagem": "assets/img/produto-seedf-professor-2026.webp",
-      "alt": "Curso em PDF ESCUDO: Professor da SEEDF, Básicos e Complementares, SEEDF 2026, 110 capítulos e 1.060 itens comentados",
-      "preco": 47,
+      "alt": "Curso em PDF ESCUDO: Professor da SEEDF, Básicos e Complementares, SEEDF 2026, 118 capítulos e 1.140 itens comentados",
+      "preco": 57,
       "cupom": {
-        "codigo": "SEEDF37",
-        "preco": 37,
-        "ate": "2026-12-31"
+        "codigo": "SEEDF47",
+        "preco": 47,
+        "ate": "2027-03-08"
       },
-      "prova": "2099-12-31",
+      "prova": "2027-05-16",
       "link": "seedf-professor-2026/",
       "botao": "Ver o curso"
     },
@@ -223,21 +224,22 @@
       "atalho": "seedf-pedagogia",
       "carreira": "educacao",
       "tema": "tema-turquesa",
-      "tag": "SEEDF 2026 · Pré-edital",
+      "tag": "SEEDF 2026 · Edital publicado",
       "titulo": "Professor Pedagogia da SEEDF: Específicos",
       "itens": [
-        "30 capítulos e 290 itens comentados",
-        "2 simulados de 50 itens Certo ou Errado da Quadrix"
+        "41 capítulos e 400 itens comentados",
+        "2 simulados de 50 itens Certo ou Errado da Quadrix",
+        "atualizado pelo Edital nº 50/2026"
       ],
       "imagem": "assets/img/produto-seedf-pedagogia-2026.webp",
-      "alt": "Curso em PDF ESCUDO: Professor Pedagogia da SEEDF, Conhecimentos Específicos, SEEDF 2026, 30 capítulos e 290 itens comentados",
-      "preco": 47,
+      "alt": "Curso em PDF ESCUDO: Professor Pedagogia da SEEDF, Conhecimentos Específicos, SEEDF 2026, 41 capítulos e 400 itens comentados",
+      "preco": 57,
       "cupom": {
-        "codigo": "PEDSEEDF37",
-        "preco": 37,
-        "ate": "2026-12-31"
+        "codigo": "PEDSEEDF47",
+        "preco": 47,
+        "ate": "2027-03-08"
       },
-      "prova": "2099-12-31",
+      "prova": "2027-05-16",
       "link": "seedf-pedagogia-2026/",
       "botao": "Ver o curso"
     },
@@ -511,6 +513,29 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "bnb-analista-bancario-2027",
+      "atalho": "bnb",
+      "carreira": "bancaria",
+      "tema": "tema-urucum",
+      "tag": "BNB 2027 · Pré-edital",
+      "titulo": "Analista Bancário do Banco do Nordeste",
+      "itens": [
+        "100 capítulos e 495 questões comentadas de A a E",
+        "2 simulados de 60 questões, no formato da prova de 2024"
+      ],
+      "imagem": "assets/img/produto-bnb-analista-bancario-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Analista Bancário do Banco do Nordeste, pré-edital 2027, 100 capítulos e 495 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "BNB37",
+        "preco": 37,
+        "ate": "2027-01-31"
+      },
+      "prova": "2099-12-31",
+      "link": "bnb-analista-bancario-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "inss-tecnico-seguro-social-2026",
       "atalho": "inss",
       "carreira": "administrativo",
@@ -719,7 +744,7 @@
       "atalho": "pmpr",
       "carreira": "policial",
       "tema": "tema-oliva",
-      "tag": "PM/PR 2026 · IBFC",
+      "tag": "PM/PR 2027 · FGV",
       "titulo": "Soldado da Polícia Militar do Paraná",
       "itens": [
         "126 capítulos e 595 questões comentadas",
@@ -784,6 +809,198 @@
       "inscricoes_ate": "2027-01-04"
     },
     {
+      "id": "ses-df-especialista-saude-2027",
+      "atalho": "sesdf",
+      "carreira": "saude",
+      "tema": "tema-jade",
+      "tag": "SES/DF 2027 · Cebraspe",
+      "titulo": "Especialista em Saúde da SES/DF",
+      "itens": [
+        "101 capítulos e 940 itens certo ou errado comentados",
+        "Conhecimentos gerais, discursiva e 2 simulados"
+      ],
+      "imagem": "assets/img/produto-ses-df-especialista-saude-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Especialista em Saúde, SES/DF 2027, 101 capítulos e 940 itens comentados",
+      "preco": 47,
+      "cupom": {
+        "codigo": "SESDF37",
+        "preco": 37,
+        "ate": "2027-03-09"
+      },
+      "inscricoes_ate": "2027-03-09",
+      "prova": "2027-05-02",
+      "link": "ses-df-especialista-saude-2027/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "trt23-tecnico-administrativo-2027",
+      "atalho": "trt23",
+      "carreira": "tribunais",
+      "tema": "tema-pantanal",
+      "tag": "TRT-23/MT 2027 · FCC",
+      "titulo": "Técnico Judiciário do TRT-23, Área Administrativa",
+      "itens": [
+        "211 capítulos e 1.040 questões comentadas",
+        "Conhecimentos Específicos com peso 3 e Redação"
+      ],
+      "imagem": "assets/img/produto-trt23-tecnico-administrativo-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Técnico Judiciário, Área Administrativa, TRT-23/MT 2027, 211 capítulos e 1.040 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "TRT23MT37",
+        "preco": 37,
+        "ate": "2027-02-12"
+      },
+      "inscricoes_ate": "2027-02-12",
+      "prova": "2027-05-16",
+      "link": "trt23-tecnico-administrativo-2027/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "eam-aprendiz-marinheiro-2027",
+      "atalho": "eam",
+      "carreira": "militar",
+      "tema": "tema-naval",
+      "tag": "EAM 2027 · Marinha do Brasil",
+      "titulo": "Aprendiz-Marinheiro da Marinha do Brasil",
+      "itens": [
+        "93 capítulos e 543 questões comentadas",
+        "Português, Matemática, Física, Química e Inglês"
+      ],
+      "imagem": "assets/img/produto-eam-aprendiz-marinheiro-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Aprendiz-Marinheiro, EAM 2027, Marinha do Brasil, 93 capítulos e 543 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "EAM37",
+        "preco": 37,
+        "ate": "2027-02-24"
+      },
+      "inscricoes_ate": "2027-02-24",
+      "prova": "2027-04-25",
+      "link": "eam-aprendiz-marinheiro-2027/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "seecdf-planejamento-urbano-gerais-2027",
+      "atalho": "seecdf",
+      "carreira": "administrativo",
+      "tema": "tema-concreto",
+      "tag": "SEEC-DF 2027 · Consulpam",
+      "titulo": "SEEC-DF Planejamento Urbano: Conhecimentos Gerais",
+      "itens": [
+        "62 capítulos, 610 questões comentadas e 2 simulados",
+        "Para Analista-Técnico e Analista-Especialista"
+      ],
+      "imagem": "assets/img/produto-seecdf-planejamento-urbano-gerais-2027.webp",
+      "alt": "Curso em PDF ESCUDO: SEEC-DF Planejamento Urbano e Infraestrutura, Conhecimentos Gerais, 62 capítulos e 610 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "SEECDF37",
+        "preco": 37,
+        "ate": "2027-02-05"
+      },
+      "inscricoes_ate": "2027-02-05",
+      "prova": "2027-04-25",
+      "link": "seecdf-planejamento-urbano-gerais-2027/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "pgeba-analista-juridico-2027",
+      "atalho": "pgeba-juridico",
+      "carreira": "administrativo",
+      "tema": "tema-ultramar",
+      "tag": "PGE-BA 2027 · FCC",
+      "titulo": "Analista de Procuradoria, Apoio Jurídico, da PGE-BA",
+      "itens": [
+        "240 capítulos e 1.180 questões comentadas",
+        "Leis da Bahia, Tributário do Estado e Redação"
+      ],
+      "imagem": "assets/img/produto-pgeba-analista-juridico-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Analista de Procuradoria, Apoio Jurídico, PGE-BA 2027, 240 capítulos e 1.180 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "PGEBAJUR37",
+        "preco": 37,
+        "ate": "2027-02-19"
+      },
+      "inscricoes_ate": "2027-02-19",
+      "prova": "2027-04-25",
+      "link": "pgeba-analista-juridico-2027/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "pgeba-analista-administrativo-2027",
+      "atalho": "pgeba-administrativo",
+      "carreira": "administrativo",
+      "tema": "tema-carvao",
+      "tag": "PGE-BA 2027 · FCC",
+      "titulo": "Analista de Procuradoria, Apoio Administrativo, da PGE-BA",
+      "itens": [
+        "166 capítulos e 810 questões comentadas",
+        "Leis da Bahia, Administração, Contabilidade e Redação"
+      ],
+      "imagem": "assets/img/produto-pgeba-analista-administrativo-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Analista de Procuradoria, Apoio Administrativo, PGE-BA 2027, 166 capítulos e 810 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "PGEBAADM37",
+        "preco": 37,
+        "ate": "2027-02-19"
+      },
+      "inscricoes_ate": "2027-02-19",
+      "prova": "2027-04-25",
+      "link": "pgeba-analista-administrativo-2027/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "pgeba-assistente-procuradoria-2027",
+      "atalho": "pgeba",
+      "carreira": "administrativo",
+      "tema": "tema-malva",
+      "tag": "PGE-BA 2027 · FCC",
+      "titulo": "Assistente de Procuradoria da PGE-BA",
+      "itens": [
+        "136 capítulos e 660 questões comentadas",
+        "Constituição da Bahia, leis do Estado e Redação"
+      ],
+      "imagem": "assets/img/produto-pgeba-assistente-procuradoria-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Assistente de Procuradoria, PGE-BA 2027, 136 capítulos e 660 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "PGEBA37",
+        "preco": 37,
+        "ate": "2027-02-19"
+      },
+      "inscricoes_ate": "2027-02-19",
+      "prova": "2027-04-25",
+      "link": "pgeba-assistente-procuradoria-2027/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "pref-sjp-agente-administrativo-2027",
+      "atalho": "sjp",
+      "carreira": "administrativo",
+      "tema": "tema-petroleo",
+      "tag": "Prefeitura de São José dos Pinhais/PR 2027 · Instituto AOCP",
+      "titulo": "Agente Administrativo de São José dos Pinhais",
+      "itens": [
+        "136 capítulos e 650 questões comentadas",
+        "Estatuto dos Servidores do município, redação e 2 simulados"
+      ],
+      "imagem": "assets/img/produto-pref-sjp-agente-administrativo-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Agente Administrativo, Prefeitura de São José dos Pinhais/PR 2027, 136 capítulos e 650 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "SJP37",
+        "preco": 37,
+        "ate": "2026-12-31"
+      },
+      "inscricoes_ate": "2027-02-11",
+      "prova": "2027-04-04",
+      "link": "pref-sjp-agente-administrativo-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "agente-administrativo-curitiba-2026",
       "atalho": "curitiba",
       "carreira": "administrativo",
@@ -830,21 +1047,22 @@
       "atalho": "cfo-pmerj",
       "carreira": "policial",
       "tema": "tema-lilas",
-      "tag": "CFO PM/RJ 2027 · Pré-edital · Cesgranrio",
+      "tag": "CFO PM/RJ 2027 · Cesgranrio",
       "titulo": "Oficial da Polícia Militar do Rio de Janeiro (CFO)",
       "itens": [
         "184 capítulos e 900 questões comentadas",
         "Prova discursiva e 2 simulados de 80 questões"
       ],
       "imagem": "assets/img/produto-pmerj-cfo-2027.webp",
-      "alt": "Curso em PDF ESCUDO: Oficial da Polícia Militar do Rio de Janeiro, CFO PM/RJ 2027, pré-edital, 184 capítulos e 900 questões comentadas",
-      "preco": 79.9,
+      "alt": "Curso em PDF ESCUDO: Oficial da Polícia Militar do Rio de Janeiro, CFO PM/RJ 2027, 184 capítulos e 900 questões comentadas",
+      "preco": 97,
       "cupom": {
-        "codigo": "PMERJCFO",
-        "preco": 59.9,
-        "ate": "2026-12-31"
+        "codigo": "CFORJ79",
+        "preco": 79.9,
+        "ate": "2027-01-12"
       },
-      "prova": "2099-12-31",
+      "inscricoes_ate": "2027-01-12",
+      "prova": "2027-02-20",
       "link": "pmerj-cfo-2027/",
       "botao": "Ver o curso"
     },
@@ -1015,25 +1233,27 @@
       "inscricoes_ate": "2026-12-14"
     },
     {
-      "id": "gm-balneario-camboriu-2026",
+      "id": "gm-balneario-camboriu-2027",
       "atalho": "balneario",
       "carreira": "policial",
       "tema": "tema-laranja",
-      "tag": "GM Balneário Camboriú 2026 · Pré-edital",
+      "tag": "GM Balneário Camboriú 2027 · FURB",
       "titulo": "Guarda Municipal de Balneário Camboriú",
       "itens": [
-        "91 capítulos e 450 questões comentadas",
-        "2 simulados de 50 questões no molde da FURB"
+        "92 capítulos e 455 questões comentadas",
+        "2 simulados de 50 questões, no formato do Edital 001/2026"
       ],
-      "imagem": "assets/img/produto-gm-balneario-camboriu-2026.webp",
-      "alt": "Curso em PDF ESCUDO: Guarda Municipal de Balneário Camboriú/SC, GM Balneário Camboriú 2026, 91 capítulos e 450 questões comentadas",
-      "preco": 47,
+      "imagem": "assets/img/produto-gm-balneario-camboriu-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Guarda Municipal de Balneário Camboriú/SC, GM Balneário Camboriú 2026, 92 capítulos e 455 questões comentadas",
+      "preco": 57,
       "cupom": {
-        "codigo": "GMBC37",
-        "preco": 37,
-        "ate": "2026-12-31"
+        "codigo": "GMBC47",
+        "preco": 47,
+        "ate": "2027-02-03"
       },
-      "link": "gm-balneario-camboriu-2026/",
+      "inscricoes_ate": "2027-02-03",
+      "prova": "2027-02-28",
+      "link": "gm-balneario-camboriu-2027/",
       "botao": "Ver o curso"
     },
     {
@@ -1055,8 +1275,10 @@
         "preco": 37,
         "ate": "2027-02-04"
       },
-      "inscricoes_ate": "2027-02-04",
+      "inscricoes_ate_suspensa": "2027-02-04",
       "prova": "2027-04-11",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "aged-ma-auxiliar-fiscalizacao-2027/",
       "botao": "Ver o curso"
     },
@@ -1151,8 +1373,10 @@
         "preco": 44.88,
         "ate": "2026-12-31"
       },
-      "inscricoes_ate": "2027-02-04",
+      "inscricoes_ate_suspensa": "2027-02-04",
       "prova": "2027-04-11",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "detranma-analista-2027/",
       "botao": "Ver o curso"
     },
@@ -1175,8 +1399,10 @@
         "preco": 37,
         "ate": "2026-12-31"
       },
-      "inscricoes_ate": "2027-02-04",
+      "inscricoes_ate_suspensa": "2027-02-04",
       "prova": "2027-04-11",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "detranma-assistente-2027/",
       "botao": "Ver o curso"
     },
@@ -1199,8 +1425,9 @@
         "preco": 37,
         "ate": "2026-12-23"
       },
-      "inscricoes_ate": "2026-12-23",
+      "inscricoes_ate_suspensa": "2026-12-23",
       "prova": "2027-01-31",
+      "suspenso": "2026-12-14",
       "link": "gm-pedra-branca-do-amapari-2026/",
       "botao": "Ver o curso"
     },
@@ -1367,8 +1594,10 @@
         "preco": 37,
         "ate": "2027-01-29"
       },
-      "inscricoes_ate": "2027-01-29",
+      "inscricoes_ate_suspensa": "2027-01-29",
       "prova": "2027-04-04",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "professor-seduc-ma-2026/",
       "botao": "Ver o curso"
     },
@@ -1391,8 +1620,10 @@
         "preco": 37,
         "ate": "2027-01-29"
       },
-      "inscricoes_ate": "2027-01-29",
+      "inscricoes_ate_suspensa": "2027-01-29",
       "prova": "2027-04-04",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "assistente-tecnico-sead-ma-2026/",
       "botao": "Ver o curso"
     },
@@ -1404,19 +1635,21 @@
       "tag": "Professor de Língua Portuguesa SEDUC/MA 2026 · FCC",
       "titulo": "Professor de Língua Portuguesa da SEDUC/MA: a prova completa",
       "itens": [
-        "114 capítulos e 555 questões comentadas",
+        "121 capítulos e 625 questões comentadas",
         "Gerais, Específicos de Língua Portuguesa e Redação: a prova inteira do cargo"
       ],
       "imagem": "assets/img/produto-professor-lingua-portuguesa-seduc-ma-2026.webp",
-      "alt": "Curso em PDF ESCUDO: Professor de Língua Portuguesa SEDUC/MA 2026, prova completa do Concurso Unificado do Maranhão, 114 capítulos e 555 questões comentadas",
+      "alt": "Curso em PDF ESCUDO: Professor de Língua Portuguesa SEDUC/MA 2026, prova completa do Concurso Unificado do Maranhão, 121 capítulos e 625 questões comentadas",
       "preco": 47,
       "cupom": {
         "codigo": "PROFLPMA37",
         "preco": 37,
         "ate": "2027-01-29"
       },
-      "inscricoes_ate": "2027-01-29",
+      "inscricoes_ate_suspensa": "2027-01-29",
       "prova": "2027-04-04",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "professor-lingua-portuguesa-seduc-ma-2026/",
       "botao": "Ver o curso"
     },
@@ -1428,19 +1661,21 @@
       "tag": "Professor de Geografia SEDUC/MA 2026 · FCC",
       "titulo": "Professor de Geografia da SEDUC/MA: a prova completa",
       "itens": [
-        "119 capítulos e mais de 800 questões comentadas",
+        "124 capítulos e mais de 850 questões comentadas",
         "Gerais, Específicos de Geografia e Redação: a prova inteira do cargo"
       ],
       "imagem": "assets/img/produto-professor-geografia-seduc-ma-2026.webp",
-      "alt": "Curso em PDF ESCUDO: Professor de Geografia SEDUC/MA 2026, prova completa do Concurso Unificado do Maranhão, 119 capítulos e mais de 800 questões comentadas",
+      "alt": "Curso em PDF ESCUDO: Professor de Geografia SEDUC/MA 2026, prova completa do Concurso Unificado do Maranhão, 124 capítulos e mais de 850 questões comentadas",
       "preco": 47,
       "cupom": {
         "codigo": "PROFGEOMA37",
         "preco": 37,
         "ate": "2027-01-29"
       },
-      "inscricoes_ate": "2027-01-29",
+      "inscricoes_ate_suspensa": "2027-01-29",
       "prova": "2027-04-04",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "professor-geografia-seduc-ma-2026/",
       "botao": "Ver o curso"
     },
@@ -1452,19 +1687,21 @@
       "tag": "Professor de Matemática SEDUC/MA 2026 · FCC",
       "titulo": "Professor de Matemática da SEDUC/MA: prova completa",
       "itens": [
-        "110 capítulos e 535 questões comentadas",
+        "115 capítulos e 585 questões comentadas",
         "Gerais, 30 Específicos de Matemática e Redação: a prova inteira do cargo"
       ],
       "imagem": "assets/img/produto-professor-matematica-seduc-ma-2026.webp",
-      "alt": "Curso em PDF ESCUDO: Professor de Matemática SEDUC/MA 2026, prova completa do Concurso Unificado do Maranhão, 110 capítulos e 535 questões comentadas",
+      "alt": "Curso em PDF ESCUDO: Professor de Matemática SEDUC/MA 2026, prova completa do Concurso Unificado do Maranhão, 115 capítulos e 585 questões comentadas",
       "preco": 47,
       "cupom": {
         "codigo": "PROFMATMA37",
         "preco": 37,
         "ate": "2027-01-29"
       },
-      "inscricoes_ate": "2027-01-29",
+      "inscricoes_ate_suspensa": "2027-01-29",
       "prova": "2027-04-04",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "professor-matematica-seduc-ma-2026/",
       "botao": "Ver o curso"
     },
@@ -1476,19 +1713,21 @@
       "tag": "Supervisão Escolar SEDUC/MA 2026 · FCC",
       "titulo": "Supervisão Escolar da SEDUC/MA: prova completa",
       "itens": [
-        "121 capítulos e 590 questões comentadas",
+        "125 capítulos e 630 questões comentadas",
         "Gerais, Específicos e Redação, com 2 simulados de 50 questões"
       ],
       "imagem": "assets/img/produto-supervisao-escolar-seduc-ma-2026.webp",
-      "alt": "Curso em PDF ESCUDO: Supervisão Escolar SEDUC/MA 2026, prova completa do Concurso Unificado do Maranhão, 121 capítulos e 590 questões comentadas",
+      "alt": "Curso em PDF ESCUDO: Supervisão Escolar SEDUC/MA 2026, prova completa do Concurso Unificado do Maranhão, 125 capítulos e 630 questões comentadas",
       "preco": 47,
       "cupom": {
         "codigo": "SUPERVISAOMA37",
         "preco": 37,
         "ate": "2027-01-29"
       },
-      "inscricoes_ate": "2027-01-29",
+      "inscricoes_ate_suspensa": "2027-01-29",
       "prova": "2027-04-04",
+      "suspenso": "2026-12-14",
+      "suspenso_por": "TCE-MA",
       "link": "supervisao-escolar-seduc-ma-2026/",
       "botao": "Ver o curso"
     },
@@ -1958,21 +2197,22 @@
       "atalho": "pcto",
       "carreira": "policial",
       "tema": "tema-bordo",
-      "tag": "PC/TO 2026 · Pré-edital",
+      "tag": "PC/TO 2026 · Edital 1/2026 · Cebraspe",
       "titulo": "Oficial Investigador da PC do Tocantins",
       "itens": [
-        "160 capítulos e 780 questões comentadas",
-        "Estatuto da Polícia Civil do Tocantins e 2 simulados de 80 questões"
+        "204 capítulos e 1.000 questões comentadas",
+        "2 simulados de 80 questões e redação de até 15 linhas, no formato do Edital 1/2026"
       ],
       "imagem": "assets/img/produto-pcto-oficial-investigador-2026.webp",
-      "alt": "Curso em PDF ESCUDO: Oficial Investigador da Polícia Civil do Tocantins, PC/TO 2026, 160 capítulos e 780 questões comentadas",
-      "preco": 47,
+      "alt": "Curso em PDF ESCUDO: Oficial Investigador da Polícia Civil do Tocantins, PC/TO 2026, Edital 1/2026, 204 capítulos e 1.000 questões comentadas",
+      "preco": 57,
       "cupom": {
-        "codigo": "PCTO37",
-        "preco": 37,
-        "ate": "2026-12-31"
+        "codigo": "PCTO47",
+        "preco": 47,
+        "ate": "2027-02-01"
       },
-      "prova": "2099-12-31",
+      "inscricoes_ate": "2027-02-01",
+      "prova": "2027-04-25",
       "link": "pcto-oficial-investigador-2026/",
       "botao": "Ver o curso"
     },
@@ -2004,7 +2244,7 @@
       "atalho": "pmac",
       "carreira": "policial",
       "tema": "tema-lima",
-      "tag": "PM/AC 2026 · Pré-edital",
+      "tag": "PM/AC 2026 · Idecan",
       "titulo": "Soldado da PM do Acre",
       "itens": [
         "95 capítulos e 470 questões comentadas",

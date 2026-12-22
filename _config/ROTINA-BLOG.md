@@ -15,7 +15,8 @@ Responder e escrever sempre em português do Brasil, sem travessão. Horários s
 7. Não mexer em páginas de curso, home, texto dos guias ou scripts de outras frentes; a rotina só cria e edita arquivos em `_config/blog/`, acrescenta linhas em `_config/guias/atualizacoes.json` e roda os geradores.
    - Exceção (Mateus 27/11/2026): a rotina PODE corrigir no texto de um guia (`_config/guias/<guia>.md` e o `concurso-<slug>/index.html` correspondente) um erro que contradiz o edital ou uma retificação oficial salva em `escudo-dados/fontes/`. Mexer só no trecho errado, aplicar a mesma troca no .md e no index.html (sem rodar os geradores só para isso), nunca apagar o bloco `simulado-cta-*` ("Simulado grátis") nem outro bloco de outra frente, conferir o diff antes de commitar e citar a correção no resumo do dia.
 8. **O guia é o artigo vivo do concurso** (Mateus 08/11). Cada novidade oficial entra como linha datada no bloco "Últimas atualizações" no topo do guia `/concurso-<slug>/`, a mais nova em cima; o texto antigo continua abaixo e o guia passa a mostrar "Atualizado em" e `dateModified` da novidade mais recente.
-   - **Notícia pequena** (autorização do concurso, banca escolhida, comissão formada, retificação pequena, prazo prorrogado, local de prova divulgado): NÃO vira post. Vira só uma linha em `_config/guias/atualizacoes.json` na chave do guia: `{"data": "AAAA-MM-DD", "texto": "1 frase com o fato", "fonte": "link oficial"}`. Não conta no limite de 2 posts.
+   - **Novidade de concurso que JÁ TEM CURSO NOSSO e ainda não tem edital** (Mateus 21/12/2026, depois de a FGV da PM-PR passar quase um mês sem aparecer no site): autorização do concurso, banca definida ou contratada, número de vagas, previsão de edital, salário novo ou desenho da prova em termo de referência/contrato. É NOTÍCIA GRANDE, não pequena: no mesmo dia, (1) post próprio em `_config/blog/` com `tipo: noticia`; (2) linha em `atualizacoes.json`; (3) texto do guia atualizado (banca, resposta rápida, "o que já se sabe", FAQ "Já saiu o edital?"), como exceção à regra 7; (4) na página do curso, só o parágrafo do concurso, a frase de abertura e a pergunta "Já saiu o edital?" (HTML e JSON-LD), mais a `tag` do card em `produtos.json` trocada nas páginas por substituição de texto (sem rodar hubs.py/onda1.py, que desfazem edições de outras frentes); (5) no resumo final, uma linha "INSTAGRAM:" com o fato, para a frente de posts gerar carrossel e agendar no Meta. Conta no limite de 2 posts e passa na frente de qualquer pauta.
+   - **Notícia pequena** (comissão formada, retificação pequena, prazo prorrogado, local de prova divulgado, e as novidades acima de concurso SEM curso nosso): NÃO vira post. Vira só uma linha em `_config/guias/atualizacoes.json` na chave do guia: `{"data": "AAAA-MM-DD", "texto": "1 frase com o fato", "fonte": "link oficial"}`. Não conta no limite de 2 posts.
    - **Notícia grande** (edital publicado, data da prova, gabarito, resultado, convocação): vira post próprio em `_config/blog/` com `tipo: noticia` e `guia: concurso-<slug>`; a linha no guia, com link "Leia a notícia", entra sozinha.
    - Concurso sem guia ainda (só no radar): notícia pequena fica para quando o guia existir; anotar em `escudo-dados/fila/` e seguir.
 
@@ -23,14 +24,15 @@ Responder e escrever sempre em português do Brasil, sem travessão. Horários s
 
 1. Clonar os dois repositórios (o site com `--depth 1`; `git fetch origin main` antes de empurrar). Instalar `pip install markdown pillow fonttools brotli`.
 2. Ler `_config/blog-config.json`. Se `publicar_direto` for `false`, trabalhar no ramo `blog` (rebase em `origin/main`) em vez do `main`.
-3. **Pautas do dia**: primeiro ler a pauta prévia da semana em `escudo-dados/fila/PAUTA-SEMANA-<segunda AAAA-MM-DD>.md` (combinada com o Mateus) e seguir a linha do dia; novidade oficial passa na frente. Sem pauta da semana, nesta ordem:
+3. **Varredura dos cursos pré-edital (todo dia, antes das pautas; criada em 21/12/2026).** A rotina olhava só páginas de banca e Diário Oficial, e curso pré-edital não tem nenhuma das duas: por isso a FGV da PM-PR (anunciada em 27/11, contratada em 14/12) passou batida. Agora, para cada curso de `_config/produtos.json` com `"prova": "2099-12-31"` (pré-edital), fazer uma busca na web do tipo `concurso <sigla> <cargo> banca edital` olhando o que saiu nos últimos 7 dias, e anotar o resultado de cada um numa tabela em `escudo-dados/fila/AAAA-MM-DD-rotina.md` (curso, achado, fonte oficial, o que foi feito). Portal serve de alerta; o fato só entra no site depois de confirmado na fonte oficial (agência de notícias do governo, site do órgão, Diário Oficial, termo de referência ou contrato no PNCP). Se o `curl` não alcança o site oficial (host fora da lista do ambiente), ler a página com o WebFetch e salvar em `escudo-dados/fontes/<slug>/` os pontos do documento com data e link. Achou novidade: aplicar a regra 8 (novidade de concurso com curso nosso) antes de qualquer outra pauta. Mesmo sem nenhum achado, a tabela do dia fica na fila, para o Mateus ver que a varredura rodou.
+4. **Pautas do dia**: primeiro ler a pauta prévia da semana em `escudo-dados/fila/PAUTA-SEMANA-<segunda AAAA-MM-DD>.md` (combinada com o Mateus) e seguir a linha do dia; novidade oficial passa na frente. Sem pauta da semana, nesta ordem:
    - Mudanças oficiais nos concursos com curso à venda: retificação, prorrogação, locais de prova, gabarito, resultado. Ver a página do concurso na banca (Cebraspe, FCC, FGV, Cesgranrio, AOCP, IBFC, Idecan, Consulplan, IBGP) e o Diário Oficial correspondente.
    - Edital novo de concurso do radar (prefeituras: API do Querido Diário, `https://api.queridodiario.org.br/gazettes?querystring=...`).
    - Datas que vencem nos próximos 3 dias (fim de inscrição, isenção, pagamento, prova) tiradas dos guias em `_config/guias/`: vira lembrete curto.
    - **Antes do "o que estudar" genérico: pauta de busca** (seção "Pautas de busca" no fim deste arquivo). São perguntas que já aparecem no Google para o site e ainda não têm página que responda. Uma por dia, a de cima primeiro, e riscar a usada.
    - Sem fato novo: um post "o que estudar" (por banca e matéria, a partir de `escudo-dados/fichas/`) ou "rotina de estudos" (cronograma até a prova). Não repetir assunto que já tenha post em `_config/blog/`, nem copiar o guia do concurso: o post precisa trazer ângulo novo.
-4. Salvar o texto do documento oficial em `escudo-dados/fontes/<slug>/<nome>.txt` (PDF: `pdftotext -layout`).
-5. Escrever o post em `_config/blog/AAAA-MM-DD-<slug>.md` com o cabeçalho descrito em `blog.py` (tipo, titulo_seo até 60 caracteres, descricao até 160, h1, publicado, atualizado_em, curso_id, guia, ficha se usar, fontes com link oficial, calculado para valores que o post calcula, resumo, capa_titulo, capa_destaque, valido_ate). Padrão editorial (benchmark de 08/11 com Gran, Estratégia, Folha Dirigida, Focus e Solução):
+5. Salvar o texto do documento oficial em `escudo-dados/fontes/<slug>/<nome>.txt` (PDF: `pdftotext -layout`).
+6. Escrever o post em `_config/blog/AAAA-MM-DD-<slug>.md` com o cabeçalho descrito em `blog.py` (tipo, titulo_seo até 60 caracteres, descricao até 160, h1, publicado, atualizado_em, curso_id, guia, ficha se usar, fontes com link oficial, calculado para valores que o post calcula, resumo, capa_titulo, capa_destaque, valido_ate). Padrão editorial (benchmark de 08/11 com Gran, Estratégia, Folha Dirigida, Focus e Solução):
    - PERTENCIMENTO (Mateus 08/11): texto e imagem precisam fazer o leitor se ver dentro da corporação ou do órgão daquele concurso. Usar o nome, a farda, a sigla, a cidade e o dia a dia do cargo (ex.: "a farda cinza da PM-SP", "o Soldado PM de 2ª Classe"); falar com o candidato como futuro integrante. Foto sempre da própria corporação ou órgão do post, nunca genérica de outra polícia ou estado; sem foto da corporação certa, usar a capa padrão.
    - Título SEO e H1 dizem a mesma coisa, com o nome do concurso e o fato (ex.: "PM-SP Soldado: inscrições abrem 09/11").
    - Primeiro parágrafo = a resposta (o quê, quando, quanto). Não repetir em "Resposta rápida": a tabela `resumo` (4 a 6 linhas: órgão, banca, vagas, salário, datas) já faz esse papel.
@@ -42,13 +44,13 @@ Responder e escrever sempre em português do Brasil, sem travessão. Horários s
    - O blog.py gera sozinho `noticias/<slug>/story.jpg` (1080x1920) para o story do Instagram. No resumo final, listar o link de cada story.jpg e do post com `?src=insta-story`, para quem agenda no Meta Business Suite.
    - Link do documento oficial sempre em `fontes`. No máximo 2 chamadas para o curso (a caixa automática e uma no texto).
    - Sem promessa de aprovação, sem "imperdível", sem emoji, sem afirmação genérica sem fonte.
-6. Revisão: reler o post contra a fonte como um revisor exigente (afirmação sem base, data errada, frase parecida com portal, português). Corrigir.
-7. Conferidor (regra 5). Barrado: mover para `escudo-dados/fila/` com o motivo e seguir.
+7. Revisão: reler o post contra a fonte como um revisor exigente (afirmação sem base, data errada, frase parecida com portal, português). Corrigir.
+8. Conferidor (regra 5). Barrado: mover para `escudo-dados/fila/` com o motivo e seguir.
    Linhas novas de `atualizacoes.json` também passam no conferidor: `python3 _config/blog_conferir.py --dados ../escudo-dados --atualizacoes` (documento oficial salvo em `escudo-dados/fontes/concurso-<slug>/`).
-8. Gerar: `python3 _config/guias.py && python3 _config/blog.py && python3 _config/aplicar.py && python3 -I -X utf8 _config/contador.py`.
-9. Commit no site (só `_config/blog/`, `_config/guias/atualizacoes.json`, `noticias/`, `concurso-*/index.html`, `llms.txt`, `sitemap.xml`, `robots.txt`) e push. Commit e push no escudo-dados (fontes e fila).
-10. O IndexNow é avisado sozinho pelo GitHub Actions a cada push no `main`.
-11. Resumo final em 3 a 5 linhas: posts publicados (link), barrados e motivo, pautas descartadas.
+9. Gerar: `python3 _config/guias.py && python3 _config/blog.py && python3 _config/aplicar.py && python3 -I -X utf8 _config/contador.py`.
+10. Commit no site (só `_config/blog/`, `_config/guias/atualizacoes.json`, `noticias/`, `concurso-*/index.html`, `llms.txt`, `sitemap.xml`, `robots.txt`) e push. Commit e push no escudo-dados (fontes e fila). Quando a regra 8 de novidade de concurso com curso nosso valer, entram também `_config/guias/<guia>.md`, a página do curso (`<curso>/index.html`) e as páginas onde a `tag` do card foi trocada; conferir no diff que nada de outra frente mudou.
+11. O IndexNow é avisado sozinho pelo GitHub Actions a cada push no `main`.
+12. Resumo final em 3 a 5 linhas: posts publicados (link), barrados e motivo, pautas descartadas, quantos cursos pré-edital a varredura olhou e o que achou, e as linhas "INSTAGRAM:" de novidade de concurso com curso nosso.
 
 ## Quando um fato muda
 
@@ -84,15 +86,18 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - ~~05/12: DPE-AM Assistente, resultado da isenção em 10/12~~ (comunicado FCC de 08/12 passou para 11/12, recurso 14 e 15/12, após recursos 18/12; post `dpeam-assistente-resultado-isencao-11-12` de 10/12: reescrever em 11 ou 12/12 com o resultado e em 18/12 com o final).
 - ~~09/12: DPE-PB Técnico, convocação com os locais de prova em 11/12~~ (Retificação nº 04/2026 de 27/11 reabriu as inscrições até 04/01/2027 e passou a convocação para 18/02/2027; post de 11/11 reescrito em 09/12).
 - 16/02: DPE-PB Técnico, edital de convocação e Cartão Informativo em 18/02/2027.
-- 11/12: SEMUSA Porto Velho, prova e gabarito preliminar em 13/12.
-- 12/12: PM-SC Soldado, gabarito preliminar em 14/12; Curitiba Agente Administrativo, gabarito preliminar em 14/12.
+- ~~11/12: SEMUSA Porto Velho, prova e gabarito preliminar em 13/12~~ (feito 11/12).
+- ~~12/12: PM-SC Soldado, gabarito preliminar em 14/12; Curitiba Agente Administrativo, gabarito preliminar em 14/12~~ (feito 12/12: reescrever os dois posts em 14/12 com o gabarito).
 - 17/12: Unificado MA, isenção de 14 a 16/12 e resultado em 18/01/2027.
 - 19/12: UFBA Assistente, gabarito preliminar e caderno de questões em 21/12.
 - 28/12: PM-AL Soldado, locais de prova em 30/12.
 - 02/01: CFO PMMG, locais de prova em 04/01/2027.
 - 04/01: GCM Santana/AP, locais de prova em 06/01/2027.
 - 04/01: Banestes Técnico Bancário, convocação com os locais em 06/01/2027 (corrigido em 12/12: o guia já trazia 06/01/2027, não 17/12).
-- 13/01: GCM Angra dos Reis e PC-AC, locais de prova em 15/01/2027.
+- 13/01: GCM Angra dos Reis, locais de prova em 15/01/2027.
 - 16/01: GCM Salvador e GCM Santana, gabarito preliminar em 18/01/2027; GM Marabá e GM Pedra Branca, cartão com o local de prova em 18/01/2027.
-- 23/01: GCM Angra, GM Marabá, GM São Gonçalo e PC-AC, gabarito preliminar em 25/01/2027.
+- 23/01: GCM Angra, GM Marabá e GM São Gonçalo, gabarito preliminar em 25/01/2027.
+- 27/12: PC-AC, resultado preliminar da isenção reaberta em 29/12/2026 (Edital nº 002 SEAD/PCAC; reescrever pcac-inscricoes-abrem-11-11).
+- 17/02: PC-AC, locais de prova em 19/02/2027 (prova adiada para 28/02/2027 pelo Edital nº 002 SEAD/PCAC).
+- 26/02: PC-AC, gabarito preliminar em 01/03/2027.
 A cada nova etapa achada num edital ou retificação, acrescentar a linha aqui na ordem da data.

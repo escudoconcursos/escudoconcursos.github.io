@@ -133,6 +133,30 @@
         "Planilha de Estudos + App"
       ]
     },
+    "tecnico-defensoria-dpe-pb-2026": {
+      "link": "https://pay.hotmart.com/S108236399D?checkoutMode=10&off=jfpt2liw&src=site",
+      "preco": "79,90",
+      "separado": "102,60",
+      "itens": [
+        "Curso completo em PDF",
+        "Revisão Expressa (R$ 17,90)",
+        "Bateria Extra de Questões (R$ 14,90)",
+        "Lei Seca do Edital (R$ 12,90)",
+        "Planilha de Estudos + App (R$ 9,90)"
+      ]
+    },
+    "gcm-angra-dos-reis-2026": {
+      "link": "https://pay.hotmart.com/E108558405T?checkoutMode=10&off=7950hp93&src=site",
+      "preco": "79,90",
+      "separado": "102,60",
+      "itens": [
+        "Curso completo em PDF",
+        "Revisão Expressa (R$ 17,90)",
+        "Bateria Extra de Questões (R$ 14,90)",
+        "Lei Seca do Edital (R$ 12,90)",
+        "Planilha de Estudos + App (R$ 9,90)"
+      ]
+    },
     "gcm-monte-mor-2027": {
       "link": "https://pay.hotmart.com/B108841682B?checkoutMode=10&off=ctkwzp3h&src=site",
       "preco": "79,90",
@@ -201,6 +225,45 @@
         "Lei Seca do Edital",
         "Planilha de Estudos + App"
       ]
+    },
+    "gm-balneario-camboriu-2027": {
+      "link": "https://pay.hotmart.com/D108475290L?checkoutMode=10&off=1uoxqotx&src=site",
+      "preco": "89,90",
+      "separado": "112,60",
+      "itens": [
+        "Curso completo em PDF",
+        "Revisão Expressa (R$ 17,90)",
+        "Bateria Extra de Questões (R$ 14,90)",
+        "Lei Seca do Edital (R$ 12,90)",
+        "Planilha de Estudos + App (R$ 9,90)"
+      ]
+    },
+    "pmerj-cfo-2027": {
+      "link": "https://pay.hotmart.com/E108542323H?checkoutMode=10&off=6a7b0e5d&src=site",
+      "preco": "129,90",
+      "separado": "152,60",
+      "itens": [
+        "Curso completo em PDF",
+        "Revisão Expressa (R$ 17,90)",
+        "Bateria Extra de Questões (R$ 14,90)",
+        "Lei Seca do Edital (R$ 12,90)",
+        "Planilha de Estudos + App (R$ 9,90)"
+      ]
+    },
+    "pcto-oficial-investigador-2026": {
+      "link": "https://pay.hotmart.com/P108438186B?checkoutMode=10&off=rtoqz562&src=site",
+      "preco": "89,90",
+      "separado": "112,60",
+      "itens": [
+        "Curso completo em PDF",
+        "Revisão Expressa (R$ 17,90)",
+        "Bateria Extra de Questões (R$ 14,90)",
+        "Lei Seca do Edital (R$ 12,90)",
+        "Planilha de Estudos + App (R$ 9,90)"
+      ]
     }
+  },
+  "_pendentes": {
+    "_leia": "Kits ainda sem checkout. Quando a Hotmart gerar a oferta do kit, mover o objeto para 'kits', preencher 'link' (https://pay.hotmart.com/D108475290L?checkoutMode=10&off=<oferta>&src=site) e rodar conversao.py, que troca o bloco escondido (data-kit-pendente) da página."
   }
 }

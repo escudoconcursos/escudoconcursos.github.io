@@ -1,20 +1,20 @@
 ---
 slug: concurso-pc-ac
 titulo_seo: "Concurso PC-AC 2026: edital, 74 vagas, salário e o que cai"
-descricao: "Concurso PC-AC 2026 para Oficial Investigador: 74 vagas, R$ 6.342,07, banca IDECAN, inscrições até 14/12 e prova em 24/01/2027. Veja o que cai."
+descricao: "Concurso PC-AC 2026 para Oficial Investigador: 74 vagas, R$ 6.342,07, banca IDECAN, inscrições até 14/01/2027 e prova em 28/02/2027. Veja o que cai."
 h1: "Concurso PC-AC 2026: edital aberto com 74 vagas para Oficial Investigador"
 curso_id: pcac-oficial-investigador-2026
 orgao: Polícia Civil do Estado do Acre (PCAC), com a SEAD/AC
 banca: IDECAN
 situacao: edital aberto
-data_prova: 2027-01-24
-atualizado_em: 2026-11-07
-fontes: ["Edital nº 001 SEAD/PCAC, de 05/11/2026, publicado no DOE/AC nº 14.388 em 06/11/2026", "Sem retificações até 07/11/2026"]
+data_prova: 2027-02-28
+atualizado_em: 2026-12-16
+fontes: ["Edital nº 001 SEAD/PCAC, de 05/11/2026, publicado no DOE/AC nº 14.388 em 06/11/2026", "Edital nº 002 SEAD/PCAC, de 10/12/2026: prorrogação das inscrições e novo cronograma"]
 ---
 
-O concurso da Polícia Civil do Acre (PC-AC) foi aberto com o Edital nº 001 SEAD/PCAC, publicado em 06/11/2026, para o cargo de Oficial Investigador de Polícia. São 74 vagas imediatas, mais cadastro reserva, e a banca é o IDECAN. As inscrições começam em 11/11 e a prova está marcada para 24/01/2027.
+O concurso da Polícia Civil do Acre (PC-AC) foi aberto com o Edital nº 001 SEAD/PCAC, publicado em 06/11/2026, para o cargo de Oficial Investigador de Polícia. São 74 vagas imediatas, mais cadastro reserva, e a banca é o IDECAN. As inscrições começaram em 11/11, foram prorrogadas até 14/01/2027 pelo Edital nº 002 SEAD/PCAC, de 10/12/2026, e a prova passou para 28/02/2027.
 
-> **Resposta rápida:** 74 vagas imediatas (7 para pessoas com deficiência) e cadastro reserva, remuneração de R$ 6.342,07, exigência de curso superior completo em qualquer área e CNH categoria mínima "AB". Banca IDECAN. Inscrições de 11/11 a 14/12/2026, taxa de R$ 105,00. Prova objetiva e discursiva em 24/01/2027 (domingo), das 7h às 12h, horário do Acre.
+> **Resposta rápida:** 74 vagas imediatas (7 para pessoas com deficiência) e cadastro reserva, remuneração de R$ 6.342,07, exigência de curso superior completo em qualquer área e CNH categoria mínima "AB". Banca IDECAN. Inscrições de 11/11/2026 a 14/01/2027 (prorrogadas pelo Edital nº 002 SEAD/PCAC), taxa de R$ 105,00 paga até 15/01/2027. Prova objetiva e discursiva em 28/02/2027 (domingo).
 
 **Curso ESCUDO PC-AC 2026 em PDF:** 168 capítulos e 810 questões comentadas, de acordo com o edital aberto, mais 2 simulados de 100 questões. De R$ 47 por R$ 37 com o cupom PCAC37 até 14/12/2026. [Ver o curso](/pcac-oficial-investigador-2026/)
 
@@ -52,19 +52,20 @@ Os demais requisitos gerais e a documentação de cada etapa constam do edital.
 
 ## Qual é o cronograma?
 
-As inscrições ainda não abriram: começam em 11/11/2026. Até lá corre o prazo de impugnação do edital.
+As inscrições abriram em 11/11/2026 e foram prorrogadas até 14/01/2027 pelo Edital nº 002 SEAD/PCAC, de 10/12/2026, que também reabriu a isenção em 15 e 16/12/2026 e adiou a prova para 28/02/2027.
 
 | Etapa | Data |
 |---|---|
 | Publicação do edital | 06/11/2026 |
 | Impugnação do edital | 07 a 10/11/2026 |
 | Pedido de isenção da taxa | 11 e 12/11/2026 |
-| Inscrições | 11/11 a 14/12/2026 |
-| Pagamento da taxa (R$ 105,00) | Até 15/12/2026 |
-| Divulgação dos locais de prova | 15/01/2027 |
-| Prova objetiva e discursiva | 24/01/2027, das 7h às 12h (horário do Acre) |
-| Gabarito preliminar | 25/01/2027 |
-| Resultado definitivo da objetiva | 24/02/2027 |
+| Inscrições (com a prorrogação) | 11/11/2026 a 14/01/2027 |
+| Reabertura do pedido de isenção | 15 e 16/12/2026 |
+| Pagamento da taxa (R$ 105,00) | Até 15/01/2027 |
+| Divulgação dos locais de prova | 19/02/2027 |
+| Prova objetiva e discursiva | 28/02/2027 |
+| Gabarito preliminar | 01/03/2027 |
+| Resultado definitivo da objetiva | 30/03/2027 |
 
 As provas serão aplicadas em 13 cidades, entre elas Rio Branco, Cruzeiro do Sul, Sena Madureira, Tarauacá e Feijó.
 
@@ -148,10 +149,10 @@ O desenho da prova já aponta a estratégia: o peso está nos Específicos. A su
 ## Perguntas frequentes
 
 ### Quando é a prova da PC-AC?
-A prova objetiva e a discursiva serão aplicadas no domingo, 24/01/2027, das 7h às 12h, horário do Acre. Os locais serão divulgados em 15/01/2027.
+A prova objetiva e a discursiva serão aplicadas no domingo, 28/02/2027, segundo o cronograma do Edital nº 002 SEAD/PCAC. Os locais serão divulgados em 19/02/2027.
 
 ### Até quando posso me inscrever?
-As inscrições vão de 11/11 a 14/12/2026, e o pagamento da taxa de R$ 105,00 pode ser feito até 15/12/2026. O pedido de isenção ocorre em 11 e 12/11/2026.
+As inscrições foram prorrogadas e vão até 14/01/2027; o pagamento da taxa de R$ 105,00 pode ser feito até 15/01/2027. O pedido de isenção foi reaberto em 15 e 16/12/2026.
 
 ### Qual escolaridade o cargo de Oficial Investigador exige?
 Curso superior completo em qualquer área, mais CNH em categoria mínima "AB". O edital não fixa idade máxima, e a idade mínima é de 18 anos.

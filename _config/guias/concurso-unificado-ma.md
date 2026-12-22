@@ -1,20 +1,22 @@
 ---
 slug: concurso-unificado-ma
 titulo_seo: "Concurso Unificado MA 2026 FCC: Professor, Supervisão e SEAD"
-descricao: "Concurso Unificado do Maranhão (FCC): vagas, salário e prova de Professor, Supervisão Escolar e Assistente Técnico da SEAD. Inscrição até 29/01/2027."
-h1: "Concurso Unificado do Maranhão 2026 (FCC): Professor, Supervisão Escolar e Assistente Técnico da SEAD, inscrições até 29/01/2027 e prova em 04/04/2027"
+descricao: "Concurso Unificado do Maranhão (FCC): vagas, salário e prova de Professor, Supervisão Escolar e Assistente Técnico da SEAD. Concurso suspenso pelo TCE-MA em 14/12/2026, sem data nova."
+h1: "Concurso Unificado do Maranhão 2026 (FCC): Professor, Supervisão Escolar e Assistente Técnico da SEAD, concurso suspenso pelo TCE-MA em 14/12/2026"
 curso_id: ["professor-seduc-ma-2026", "assistente-tecnico-sead-ma-2026", "professor-lingua-portuguesa-seduc-ma-2026", "professor-matematica-seduc-ma-2026", "professor-geografia-seduc-ma-2026", "supervisao-escolar-seduc-ma-2026"]
 orgao: Governo do Estado do Maranhão (Secretaria de Estado da Administração, SEAD; vagas da SEDUC e da SEAD)
 banca: Fundação Carlos Chagas (FCC)
-situacao: edital aberto
+situacao: suspenso pelo TCE-MA
 data_prova: 2027-04-04
-atualizado_em: 2026-11-20
+atualizado_em: 2026-12-15
 fontes: ["Edital nº 01/2026 de Abertura de Inscrições, SEAD/MA, Concurso Público do Governo do Estado do Maranhão (executado pela FCC), assinado em 17/11/2026, com Anexos I, V, VI e VII; sem retificação na pasta do curso em 20/11/2026"]
 ---
 
-O Governo do Estado do Maranhão publicou o Edital nº 01/2026, executado pela Fundação Carlos Chagas, com vagas para a Secretaria de Educação (SEDUC), a Secretaria da Administração (SEAD) e outros órgãos. Este guia trata dos cargos de maior volume na Educação e do principal cargo de nível médio da SEAD: Professor (SEDUC), com destaque para Língua Portuguesa e Matemática, Especialista em Educação (Supervisão Escolar) e Assistente Técnico (Assistente de Administração). A inscrição vai de 14/12/2026 a 29/01/2027 e a prova é prevista para 04/04/2027.
+O Governo do Estado do Maranhão publicou o Edital nº 01/2026, executado pela Fundação Carlos Chagas, com vagas para a Secretaria de Educação (SEDUC), a Secretaria da Administração (SEAD) e outros órgãos. Este guia trata dos cargos de maior volume na Educação e do principal cargo de nível médio da SEAD: Professor (SEDUC), com destaque para Língua Portuguesa e Matemática, Especialista em Educação (Supervisão Escolar) e Assistente Técnico (Assistente de Administração). Pelo cronograma original, as inscrições iriam de 14/12/2026 a 29/01/2027 e a prova seria em 04/04/2027. O concurso, porém, foi suspenso pelo TCE-MA em 14/12/2026 e ainda não há data nova.
 
-> **Resposta rápida:** Professor tem 2.000 vagas somando as 17 áreas (Língua Portuguesa 291, Matemática 277) e vencimento de R$ 3.836,25 para 40 horas; Supervisão Escolar tem 170 vagas e R$ 1.918,12 para 40 horas; Assistente Técnico (Assistente de Administração) tem 30 vagas e R$ 1.631,76 para 30 horas. A taxa é de R$ 120,00 para Professor e Supervisão e de R$ 60,00 para Assistente Técnico. A prova objetiva tem 50 questões de cinco alternativas (20 de Conhecimentos Gerais e 30 de Específicos). Os cargos de nível superior têm ainda redação e títulos.
+> **Concurso suspenso.** Em 14/12/2026 a SEAD/MA e a FCC suspenderam o Concurso Unificado do Maranhão, em cumprimento a uma decisão do Tribunal de Contas do Estado (TCE-MA) de 11/12/2026. As inscrições que abririam em 14/12 não abriram e ainda não há data nova. A suspensão não mudou o conteúdo cobrado, então dá para seguir estudando enquanto sai a decisão. [Leia a notícia](/noticias/unificado-ma-suspenso-inscricoes-nao-abriram/)
+
+> **Resposta rápida:** Professor tem 2.000 vagas somando as 17 áreas (Língua Portuguesa 291, Matemática 277) e vencimento de R$ 4.219,88 para 40 horas; Supervisão Escolar tem 170 vagas e R$ 4.219,88 para 40 horas; Assistente Técnico (Assistente de Administração) tem 30 vagas e R$ 1.631,76 para 30 horas. A taxa é de R$ 120,00 para Professor e Supervisão e de R$ 60,00 para Assistente Técnico. A prova objetiva tem 50 questões de cinco alternativas (20 de Conhecimentos Gerais e 30 de Específicos). Os cargos de nível superior têm ainda redação e títulos.
 
 **Cursos ESCUDO para este concurso, em PDF:** [Professor SEDUC/MA](/professor-seduc-ma-2026/) (84 capítulos, Conhecimentos Gerais e Redação, comuns a todas as áreas), [Professor de Língua Portuguesa](/professor-lingua-portuguesa-seduc-ma-2026/) (114 capítulos), [Professor de Matemática](/professor-matematica-seduc-ma-2026/) (110 capítulos), [Professor de Geografia](/professor-geografia-seduc-ma-2026/) (119 capítulos), [Supervisão Escolar](/supervisao-escolar-seduc-ma-2026/) (121 capítulos) e [Assistente Técnico SEAD/MA](/assistente-tecnico-sead-ma-2026/) (129 capítulos). Cada curso custa R$ 47, ou R$ 37 até 29/01/2027 com os cupons SEDUCMA37, PROFLPMA37, PROFMATMA37, PROFGEOMA37, SUPERVISAOMA37 e SEADMA37.
 
@@ -30,13 +32,13 @@ O edital informa o total de vagas de cada cargo, já com as reservas (10% para p
 
 | Cargo (código) | Ampla | PcD | Negros | Total | Vencimento inicial | Carga |
 |---|---|---|---|---|---|---|
-| Professor, Língua Portuguesa (22) | 204 | 29 | 58 | 291 | R$ 3.836,25 | 40h |
-| Professor, Matemática (23) | 194 | 28 | 55 | 277 | R$ 3.836,25 | 40h |
-| Professor, as 17 áreas somadas | | | | 2.000 | R$ 3.836,25 | 40h |
-| Especialista em Educação, Supervisão Escolar (10) | 119 | 17 | 34 | 170 | R$ 1.918,12 | 40h |
+| Professor, Língua Portuguesa (22) | 204 | 29 | 58 | 291 | R$ 4.219,88 | 40h |
+| Professor, Matemática (23) | 194 | 28 | 55 | 277 | R$ 4.219,88 | 40h |
+| Professor, as 17 áreas somadas | | | | 2.000 | R$ 4.219,88 | 40h |
+| Especialista em Educação, Supervisão Escolar (10) | 119 | 17 | 34 | 170 | R$ 4.219,88 | 40h |
 | Assistente Técnico, Assistente de Administração (35) | 21 | 3 | 6 | 30 | R$ 1.631,76 | 30h |
 
-O Anexo VI do edital registra que o Professor recebe, além do vencimento, a Gratificação de Atividade de Magistério (GAM), prevista nas Leis nº 6.110/1994 (art. 62) e nº 9.860/2013 (art. 35). O edital não informa o valor da gratificação nem lista gratificação para o Assistente Técnico. O mesmo anexo não traz linha para o cargo de Supervisão Escolar, então vale conferir esse ponto antes de contar com algum adicional.
+Os vencimentos de Professor e de Supervisão Escolar acima são os do Edital nº 03/2026 de Retificação, de 11/12/2026 (antes, R$ 3.836,25 e R$ 1.918,12). O Anexo VI retificado registra que Professor, em todas as áreas, e Supervisão Escolar recebem, além do vencimento, a Gratificação de Atividade de Magistério (GAM) de 120,32%, com base no art. 2º da Lei nº 10.568/2017 e no art. 33 da Lei nº 9.860/2013 (Estatuto do Educador). O edital não informa a soma em reais nem lista gratificação para o Assistente Técnico.
 
 ## Quem pode se inscrever?
 
@@ -53,13 +55,13 @@ Cada candidato pode concorrer a um único cargo por período de aplicação da p
 
 ## Qual é o cronograma?
 
-As datas são previstas e o cronograma está sujeito a alterações, conforme o Anexo VII.
+As datas abaixo são as do cronograma original (Anexo VII). Com a suspensão de 14/12/2026, elas ficam sem efeito até a decisão do TCE-MA, e o cronograma novo deve sair no site da FCC e no Diário Oficial do Estado.
 
 | Etapa | Data |
 |---|---|
 | Edital de abertura | 17/11/2026 |
 | Pedido de isenção da taxa | 14/12 a 16/12/2026 |
-| Inscrições (das 10h de 14/12 às 23h59 de 29/01) | 14/12/2026 a 29/01/2027 |
+| Inscrições (das 10h de 14/12 às 23h59 de 29/01) | suspensas desde 14/12/2026, sem data nova |
 | Resultado dos pedidos de isenção | 18/01/2027 |
 | Último dia para pagar o DARE | 01/02/2027 |
 | Edital de convocação para as provas | 04/03/2027 |
@@ -102,7 +104,7 @@ Fica habilitado na objetiva quem tiver média ponderada de **6,00 ou mais**, e q
 
 Os candidatos com deficiência habilitados são todos corrigidos. A redação também elimina: é preciso nota igual ou superior a 6,00 nela. A nota final dos cargos de nível superior é a nota da objetiva, mais a da redação, mais os títulos. No Assistente Técnico, a nota final é só a da objetiva. No desempate, vem primeiro o critério do Estatuto da Pessoa Idosa e depois, nesta ordem, o maior número de acertos em Específicos, o maior número de acertos em Língua Portuguesa nos Gerais, a maior nota na redação, a maior idade e o exercício da função de jurado.
 
-Os **títulos** só classificam e só valem para o nível superior, com teto de 2,30 pontos: doutorado na área vale 1,00, mestrado na área vale 0,70 e especialização na área com 360 horas ou mais vale 0,30 por título (máximo de 0,60).
+Os **títulos** só classificam e só valem para o nível superior, com teto de 2,30 pontos: doutorado na área vale 1,00, mestrado na área vale 0,70 e especialização na área com 360 horas ou mais vale 0,30 por título (máximo de 0,60). Para Professor e Supervisão Escolar, o Edital nº 03/2026 (item 12.8.2) eleva o teto para 4,65 pontos e soma a experiência profissional na área, 0,47 por ano completo, até 5 anos (máximo de 2,35).
 
 ## O que estudar para a prova da FCC?
 
@@ -136,13 +138,13 @@ Depois da objetiva e da redação, os cargos de nível superior passam pela prov
 ## Perguntas frequentes
 
 ### Quando é a prova do Concurso Unificado do Maranhão?
-A prova objetiva e a redação estão previstas para 04/04/2027, um domingo. Professor e Supervisão fazem a prova de manhã e o Assistente Técnico à tarde. O edital de convocação, com local e horário, está previsto para 04/03/2027.
+Pelo cronograma original, a prova objetiva e a redação seriam em 04/04/2027, um domingo, mas o concurso está suspenso pelo TCE-MA desde 14/12/2026 e essa data pode mudar. Professor e Supervisão fazem a prova de manhã e o Assistente Técnico à tarde. O edital de convocação, com local e horário, está previsto para 04/03/2027.
 
 ### Qual o período de inscrição e quanto custa?
-De 10h de 14/12/2026 até 23h59 de 29/01/2027, com pagamento do DARE até 01/02/2027. A taxa é de R$ 120,00 para Professor e Supervisão Escolar e de R$ 60,00 para Assistente Técnico.
+As inscrições iriam das 10h de 14/12/2026 até 23h59 de 29/01/2027, mas não abriram: o concurso foi suspenso pelo TCE-MA em 14/12/2026 e ainda não há data nova. A taxa é de R$ 120,00 para Professor e Supervisão Escolar e de R$ 60,00 para Assistente Técnico.
 
 ### Qual é o salário de Professor, Supervisão e Assistente Técnico?
-O vencimento inicial é de R$ 3.836,25 para Professor (40 horas), R$ 1.918,12 para Supervisão Escolar (40 horas) e R$ 1.631,76 para Assistente Técnico (30 horas). Professor recebe ainda a GAM, cujo valor o edital não informa.
+O vencimento inicial é de R$ 4.219,88 para Professor (40 horas), R$ 4.219,88 para Supervisão Escolar (40 horas) e R$ 1.631,76 para Assistente Técnico (30 horas). Professor e Supervisão recebem ainda a GAM de 120,32% (Anexo VI retificado pelo Edital nº 03/2026).
 
 ### Quantas questões tem a prova?
 São 50 questões objetivas de cinco alternativas: 20 de Conhecimentos Gerais (peso 1) e 30 de Específicos (peso 2). Professor e Supervisão fazem também uma redação de 20 a 30 linhas.

@@ -221,7 +221,7 @@
   {"item": "2 simulados inéditos de 50", "img": "assets/img/seadma/b-simulado", "alt": "Primeira página do Simulado 1"}
  ],
  "professor-lingua-portuguesa-seduc-ma-2026": [
-  {"item": "114 capítulos", "img": "assets/img/seducmalp/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "121 capítulos", "img": "assets/img/seducmalp/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "Literatura Brasileira em 15 capítulos", "img": "assets/img/seducmalp/mapa-barroco", "alt": "Primeira página do capítulo sobre o Barroco, com o mapa do assunto"},
   {"item": "Análise Linguística em 24 capítulos, com a crase e a concordância", "img": "assets/img/seducmalp/quadros-crase", "alt": "Página do capítulo sobre crase com o quadro Não confunda"},
   {"item": "Geografia e História do Maranhão em 18 capítulos", "img": "assets/img/seducmalp/b-maranhao", "alt": "Sumário da disciplina Geografia e História do Maranhão"},
@@ -229,7 +229,7 @@
   {"item": "2 simulados inéditos de 50", "img": "assets/img/seducmalp/b-simulado", "alt": "Primeira página do Simulado 1"}
  ],
  "professor-geografia-seduc-ma-2026": [
-  {"item": "119 capítulos", "img": "assets/img/seducmageo/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "124 capítulos", "img": "assets/img/seducmageo/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "Geografia Física Geral em 8 capítulos, da tectônica ao clima", "img": "assets/img/seducmageo/mapa-tectonica", "alt": "Primeira página do capítulo sobre estrutura da Terra e tectônica de placas, com o mapa do assunto"},
   {"item": "Cartografia com escalas e projeções, e o quadro Não confunda", "img": "assets/img/seducmageo/quadros-projecoes", "alt": "Página do capítulo sobre escalas e projeções com o quadro Não confunda"},
   {"item": "Geografia e História do Maranhão em 18 capítulos", "img": "assets/img/seducmageo/b-maranhao", "alt": "Sumário da disciplina Geografia e História do Maranhão"},
@@ -237,7 +237,7 @@
   {"item": "2 simulados inéditos de 50", "img": "assets/img/seducmageo/b-simulado", "alt": "Primeira página do Simulado 1"}
  ],
  "professor-matematica-seduc-ma-2026": [
-  {"item": "110 capítulos", "img": "assets/img/seducmamat/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "115 capítulos", "img": "assets/img/seducmamat/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "Matemática em 36 capítulos, pelo programa do cargo 23", "img": "assets/img/seducmamat/b-especificos", "alt": "Sumário da disciplina Conhecimentos Específicos: Matemática"},
   {"item": "Cada capítulo abre com o mapa do assunto", "img": "assets/img/seducmamat/mapa-funcao", "alt": "Primeira página do capítulo sobre função quadrática, com o mapa do assunto"},
   {"item": "Redação em 2 capítulos", "img": "assets/img/seducmamat/b-redacao", "alt": "Abertura da disciplina Redação"},
@@ -245,7 +245,7 @@
   {"item": "2 simulados inéditos de 50 questões", "img": "assets/img/seducmamat/b-simulado", "alt": "Primeira página do Simulado 1"}
  ],
  "supervisao-escolar-seduc-ma-2026": [
-  {"item": "121 capítulos", "img": "assets/img/seducmasup/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "125 capítulos", "img": "assets/img/seducmasup/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "Específicos em 37 capítulos", "img": "assets/img/seducmasup/b-sinase", "alt": "Sumário da disciplina Atendimento Socioeducativo: SINASE e parâmetros da gestão pedagógica"},
   {"item": "Língua Portuguesa em 27 capítulos", "img": "assets/img/seducmasup/mapa-pia", "alt": "Primeira página de um capítulo, com o mapa do assunto"},
   {"item": "Geografia e História do Maranhão em 18 capítulos", "img": "assets/img/seducmasup/b-maranhao", "alt": "Sumário da disciplina Geografia e História do Maranhão"},
@@ -549,24 +549,24 @@
  ],
  "seedf-professor-2026": [
   {
-   "item": "Legislação Educacional em 29 capítulos",
+   "item": "Complementares em 30 capítulos",
    "img": "assets/img/seedf-professor/b-legislacao",
-   "alt": "Sumário da disciplina Legislação Educacional: CF, LDB, ECA e LBI"
+   "alt": "Sumário da disciplina Fundamentos legais e políticas educacionais"
   },
   {
-   "item": "Lei Complementar 840/2011 em 4 capítulos",
+   "item": "Legislação básica do DF em 5 capítulos",
    "img": "assets/img/seedf-professor/b-lc840",
-   "alt": "Sumário da disciplina Lei Complementar 840/2011"
+   "alt": "Sumário da disciplina Legislação básica do DF"
   },
   {
-   "item": "Conhecimentos Pedagógicos em 22 capítulos",
+   "item": "Práticas pedagógicas em 20 capítulos",
    "img": "assets/img/seedf-professor/b-pedagogicos",
-   "alt": "Sumário da disciplina Conhecimentos Pedagógicos"
+   "alt": "Sumário da disciplina Fundamentos e práticas pedagógicas"
   },
   {
-   "item": "Prova discursiva e Estudo de Caso em 3 capítulos",
+   "item": "Redação e estudo de caso em 3 capítulos",
    "img": "assets/img/seedf-professor/b-discursiva",
-   "alt": "Sumário da disciplina Discursiva e Estudo de Caso"
+   "alt": "Sumário da disciplina Provas discursivas"
   },
   {
    "item": "Navegação clicável",
@@ -578,17 +578,17 @@
   {
    "item": "Educação, sociedade e concepções pedagógicas",
    "img": "assets/img/seedf-pedagogia/b-educacao",
-   "alt": "Sumário da disciplina Educação, sociedade e concepções pedagógicas"
+   "alt": "Sumário da disciplina Fundamentos teóricos e históricos da educação"
   },
   {
-   "item": "EJA e andragogia em 3 capítulos",
+   "item": "Conteúdos do 1º ao 5º ano em 10 capítulos",
    "img": "assets/img/seedf-pedagogia/b-eja",
-   "alt": "Sumário da disciplina Educação de Jovens e Adultos e andragogia"
+   "alt": "Sumário da disciplina Educação de adultos"
   },
   {
-   "item": "BNCC em 2 capítulos",
+   "item": "BNCC em 2 capítulos e políticas da rede em 4",
    "img": "assets/img/seedf-pedagogia/b-bncc",
-   "alt": "Sumário da disciplina BNCC: competências e habilidades"
+   "alt": "Sumário da disciplina Base Nacional Comum Curricular"
   },
   {
    "item": "Navegação clicável",
@@ -768,6 +768,207 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "ses-df-especialista-saude-2027": [
+  {
+   "item": "SUS e saúde pública em 37",
+   "img": "assets/img/sesdf-especialista/b-sus",
+   "alt": "Sumário da disciplina SUS e saúde pública, com 37 capítulos"
+  },
+  {
+   "item": "Discursiva e atualidades em 6",
+   "img": "assets/img/sesdf-especialista/b-discursiva",
+   "alt": "Abertura da disciplina Discursiva e atualidades"
+  },
+  {
+   "item": "Teoria com recursos para memorizar",
+   "img": "assets/img/sesdf-especialista/nao-confunda",
+   "alt": "Quadro Não confunda no meio da teoria do capítulo sobre a Lei 8.080/1990"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/sesdf-especialista/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "2 simulados inéditos de 50",
+   "img": "assets/img/sesdf-especialista/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
+ "trt23-tecnico-administrativo-2027": [
+  {
+   "item": "Noções de Legislação em 13 capítulos:",
+   "img": "assets/img/trt23-tecnico/b-legislacao",
+   "alt": "Sumário de Noções de Legislação (TRT-23, CNJ e CSJT), com 13 capítulos"
+  },
+  {
+   "item": "Os Conhecimentos Específicos, que pesam o",
+   "img": "assets/img/trt23-tecnico/b-especificos",
+   "alt": "Sumário de Direito Constitucional, que abre os Conhecimentos Específicos"
+  },
+  {
+   "item": "A Redação do TRT-23:",
+   "img": "assets/img/trt23-tecnico/b-redacao",
+   "alt": "Capítulo 29, a Redação do TRT-23"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/trt23-tecnico/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  }
+ ],
+ "eam-aprendiz-marinheiro-2027": [
+  {
+   "item": "Abertura sobre o concurso:",
+   "img": "assets/img/eam-aprendiz-marinheiro/b-prova",
+   "alt": "Capítulo 1: a tabela da prova objetiva e o que elimina"
+  },
+  {
+   "item": "A estratégia dos 40 pontos:",
+   "img": "assets/img/eam-aprendiz-marinheiro/b-estrategia",
+   "alt": "Capítulo 4: estratégia para os 40 pontos sem zerar disciplina"
+  },
+  {
+   "item": "Ciências com Física e Química,",
+   "img": "assets/img/eam-aprendiz-marinheiro/b-ciencias",
+   "alt": "Sumário de Física, que abre as Ciências"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/eam-aprendiz-marinheiro/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  }
+ ],
+ "seecdf-planejamento-urbano-gerais-2027": [
+  {
+   "item": "Legislação do DF em 9 capítulos:",
+   "img": "assets/img/seecdf-gerais/b-legislacao",
+   "alt": "Sumário da disciplina Legislação do Distrito Federal"
+  },
+  {
+   "item": "Atualidades e Distrito Federal em 11 capítulos:",
+   "img": "assets/img/seecdf-gerais/b-df",
+   "alt": "Sumário da disciplina Atualidades e realidade do Distrito Federal"
+  },
+  {
+   "item": "Tecnologia da Informação em 10 capítulos:",
+   "img": "assets/img/seecdf-gerais/b-tic",
+   "alt": "Sumário da disciplina Tecnologia da Informação e Comunicação"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/seecdf-gerais/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "2 simulados inéditos",
+   "img": "assets/img/seecdf-gerais/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
+ "pgeba-analista-juridico-2027": [
+  {
+   "item": "Direito Administrativo com as leis da Bahia e a PGE-BA:",
+   "img": "assets/img/pgeba-juridico/b-especificos",
+   "alt": "Sumário de Direito Administrativo, leis da Bahia e PGE, com 47 capítulos"
+  },
+  {
+   "item": "Direito Constitucional com a Constituição da Bahia:",
+   "img": "assets/img/pgeba-juridico/b-bahia",
+   "alt": "Sumário de Direito Constitucional e Constituição da Bahia, com 29 capítulos"
+  },
+  {
+   "item": "Tributário com a legislação da Bahia:",
+   "img": "assets/img/pgeba-juridico/b-tributario",
+   "alt": "Sumário de Direito Tributário e legislação tributária da Bahia, com 15 capítulos"
+  },
+  {
+   "item": "A Redação da PGE-BA:",
+   "img": "assets/img/pgeba-juridico/b-redacao",
+   "alt": "Capítulo 29, temas e modelos comentados para a Redação"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/pgeba-juridico/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  }
+ ],
+ "pgeba-analista-administrativo-2027": [
+  {
+   "item": "Direito Administrativo com as leis da Bahia e a PGE-BA:",
+   "img": "assets/img/pgeba-administrativo/b-especificos",
+   "alt": "Sumário de Direito Administrativo, leis da Bahia e PGE, com 37 capítulos"
+  },
+  {
+   "item": "Direito Constitucional com a Constituição da Bahia:",
+   "img": "assets/img/pgeba-administrativo/b-bahia",
+   "alt": "Sumário de Direito Constitucional e Constituição da Bahia, com 12 capítulos"
+  },
+  {
+   "item": "Dados, Transformação Digital e IA:",
+   "img": "assets/img/pgeba-administrativo/b-dados",
+   "alt": "Sumário de Gestão de Dados, Transformação Digital e IA, com 12 capítulos"
+  },
+  {
+   "item": "A Redação da PGE-BA:",
+   "img": "assets/img/pgeba-administrativo/b-redacao",
+   "alt": "Capítulo 29, temas e modelos comentados para a Redação"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/pgeba-administrativo/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  }
+ ],
+ "pgeba-assistente-procuradoria-2027": [
+  {
+   "item": "Direito Administrativo com as leis da Bahia e a PGE-BA:",
+   "img": "assets/img/pgeba-assistente/b-especificos",
+   "alt": "Sumário de Direito Administrativo, leis da Bahia e PGE, com 30 capítulos"
+  },
+  {
+   "item": "Direito Constitucional com a Constituição da Bahia inteira:",
+   "img": "assets/img/pgeba-assistente/b-bahia",
+   "alt": "Sumário de Direito Constitucional e Constituição da Bahia, com 18 capítulos"
+  },
+  {
+   "item": "A Redação da PGE-BA:",
+   "img": "assets/img/pgeba-assistente/b-redacao",
+   "alt": "Capítulo 29, temas e modelos comentados para a Redação"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/pgeba-assistente/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  }
+ ],
+ "pref-sjp-agente-administrativo-2027": [
+  {
+   "item": "Estatuto dos Servidores de São José dos Pinhais em 9",
+   "img": "assets/img/sjp-agente/b-leg",
+   "alt": "Sumário da disciplina Legislação, com o Estatuto dos Servidores e o ECA"
+  },
+  {
+   "item": "Redação em 5 capítulos",
+   "img": "assets/img/sjp-agente/b-redacao",
+   "alt": "Abertura da disciplina Prova Discursiva: Redação"
+  },
+  {
+   "item": "Teoria com recursos para memorizar",
+   "img": "assets/img/sjp-agente/nao-confunda",
+   "alt": "Quadro de atenção no meio da teoria do capítulo sobre o Estatuto dos Servidores"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/sjp-agente/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "2 simulados inéditos de 50",
+   "img": "assets/img/sjp-agente/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
  "agente-administrativo-curitiba-2026": [
   {
    "item": "Legislação Municipal de Curitiba em 17",
@@ -836,6 +1037,12 @@
    "img": "assets/img/banestes-tecnico/b-simulado",
    "alt": "Primeira página do Simulado 1"
   }
+ ],
+ "bnb-analista-bancario-2027": [
+  {"item": "Operações de crédito em 12 capítulos,", "img": "assets/img/bnb-analista-bancario/b-credito", "alt": "Sumário de Crédito e Operações de Crédito"},
+  {"item": "Matemática e Raciocínio Lógico e Quantitativo em 26 capítulos", "img": "assets/img/bnb-analista-bancario/b-matematica", "alt": "Sumário de Matemática e Raciocínio Lógico e Quantitativo"},
+  {"item": "Navegação clicável: do sumário você vai", "img": "assets/img/bnb-analista-bancario/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "2 simulados inéditos de 60 questões", "img": "assets/img/bnb-analista-bancario/b-simulado", "alt": "Primeira página do Simulado 1"}
  ],
  "tecnico-banco-central-2027": [
   {"item": "Fundamentos de Contabilidade em 20 capítulos,", "img": "assets/img/banco-central-tecnico/b-contabilidade", "alt": "Sumário de Fundamentos de Contabilidade"},
@@ -1185,9 +1392,9 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
- "gm-balneario-camboriu-2026": [
+ "gm-balneario-camboriu-2027": [
   {
-   "item": "91 capítulos",
+   "item": "92 capítulos",
    "img": "assets/img/balneario/b-sumario",
    "alt": "Sumário geral clicável da apostila"
   },
@@ -1197,14 +1404,14 @@
    "alt": "Abertura da disciplina Legislação Municipal de Balneário Camboriú"
   },
   {
-   "item": "Noções de Direito, que valem 20 questões",
+   "item": "Conhecimentos Específicos, que valem 25 questões",
    "img": "assets/img/balneario/b-direito",
-   "alt": "Abertura da disciplina Noções de Direito Constitucional"
+   "alt": "Abertura da disciplina Direito Constitucional"
   },
   {
    "item": "Teoria com recursos para memorizar",
    "img": "assets/img/balneario/mapa",
-   "alt": "Mapa do capítulo 44, Estatuto da Guarda Municipal de Balneário Camboriú II"
+   "alt": "Mapa do capítulo 35, Estatuto da Guarda Municipal de Balneário Camboriú II"
   },
   {
    "item": "2 simulados inéditos de 50 questões",
@@ -1503,12 +1710,12 @@
  ],
  "pcto-oficial-investigador-2026": [
   {
-   "item": "Legislação Institucional em 17 capítulos",
+   "item": "Legislação Especial em 14 capítulos",
    "img": "assets/img/pcto/b-estatuto",
-   "alt": "Sumário da disciplina Legislação Institucional, com a LONPC, o Estatuto da Polícia Civil do Tocantins e a Constituição do Tocantins"
+   "alt": "Sumário da disciplina Legislação Especial, com a Lei Orgânica Nacional das Polícias Civis, o Estatuto da Polícia Civil do Tocantins e a Lei 4.653/2025"
   },
   {
-   "item": "História e Geografia do Tocantins em 15 capítulos",
+   "item": "História e Geografia do Tocantins em 14 capítulos",
    "img": "assets/img/pcto/b-hg",
    "alt": "Sumário da disciplina História e Geografia do Tocantins"
   },
@@ -1521,11 +1728,6 @@
    "item": "Navegação clicável",
    "img": "assets/img/pcto/b-sumario",
    "alt": "Sumário geral clicável da apostila"
-  },
-  {
-   "item": "2 simulados inéditos de 80 questões",
-   "img": "assets/img/pcto/b-simulado",
-   "alt": "Primeira página do Simulado 1"
   }
  ],
  "cbmes-soldado-2026": [

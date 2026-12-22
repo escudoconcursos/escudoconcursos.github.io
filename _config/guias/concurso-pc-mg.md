@@ -1,19 +1,21 @@
 ---
 slug: concurso-pc-mg
-titulo_seo: "Concurso PCMG 2026 Polícia Civil MG: Investigador, edital previsto"
-descricao: "Concurso PCMG Investigador de Polícia I 2026: sem edital novo nas fontes oficiais. Veja o Edital 04/2024 (FGV) como referência: prova, etapas e como estudar."
-h1: "Concurso PCMG Investigador 2026: edital novo ainda não publicado e o que o último edital cobrou"
+titulo_seo: "Concurso PCMG Investigador: até 2.403 vagas autorizadas"
+descricao: "Concurso PCMG: governo autorizou até 3.000 vagas, 2.403 de Investigador. Edital e banca ainda não saíram. Veja o Edital 04/2024 (FGV) como referência."
+h1: "Concurso PCMG Investigador: até 2.403 vagas autorizadas, edital ainda não publicado"
 curso_id: "investigador-policia-civil-mg-pcmg-2026"
 orgao: Polícia Civil do Estado de Minas Gerais (PCMG)
 banca: a definir (o último edital, de 2024, foi executado pela FGV e pela ACADEPOL)
 situacao: "edital previsto"
-atualizado_em: 2026-11-20
+atualizado_em: 2026-12-22
 fontes: ["Edital nº 04/2024, Concurso Público para Investigador de Polícia I (ACADEPOL e FGV), outubro de 2024", "1ª Retificação do Edital nº 04/2024, de 16/10/2024", "Anexo I, Conteúdo Programático, do Edital nº 04/2024"]
 ---
 
-Em 20/11/2026, os documentos oficiais que este guia usa não trazem edital novo para Investigador de Polícia I da Polícia Civil de Minas Gerais. O último é o Edital nº 04/2024, com 165 vagas e prova da FGV, e ele serve de referência para quem quer estudar desde já: o programa, o formato da prova e as etapas ficam à mostra. Tudo o que aparece como "2024" abaixo pode mudar no edital novo.
+O governo de Minas autorizou um concurso da Polícia Civil com até 3.000 vagas, das quais 2.403 são de Investigador de Polícia. Os números vêm de portais de concurso, que noticiaram no fim de novembro de 2026 um ofício do Comitê de Orçamento e Finanças (Cofin) sobre a 74ª Reunião Extraordinária, de 16/10/2026. Não achamos o ofício publicado em site oficial. Segundo os mesmos portais, a banca ainda não foi contratada: a PCMG prepara o estudo técnico para a contratação, e a FGV, que fez o concurso de 2024, apresentou proposta. O edital ainda não foi publicado, sem data oficial.
 
-> **Resposta rápida:** edital novo ainda não publicado. Referência: Edital nº 04/2024 (FGV e ACADEPOL), 165 vagas de Investigador de Polícia I, vencimento inicial de R$ 5.332,62, nível superior em qualquer área, taxa de R$ 85,00. Prova objetiva de 70 questões de cinco alternativas (A a E), 1 ponto cada, com mínimo de 35 pontos. Depois vêm exames biomédicos e biofísicos, avaliação psicológica, títulos, investigação social e o Curso de Formação na ACADEPOL.
+As demais vagas autorizadas são 420 de Delegado, 144 de Perito Criminal e 33 de Médico Legista. Enquanto o edital não sai, os documentos oficiais que este guia usa não trazem edital novo para Investigador de Polícia I. O último é o Edital nº 04/2024, com 165 vagas e prova da FGV, e ele serve de referência para quem quer estudar desde já: o programa, o formato da prova e as etapas ficam à mostra. Tudo o que aparece como "2024" abaixo pode mudar no edital novo.
+
+> **Resposta rápida:** concurso autorizado com até 2.403 vagas de Investigador, segundo portais de concurso que tiveram acesso ao ofício do Cofin; banca e edital ainda não definidos. Referência: Edital nº 04/2024 (FGV e ACADEPOL), 165 vagas de Investigador de Polícia I, vencimento inicial de R$ 5.332,62, nível superior em qualquer área, taxa de R$ 85,00. Prova objetiva de 70 questões de cinco alternativas (A a E), 1 ponto cada, com mínimo de 35 pontos. Depois vêm exames biomédicos e biofísicos, avaliação psicológica, títulos, investigação social e o Curso de Formação na ACADEPOL.
 
 **Curso ESCUDO Investigador PCMG 2026 em PDF:** 129 capítulos e 645 questões comentadas, 2 simulados no formato da prova. De R$ 47 por R$ 37 com o cupom PCMG37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. [Ver o curso](/investigador-policia-civil-mg-pcmg-2026/)
 
@@ -158,7 +160,10 @@ Como o desempate começa por Noções de Direito, depois Português e Informáti
 ## Perguntas frequentes
 
 ### Já saiu o edital novo da PCMG para Investigador?
-Não nas fontes oficiais usadas neste guia, em 20/11/2026. O último edital é o nº 04/2024, que serve de referência.
+Não. Em 22/12/2026 há autorização noticiada para até 3.000 vagas, 2.403 de Investigador, mas sem banca contratada e sem edital. O último edital é o nº 04/2024, que serve de referência.
+
+### Quantas vagas terá o novo concurso da PCMG?
+Até 3.000, segundo portais de concurso que noticiaram o ofício do Cofin: 2.403 de Investigador de Polícia, 420 de Delegado, 144 de Perito Criminal e 33 de Médico Legista.
 
 ### Quantas vagas tinha o último edital?
 165 vagas de Investigador de Polícia I, das quais 17 reservadas a pessoas com deficiência.
@@ -175,4 +180,4 @@ Foram 70 questões de cinco alternativas, 1 ponto cada, com mínimo de 35 pontos
 ### Vale a pena estudar antes do edital?
 O programa de 2024 é a melhor referência disponível, e a maior parte tende a se repetir. Isso só se confirma com o edital novo, então reserve tempo para ajustar.
 
-*Material independente, sem vínculo com a Polícia Civil de Minas Gerais, com a ACADEPOL nem com a FGV. Atualizado em 20/11/2026 com base no Edital nº 04/2024 e na sua 1ª Retificação. Confirme sempre as datas no site da ACADEPOL.*
+*Material independente, sem vínculo com a Polícia Civil de Minas Gerais, com a ACADEPOL nem com a FGV. Atualizado em 22/12/2026 com base em notícias sobre a autorização do Cofin, no Edital nº 04/2024 e na sua 1ª Retificação. Confirme sempre as datas no site da ACADEPOL.*

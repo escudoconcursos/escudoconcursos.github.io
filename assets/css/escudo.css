@@ -499,6 +499,17 @@ a.chip{text-decoration:none}
 .tema-cobalto{--c:#1E5AA8; --cb:#8DB3E6; --cbtn1:#1E5AA8; --cbtn2:#123A70; --cd:#123A70; --cbtn-txt:#fff}
 /* jade, Professor de Ciências SEDUC/SP 2026 (20/11/2026): botão jade com texto branco */
 .tema-jade{--c:#0F9D7A; --cb:#7FD8BF; --cbtn1:#0F9D7A; --cbtn2:#086B52; --cd:#086B52; --cbtn-txt:#fff}
+/* malva, PGE-BA Assistente de Procuradoria (21/12/2026): botão malva escuro com texto branco */
+/* ultramar, PGE-BA Analista de Procuradoria, Apoio Jurídico (21/12/2026) */
+.tema-ultramar{--c:#4B3FCC; --cb:#A9A2F0; --cbtn1:#4B3FCC; --cbtn2:#2E2590; --cd:#2E2590; --cbtn-txt:#fff}
+/* carvao, PGE-BA Analista de Procuradoria, Apoio Administrativo (22/12/2026) */
+.tema-carvao{--c:#4A5568; --cb:#A0AEC0; --cbtn1:#4A5568; --cbtn2:#2D3748; --cd:#2D3748; --cbtn-txt:#fff}
+.tema-malva{--c:#B07AA1; --cb:#D9B0CF; --cbtn1:#93608A; --cbtn2:#77476B; --cd:#77476B; --cbtn-txt:#fff}
+.tema-concreto{--c:#A8A29A; --cb:#D6D2CB; --cbtn1:#7A736A; --cbtn2:#6B655D; --cd:#6B655D; --cbtn-txt:#fff}
+/* pantanal, TRT-23/MT Técnico Judiciário Administrativo (17/12/2026): botão verde pantanal com texto branco */
+.tema-pantanal{--c:#34A04F; --cb:#85D79A; --cbtn1:#34A04F; --cbtn2:#1F6B33; --cd:#1F6B33; --cbtn-txt:#fff}
+/* naval, EAM 2027 Aprendiz-Marinheiro (18/12/2026): cor registrada em tools/escudo (#1B3A6B, clara #8FA8D0, escura #0F2447); botão azul claro com texto navy, como o ardosia */
+.tema-naval{--c:#1B3A6B; --cb:#8FA8D0; --cbtn1:#8FA8D0; --cbtn2:#5B7DB1; --cd:#0F2447; --cbtn-txt:#0B1A33}
 /* framboesa, Professor de Língua Inglesa SEDUC/SP 2026 (20/11/2026): botão framboesa com texto branco */
 .tema-framboesa{--c:#B0306A; --cb:#E79BBE; --cbtn1:#B0306A; --cbtn2:#741C45; --cd:#741C45; --cbtn-txt:#fff}
 /* agua, DPE-AM Assistente Técnico Administrativo 2026 (21/11/2026): cor clara (10,9:1 sobre o navy), botão com texto navy */
@@ -545,6 +556,8 @@ a.chip{text-decoration:none}
 /* inss, INSS Técnico do Seguro Social 2026 (21/11/2026): azul da logo do INSS (#007AC2, 4,6:1 com texto branco); a clara #6FC0EE dá 8,6:1 sobre o navy; verde #009A66 só na régua (--acce) */
 .tema-inss{--c:#007AC2; --cb:#6FC0EE; --cd:#005197; --cbtn1:#007AC2; --cbtn2:#005197; --cbtn-txt:#fff; --acce:#009A66}
 .tema-ferrugem{--c:#B7410E; --cb:#F09A72; --cd:#7C2B07; --cbtn1:#F09A72; --cbtn2:#B7410E; --cbtn-txt:#0B1A33}
+/* petroleo, Agente Administrativo SJP/PR 2027 (13/12/2026): azul-petroleo, botao claro com texto navy */
+.tema-petroleo{--c:#2D8C9E; --cb:#7FC8D6; --cd:#1A5866; --cbtn1:#7FC8D6; --cbtn2:#2D8C9E; --cbtn-txt:#0B1A33}
 /* link do guia no fim da resposta rápida das páginas de curso (21/11/2026) */
 .rapida-guia{margin:14px 0 0;font-weight:600}
 .rapida-guia a{color:inherit;text-decoration:underline;text-underline-offset:3px}
@@ -585,3 +598,6 @@ a.chip{text-decoration:none}
 .guia .pedido .btn{color:var(--cbtn-txt,#0B1A33);text-decoration:none}
 .guia .pedido .pedido-ok{color:var(--goldb);font-weight:700}
 .guia div.guia-curso p{color:var(--cream)}
+
+/* urucum, BNB Analista Bancario 1 2027 (18/12/2026): vermelho-alaranjado do Nordeste, botao com texto navy. Acrescentar ao fim de 07-site/assets/css/escudo.css no lancamento */
+.tema-urucum{--c:#E2492F; --cb:#F5A08E; --cd:#9A2412; --cbtn1:#F5A08E; --cbtn2:#E2492F; --cbtn-txt:#0B1A33}

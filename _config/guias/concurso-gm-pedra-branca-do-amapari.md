@@ -1,20 +1,22 @@
 ---
 slug: concurso-gm-pedra-branca-do-amapari
 titulo_seo: "Concurso GM Pedra Branca do Amapari 2026: 30 vagas e prova"
-descricao: "Concurso Guarda Municipal de Pedra Branca do Amapari/AP 2026: 30 vagas, R$ 1.972,19, banca Instituto Nazaré, inscrições até 23/12 e prova em 31/01/2027."
-h1: "Concurso GM Pedra Branca do Amapari 2026: 30 vagas, R$ 1.972,19 e prova do Instituto Nazaré em 31/01/2027"
+descricao: "Concurso Guarda Municipal de Pedra Branca do Amapari/AP 2026: 30 vagas, R$ 1.972,19, banca Instituto Nazaré, concurso suspenso pela Prefeitura em 14/12/2026, sem data nova."
+h1: "Concurso GM Pedra Branca do Amapari 2026: 30 vagas, R$ 1.972,19 e concurso suspenso pela Prefeitura"
 curso_id: gm-pedra-branca-do-amapari-2026
 orgao: Prefeitura Municipal de Pedra Branca do Amapari/AP (Guarda Municipal)
 banca: Instituto Nazaré
-situacao: edital aberto
+situacao: suspenso pela Prefeitura
 data_prova: 2027-01-31
-atualizado_em: 2026-11-20
-fontes: ["Edital de Abertura nº 01/2026 da Prefeitura Municipal de Pedra Branca do Amapari/AP, banca Instituto Nazaré (publicado em 05/11/2026), com o Anexo I (vagas e taxas), o Anexo II (cronograma) e o Anexo III (conteúdo programático)"]
+atualizado_em: 2026-12-17
+fontes: ["Edital de Abertura nº 01/2026 da Prefeitura Municipal de Pedra Branca do Amapari/AP, banca Instituto Nazaré (publicado em 05/11/2026), com o Anexo I (vagas e taxas), o Anexo II (cronograma) e o Anexo III (conteúdo programático)", "Comunicado Oficial nº 01 do Instituto Nazaré, de 15/12/2026 (suspensão temporária do concurso pelo Decreto Municipal nº 270/2026, GAB/PMPBA, publicado em 14/12/2026)"]
 ---
 
-O concurso da Guarda Municipal de Pedra Branca do Amapari/AP oferece 30 vagas imediatas e 15 de cadastro de reserva para Guarda Municipal, com vencimento-base de R$ 1.972,19 e jornada de 40 horas semanais. A banca é o Instituto Nazaré, as inscrições seguem abertas até 23 de dezembro de 2026 e a prova objetiva é em 31 de janeiro de 2027, à tarde. Um detalhe que decide muita gente: além da nota total mínima, é preciso atingir o mínimo de acertos em cada disciplina.
+O concurso da Guarda Municipal de Pedra Branca do Amapari/AP oferece 30 vagas imediatas e 15 de cadastro de reserva para Guarda Municipal, com vencimento-base de R$ 1.972,19 e jornada de 40 horas semanais. A banca é o Instituto Nazaré. Pelo cronograma original, as inscrições iriam até 23 de dezembro de 2026 e a prova objetiva seria em 31 de janeiro de 2027, à tarde. O concurso, porém, foi suspenso pela Prefeitura em 14/12/2026 e ainda não há data nova. Um detalhe que decide muita gente: além da nota total mínima, é preciso atingir o mínimo de acertos em cada disciplina.
 
-> **Resposta rápida:** 30 vagas imediatas (28 de ampla concorrência e 2 para pessoas com deficiência) mais 15 no cadastro de reserva, vencimento-base de R$ 1.972,19, ensino médio completo, 40 horas semanais. Banca Instituto Nazaré, Edital nº 01/2026. Inscrições de 05/11 a 23/12/2026, taxa de R$ 120,00. Prova objetiva em 31/01/2027, das 15h às 18h (horário local), com 60 questões de cinco alternativas e mínimo de 50 pontos de 100, além do mínimo de acertos em cada disciplina.
+> **Concurso suspenso.** A Prefeitura de Pedra Branca do Amapari suspendeu o concurso pelo Decreto Municipal nº 270/2026, de 14/12/2026, em caráter preventivo e cautelar, pelo prazo inicial de 30 dias, para diligências e verificações. O Instituto Nazaré confirmou no Comunicado Oficial nº 01, de 15/12/2026: novas inscrições, boletos e pagamentos estão interrompidos e as etapas do cronograma ficam suspensas. Inscrições já feitas, pagamentos e isenções concedidas continuam valendo. A suspensão não é cancelamento e não mudou o conteúdo cobrado, então dá para seguir estudando enquanto sai a decisão. [Leia a notícia](/noticias/gm-pedra-branca-do-amapari-concurso-suspenso/)
+
+> **Resposta rápida:** 30 vagas imediatas (28 de ampla concorrência e 2 para pessoas com deficiência) mais 15 no cadastro de reserva, vencimento-base de R$ 1.972,19, ensino médio completo, 40 horas semanais. Banca Instituto Nazaré, Edital nº 01/2026. Concurso suspenso pela Prefeitura em 14/12/2026: as inscrições (de 05/11 a 23/12/2026, taxa de R$ 120,00) estão interrompidas e a prova de 31/01/2027 aguarda data nova. A prova objetiva terá 60 questões de cinco alternativas e mínimo de 50 pontos de 100, além do mínimo de acertos em cada disciplina.
 
 **Curso ESCUDO GM Pedra Branca do Amapari 2026 em PDF:** 123 capítulos e 610 questões comentadas, Lei Orgânica, Regime Jurídico e 2 simulados. De R$ 47 por R$ 37 com o cupom PEDRABRANCA37 até 23/12/2026. [Ver o curso](/gm-pedra-branca-do-amapari-2026/)
 
@@ -45,12 +47,12 @@ Duas regras práticas. Quem se inscrever em mais de um cargo só pode fazer uma 
 
 ## Qual é o cronograma?
 
-As inscrições estão abertas hoje, 20 de novembro de 2026. O pedido de isenção da taxa já encerrou (foi em 9 e 10 de novembro), mas o prazo de inscrição vai até 23 de dezembro.
+O concurso está suspenso desde 14 de dezembro de 2026, então as datas abaixo são as do cronograma original e ficam sem efeito até a Prefeitura publicar um cronograma novo. O pedido de isenção da taxa foi em 9 e 10 de novembro.
 
 | Etapa | Data |
 |---|---|
 | Publicação do edital | 05/11/2026 |
-| Inscrições | 05/11 a 23/12/2026 |
+| Inscrições | 05/11 a 23/12/2026 (interrompidas desde 14/12/2026) |
 | Resultado preliminar das inscrições homologadas | 06/01/2027 |
 | Locais de prova e cartão de confirmação | 18/01/2027 |
 | Prova objetiva (nível médio, 15h às 18h, horário local) | 31/01/2027 |
@@ -130,10 +132,10 @@ Os pontos de cada disciplina e a regra do mínimo de acertos mandam no plano. Em
 ## Perguntas frequentes
 
 ### Até quando posso me inscrever no concurso da GM de Pedra Branca do Amapari?
-Até 23 de dezembro de 2026, pelo portal do Instituto Nazaré. A taxa é de R$ 120,00.
+Pelo cronograma original, até 23 de dezembro de 2026, pelo portal do Instituto Nazaré, com taxa de R$ 120,00. Desde 14/12/2026 o concurso está suspenso e novas inscrições e pagamentos estão interrompidos. Quem já se inscreveu continua inscrito. A Prefeitura ainda vai divulgar a retomada e o cronograma novo.
 
 ### Quando é a prova da GM Pedra Branca do Amapari?
-A prova objetiva é em 31 de janeiro de 2027, das 15h às 18h no horário local, com portões abertos às 13h30 e fechados às 14h30.
+A prova objetiva estava marcada para 31 de janeiro de 2027, das 15h às 18h no horário local, com portões abertos às 13h30 e fechados às 14h30. Com a suspensão de 14/12/2026, essa data fica sem efeito até sair o cronograma novo.
 
 ### Quanto ganha um Guarda Municipal de Pedra Branca do Amapari?
 O vencimento-base é de R$ 1.972,19, para 40 horas semanais.
