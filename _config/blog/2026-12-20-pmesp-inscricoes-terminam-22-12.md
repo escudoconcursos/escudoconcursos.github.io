@@ -54,7 +54,7 @@ O plano começa pelo que garante o mínimo de 30 pontos e põe a redação toda 
 | 01/02 a 14/02 | Administração Pública (Constituição Federal, Constituição de SP, Lei de Acesso à Informação, Decreto nº 68.155/2023) e Informática (Windows, Office, Google Workspace e Teams) |
 | 15/02 a 27/02 | Revisão dos erros e dois simulados de 5 horas, com as 60 questões e a redação juntas, à tarde, no horário da prova |
 
-A redação é uma dissertação dissertativo-argumentativa de até 30 linhas: escreva uma por semana, com mais de 20 linhas, tese clara e sem copiar a coletânea. A prova por dentro e a conta da nota estão no post [como é a prova da PM-SP Soldado](../pm-sp-soldado-como-e-a-prova-quanto-acertar/), e o programa completo, no [guia do concurso PM-SP Soldado](../../concurso-pm-sp/). O [curso ESCUDO PM/SP Soldado 2026](/pmesp-soldado-2026/?src=blog-pmesp-soldado-inscricoes-terminam-22-12) segue o Anexo B item por item, com 345 questões comentadas, 5 capítulos de redação e 2 simulados de 60 questões; o cupom PMESP37 vale até 22/12/2026.
+A redação é uma dissertação dissertativo-argumentativa de até 30 linhas: escreva uma por semana, com mais de 20 linhas, tese clara e sem copiar a coletânea. A prova por dentro e a conta da nota estão no post [como é a prova da PM-SP Soldado](../pm-sp-soldado-como-e-a-prova-quanto-acertar/), e o programa completo, no [guia do concurso PM-SP Soldado](../../concurso-pm-sp/). O [curso ESCUDO PM/SP Soldado 2026](/pmesp-soldado-2026/?src=blog-pmesp-soldado-inscricoes-terminam-22-12) segue o Anexo B item por item, com 345 questões comentadas, 5 capítulos de redação e 2 simulados de 60 questões; o cupom PMESP37JAN vale até 07/01/2027.
 
 ## Perguntas frequentes
 

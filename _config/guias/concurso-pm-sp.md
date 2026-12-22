@@ -16,7 +16,7 @@ O concurso da Polícia Militar do Estado de São Paulo para Aluno-Soldado PM est
 
 > **Resposta rápida:** Edital nº DP-4/321/26, publicado no Diário Oficial do Estado em 05/11/2026. São 2.000 cargos de Aluno-Soldado PM, remuneração básica inicial de R$ 5.482,51, ensino médio e idade de 17 a 30 anos. Banca VUNESP, taxa de R$ 110,00, inscrições de 09/11/2026 a 07/01/2027 e prova objetiva com redação prevista para 28/02/2027, à tarde.
 
-**Curso ESCUDO PM/SP Soldado 2026 em PDF:** 75 capítulos e 345 questões comentadas, de acordo com o edital, mais 2 simulados de 60 questões. De R$ 47 por R$ 37 com o cupom PMESP37 até 22/12/2026. [Ver o curso](/pmesp-soldado-2026/)
+**Curso ESCUDO PM/SP Soldado 2026 em PDF:** 75 capítulos e 345 questões comentadas, de acordo com o edital, mais 2 simulados de 60 questões. De R$ 47 por R$ 37 com o cupom PMESP37JAN até 07/01/2027. [Ver o curso](/pmesp-soldado-2026/)
 
 ## O que é o concurso da PM-SP para Soldado?
 
@@ -123,7 +123,7 @@ A classificação é a soma da objetiva com a redação. Um plano em quatro pass
 3. **Não deixe Informática e Administração Pública para o fim.** São 10 pontos de matéria que se aprende rápido, e na Administração Pública o artigo da lei decide a questão.
 4. **Treine a redação desde o início.** Ela vale 40 pontos e decide classificação. Escreva entre 21 e 30 linhas, defenda uma tese clara e evite primeira pessoa e referência direta à coletânea. Nos últimos dias, faça simulados completos em 5 horas.
 
-**Curso ESCUDO PM/SP Soldado 2026 em PDF:** teoria, questões comentadas, 5 capítulos de redação com os 4 critérios da VUNESP e 2 simulados de 60 questões. De R$ 47 por R$ 37 com o cupom PMESP37 até 22/12/2026. [Ver o curso](/pmesp-soldado-2026/)
+**Curso ESCUDO PM/SP Soldado 2026 em PDF:** teoria, questões comentadas, 5 capítulos de redação com os 4 critérios da VUNESP e 2 simulados de 60 questões. De R$ 47 por R$ 37 com o cupom PMESP37JAN até 07/01/2027. [Ver o curso](/pmesp-soldado-2026/)
 
 ## Perguntas frequentes
 

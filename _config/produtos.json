@@ -1176,9 +1176,9 @@
       "alt": "Curso em PDF ESCUDO: Soldado da Polícia Militar de São Paulo, PM/SP 2026, edital aberto, 75 capítulos e 345 questões",
       "preco": 47,
       "cupom": {
-        "codigo": "PMESP37",
+        "codigo": "PMESP37JAN",
         "preco": 37,
-        "ate": "2026-12-22"
+        "ate": "2027-01-07"
       },
       "link": "pmesp-soldado-2026/",
       "botao": "Ver o curso",
@@ -1227,7 +1227,7 @@
       "cupom": {
         "codigo": "PCAC37",
         "preco": 37,
-        "ate": "2026-12-14"
+        "ate": "2027-01-14"
       },
       "link": "pcac-oficial-investigador-2026/",
       "botao": "Ver o curso",

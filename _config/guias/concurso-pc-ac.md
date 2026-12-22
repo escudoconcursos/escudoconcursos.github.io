@@ -16,7 +16,7 @@ O concurso da Polícia Civil do Acre (PC-AC) foi aberto com o Edital nº 001 SEA
 
 > **Resposta rápida:** 74 vagas imediatas (7 para pessoas com deficiência) e cadastro reserva, remuneração de R$ 6.342,07, exigência de curso superior completo em qualquer área e CNH categoria mínima "AB". Banca IDECAN. Inscrições de 11/11/2026 a 14/01/2027 (prorrogadas pelo Edital nº 002 SEAD/PCAC), taxa de R$ 105,00 paga até 15/01/2027. Prova objetiva e discursiva em 28/02/2027 (domingo).
 
-**Curso ESCUDO PC-AC 2026 em PDF:** 168 capítulos e 810 questões comentadas, de acordo com o edital aberto, mais 2 simulados de 100 questões. De R$ 47 por R$ 37 com o cupom PCAC37 até 14/12/2026. [Ver o curso](/pcac-oficial-investigador-2026/)
+**Curso ESCUDO PC-AC 2026 em PDF:** 168 capítulos e 810 questões comentadas, de acordo com o edital aberto, mais 2 simulados de 100 questões. De R$ 47 por R$ 37 com o cupom PCAC37 até 14/01/2027. [Ver o curso](/pcac-oficial-investigador-2026/)
 
 ## O que é o concurso da PC-AC para Oficial Investigador?
 
@@ -144,7 +144,7 @@ O desenho da prova já aponta a estratégia: o peso está nos Específicos. A su
 3. **Básicos em doses diárias.** Português, Raciocínio Lógico e Informática pedem prática constante. Reserve um bloco curto para Realidade do Acre e para Constitucional e Administrativo, o suficiente para garantir o mínimo de 1 ponto em cada disciplina.
 4. **Simulado e redação.** Nas semanas finais, resolva provas completas com cronômetro de cinco horas e treine textos de 20 a 30 linhas, com atenção aos três critérios de correção.
 
-**Curso ESCUDO PC-AC 2026 em PDF:** 168 capítulos, 810 questões comentadas de cinco alternativas, prova discursiva em 5 capítulos e 2 simulados de 100 questões. R$ 47, ou R$ 37 com o cupom PCAC37 até 14/12/2026. [Ver o curso](/pcac-oficial-investigador-2026/)
+**Curso ESCUDO PC-AC 2026 em PDF:** 168 capítulos, 810 questões comentadas de cinco alternativas, prova discursiva em 5 capítulos e 2 simulados de 100 questões. R$ 47, ou R$ 37 com o cupom PCAC37 até 14/01/2027. [Ver o curso](/pcac-oficial-investigador-2026/)
 
 ## Perguntas frequentes
 
