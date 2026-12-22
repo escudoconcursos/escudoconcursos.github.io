@@ -501,6 +501,7 @@ a.chip{text-decoration:none}
 .tema-jade{--c:#0F9D7A; --cb:#7FD8BF; --cbtn1:#0F9D7A; --cbtn2:#086B52; --cd:#086B52; --cbtn-txt:#fff}
 /* malva, PGE-BA Assistente de Procuradoria (21/12/2026): botão malva escuro com texto branco */
 .tema-malva{--c:#B07AA1; --cb:#D9B0CF; --cbtn1:#93608A; --cbtn2:#77476B; --cd:#77476B; --cbtn-txt:#fff}
+.tema-concreto{--c:#A8A29A; --cb:#D6D2CB; --cbtn1:#7A736A; --cbtn2:#6B655D; --cd:#6B655D; --cbtn-txt:#fff}
 /* pantanal, TRT-23/MT Técnico Judiciário Administrativo (17/12/2026): botão verde pantanal com texto branco */
 .tema-pantanal{--c:#34A04F; --cb:#85D79A; --cbtn1:#34A04F; --cbtn2:#1F6B33; --cd:#1F6B33; --cbtn-txt:#fff}
 /* naval, EAM 2027 Aprendiz-Marinheiro (18/12/2026): cor registrada em tools/escudo (#1B3A6B, clara #8FA8D0, escura #0F2447); botão azul claro com texto navy, como o ardosia */

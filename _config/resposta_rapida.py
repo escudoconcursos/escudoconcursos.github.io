@@ -89,6 +89,13 @@ RAPIDAS = {
         "prova": "São 50 questões de 2 pontos, em 4 horas: 15 de Língua Portuguesa, 15 de Matemática, 15 de Ciências (Física e Química) e 5 de Inglês. Fica eliminado quem tirar menos de 40 de 100 pontos ou zero em qualquer disciplina. O curso em PDF da ESCUDO cobre as 5 disciplinas, com 93 capítulos e 543 questões comentadas, e tem 7 dias de garantia pela Hotmart.",
         "curso": "93 capítulos e 543 questões comentadas",
     },
+    "seecdf-planejamento-urbano-gerais-2027": {
+        "nome": "SEEC-DF Planejamento Urbano e Infraestrutura",
+        "quando": "A prova objetiva e a discursiva do concurso da SEEC-DF, carreira Planejamento Urbano e Infraestrutura, estão previstas para 25/04/2027, em Brasília (Analista-Técnico de manhã e Analista-Especialista à tarde), aplicadas pelo Instituto Consulpam (Edital nº 001/2026-SEEC, de 21/12/2026). As inscrições vão de 14/01 a 05/02/2027.",
+        "vagas": "São 217 vagas imediatas e 506 de cadastro reserva, nos cargos de Analista-Técnico (R$ 7.122,26, taxa de R$ 100,00) e Analista-Especialista (R$ 11.433,75, taxa de R$ 130,00), os dois com exigência de curso superior.",
+        "prova": "São 80 questões de 4 alternativas (A a D), de 1 ponto cada: 30 de Conhecimentos Gerais, com mínimo de 15, e 50 de Conhecimentos Específicos, com mínimo de 25. O curso em PDF da ESCUDO cobre os Conhecimentos Gerais, com 62 capítulos, 610 questões comentadas e 2 simulados, e tem 7 dias de garantia pela Hotmart. Os específicos e a discursiva ficam fora.",
+        "curso": "62 capítulos, 610 questões comentadas e 2 simulados",
+    },
     "pgeba-assistente-procuradoria-2027": {
         "nome": "PGE-BA Assistente de Procuradoria",
         "quando": "A prova objetiva (de manhã) e a Discursiva (à tarde) do concurso de Assistente de Procuradoria da Procuradoria Geral do Estado da Bahia estão previstas para 25/04/2027, em Salvador, aplicadas pela FCC (Edital SAEB nº 06/2026, publicado no Diário Oficial do Estado em 19/12/2026). As inscrições vão de 11/01 a 19/02/2027.",

@@ -879,6 +879,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "seecdf-planejamento-urbano-gerais-2027",
+      "atalho": "seecdf",
+      "carreira": "administrativo",
+      "tema": "tema-concreto",
+      "tag": "SEEC-DF 2027 · Consulpam",
+      "titulo": "SEEC-DF Planejamento Urbano: Conhecimentos Gerais",
+      "itens": [
+        "62 capítulos, 610 questões comentadas e 2 simulados",
+        "Para Analista-Técnico e Analista-Especialista"
+      ],
+      "imagem": "assets/img/produto-seecdf-planejamento-urbano-gerais-2027.webp",
+      "alt": "Curso em PDF ESCUDO: SEEC-DF Planejamento Urbano e Infraestrutura, Conhecimentos Gerais, 62 capítulos e 610 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "SEECDF37",
+        "preco": 37,
+        "ate": "2027-02-05"
+      },
+      "inscricoes_ate": "2027-02-05",
+      "prova": "2027-04-25",
+      "link": "seecdf-planejamento-urbano-gerais-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "pgeba-assistente-procuradoria-2027",
       "atalho": "pgeba",
       "carreira": "administrativo",

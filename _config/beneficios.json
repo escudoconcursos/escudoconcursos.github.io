@@ -839,6 +839,33 @@
    "alt": "Sumário geral clicável da apostila"
   }
  ],
+ "seecdf-planejamento-urbano-gerais-2027": [
+  {
+   "item": "Legislação do DF em 9 capítulos:",
+   "img": "assets/img/seecdf-gerais/b-legislacao",
+   "alt": "Sumário da disciplina Legislação do Distrito Federal"
+  },
+  {
+   "item": "Atualidades e Distrito Federal em 11 capítulos:",
+   "img": "assets/img/seecdf-gerais/b-df",
+   "alt": "Sumário da disciplina Atualidades e realidade do Distrito Federal"
+  },
+  {
+   "item": "Tecnologia da Informação em 10 capítulos:",
+   "img": "assets/img/seecdf-gerais/b-tic",
+   "alt": "Sumário da disciplina Tecnologia da Informação e Comunicação"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/seecdf-gerais/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "2 simulados inéditos",
+   "img": "assets/img/seecdf-gerais/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
  "pgeba-assistente-procuradoria-2027": [
   {
    "item": "Direito Administrativo com as leis da Bahia e a PGE-BA:",
