@@ -8,13 +8,13 @@ orgao: Polícia Militar da Bahia
 banca: a definir (o último edital, de 2022, foi da FCC)
 situacao: pré-edital
 data_prova: "a definir"
-atualizado_em: 2026-11-07
+atualizado_em: 2026-12-22
 fontes: ["Levantamento de 05/11/2026 sobre o concurso autorizado (sem edital novo)", "Último edital de Soldado: Edital SAEB nº 05/2022, FCC, DOE/BA de 28/09/2022"]
 ---
 
-O concurso da Polícia Militar da Bahia para Soldado foi autorizado, com 2.500 vagas de Soldado, mas o edital ainda não foi publicado e a banca não está definida. Em 07/11/2026 não existe data de inscrição nem de prova. Este guia mostra o que se sabe do concurso novo e o que o último edital (2022, FCC) pediu, para quem quer estudar desde já.
+O concurso da Polícia Militar da Bahia para Soldado foi autorizado, com 2.500 vagas de Soldado, mas o edital ainda não foi publicado e a banca não está definida. Em 22/12/2026 não existe data de inscrição nem de prova. Este guia mostra o que se sabe do concurso novo e o que o último edital (2022, FCC) pediu, para quem quer estudar desde já.
 
-> **Resposta rápida:** pré-edital. Concurso autorizado com 2.700 vagas, sendo 2.500 de Soldado e 200 de Oficial. Banca em contratação, sem edital, sem período de inscrição e sem data de prova. Previsão não oficial: edital em dezembro de 2026 e prova entre o fim de janeiro e fevereiro de 2027. Referência de estudo: Edital SAEB nº 05/2022 (FCC), com 80 questões e redação.
+> **Resposta rápida:** pré-edital. Concurso autorizado com 2.700 vagas, sendo 2.500 de Soldado e 200 de Oficial. Banca em contratação, sem edital, sem período de inscrição e sem data de prova. Previsão do governador, dada em entrevista em 22/10/2026 e noticiada por portais de concurso: edital até fevereiro de 2027. Referência de estudo: Edital SAEB nº 05/2022 (FCC), com 80 questões e redação.
 
 **Curso ESCUDO PM/BA Soldado 2026 em PDF:** 166 capítulos e 795 questões comentadas, feitos sobre o programa do último edital do cargo. De R$ 47 por R$ 37 com o cupom PMBA37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. [Ver o curso](/pmba-soldado-2026/)
 
@@ -50,9 +50,9 @@ No edital de 2022 os requisitos eram ensino médio completo, idade de 18 a 30 an
 
 | Etapa | Concurso novo | Edital de 2022 (referência) |
 |---|---|---|
-| Publicação do edital | a definir (previsão não oficial: dezembro de 2026) | 28/09/2022 |
+| Publicação do edital | a definir (previsão não oficial: até fevereiro de 2027) | 28/09/2022 |
 | Inscrições | a definir | 13/10 a 11/11/2022 |
-| Prova objetiva e redação | a definir (previsão não oficial: fim de janeiro ou fevereiro de 2027) | 22/01/2023, manhã, 4h30 de duração |
+| Prova objetiva e redação | a definir | 22/01/2023, manhã, 4h30 de duração |
 
 Em 2022 a prova foi aplicada em Barreiras, Feira de Santana, Ilhéus, Itaberaba, Juazeiro, Salvador e Vitória da Conquista. As datas do concurso novo só valem quando saírem no Diário Oficial do Estado da Bahia.
 
@@ -104,13 +104,13 @@ A banca do concurso novo não está definida, então não há perfil seguro. Se 
 ## Perguntas frequentes
 
 ### Já saiu o edital da PM-BA?
-Não. Em 07/11/2026 o concurso está autorizado, mas sem edital, sem período de inscrição e com a banca ainda em contratação.
+Não. Em 22/12/2026 o concurso está autorizado, mas sem edital, sem período de inscrição e com a banca ainda em contratação.
 
 ### Quantas vagas tem o concurso da PM-BA?
 Foram autorizadas 2.500 vagas de Soldado (2.700 no total, contando 200 de Oficial). A distribuição final só sai no edital.
 
 ### Quando será a prova?
-Não há data. As autoridades falaram em prova entre o fim de janeiro e fevereiro de 2027, mas é previsão, e não calendário oficial.
+Não há data. O comandante-geral chegou a falar em prova no início de 2027, mas o governador depois previu o edital até fevereiro de 2027. Nada disso é calendário oficial.
 
 ### Qual banca vai organizar o concurso?
 Ainda não está definida. O último edital, de 2022, foi organizado pela Fundação Carlos Chagas (FCC).
@@ -121,4 +121,4 @@ O programa de 2022 é a melhor referência disponível, e a maior parte do conte
 ### Como foi a prova de 2022?
 Foram 80 questões de cinco alternativas, 50 de Conhecimentos Gerais e 30 de Específicos, com 1,25 ponto cada e mínimo de 60 pontos, mais uma redação de 20 a 30 linhas com mínimo de 60 de 100.
 
-*Material independente, sem vínculo com a Polícia Militar da Bahia nem com a banca. Atualizado em 07/11/2026 com base no levantamento de 05/11/2026 e no Edital SAEB nº 05/2022.*
+*Material independente, sem vínculo com a Polícia Militar da Bahia nem com a banca. Atualizado em 22/12/2026 com base no levantamento de 05/11/2026, em notícias sobre a previsão do edital e no Edital SAEB nº 05/2022.*

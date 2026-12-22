@@ -13,7 +13,7 @@ fontes: ["Edital nº 01/2008/SEAD/SECAP (último edital do cargo na Paraíba, FC
 
 O concurso para Policial Penal da Paraíba ainda não tem edital. Em 20/11/2026, nenhum documento oficial consultado traz número de vagas, salário, banca, período de inscrição ou data de prova. O que existe de oficial é a base legal da carreira (a Emenda Constitucional estadual nº 48/2021) e o último edital do cargo, de 2008. Este guia mostra o que se sabe com segurança, o que não se sabe e como estudar desde já.
 
-> **Resposta rápida:** edital previsto. Sem edital publicado, sem vagas, sem salário, sem banca e sem data de prova definidos em documento oficial. A Constituição da Paraíba manda preencher o quadro da Polícia Penal por concurso público. Último edital do cargo (Agente de Segurança Penitenciária): Edital nº 01/2008/SEAD/SECAP, FCC, 60 questões (Português 20, Atualidades 15, Legislação Específica 25).
+> **Resposta rápida:** edital previsto. Sem edital publicado, sem vagas, sem salário, sem data de prova definidos em documento oficial. Banca: portais de concurso noticiam o Idecan como contratado, mas não achamos o contrato em fonte oficial. A Constituição da Paraíba manda preencher o quadro da Polícia Penal por concurso público. Último edital do cargo (Agente de Segurança Penitenciária): Edital nº 01/2008/SEAD/SECAP, FCC, 60 questões (Português 20, Atualidades 15, Legislação Específica 25).
 
 **Curso ESCUDO Policial Penal PB 2026 em PDF:** 133 capítulos e 645 questões comentadas, com Legislação da Paraíba e 2 simulados de 90 questões. De R$ 47 por R$ 37 com o cupom PPPB37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. [Ver o curso](/policial-penal-pb-2026/)
 
@@ -130,7 +130,7 @@ Não. Em 20/11/2026 não há edital publicado nem, nos documentos oficiais consu
 Nenhum dos dois está definido em documento oficial. O último edital do cargo (2008) ofereceu 2.000 vagas com remuneração básica de R$ 1.213,93, mas esses números não valem para o concurso novo.
 
 ### Qual banca vai organizar o concurso?
-Ainda não há banca definida em documento oficial. O último edital do cargo, de 2008, foi organizado pela Fundação Carlos Chagas (FCC).
+Portais de concurso noticiam que o Idecan foi contratado, mas não achamos o contrato em fonte oficial, então confira quando o edital sair. O último edital do cargo, de 2008, foi organizado pela Fundação Carlos Chagas (FCC).
 
 ### A Constituição da Paraíba prevê concurso para Policial Penal?
 Sim. O art. 48-C da Constituição estadual, incluído pela EC nº 48/2021, diz que o quadro da Polícia Penal será preenchido exclusivamente por concurso público e pela transformação dos cargos citados na EC federal nº 104/2019.
