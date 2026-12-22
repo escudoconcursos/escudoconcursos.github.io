@@ -549,24 +549,24 @@
  ],
  "seedf-professor-2026": [
   {
-   "item": "Legislação Educacional em 29 capítulos",
+   "item": "Complementares em 30 capítulos",
    "img": "assets/img/seedf-professor/b-legislacao",
-   "alt": "Sumário da disciplina Legislação Educacional: CF, LDB, ECA e LBI"
+   "alt": "Sumário da disciplina Fundamentos legais e políticas educacionais"
   },
   {
-   "item": "Lei Complementar 840/2011 em 4 capítulos",
+   "item": "Legislação básica do DF em 5 capítulos",
    "img": "assets/img/seedf-professor/b-lc840",
-   "alt": "Sumário da disciplina Lei Complementar 840/2011"
+   "alt": "Sumário da disciplina Legislação básica do DF"
   },
   {
-   "item": "Conhecimentos Pedagógicos em 22 capítulos",
+   "item": "Práticas pedagógicas em 20 capítulos",
    "img": "assets/img/seedf-professor/b-pedagogicos",
-   "alt": "Sumário da disciplina Conhecimentos Pedagógicos"
+   "alt": "Sumário da disciplina Fundamentos e práticas pedagógicas"
   },
   {
-   "item": "Prova discursiva e Estudo de Caso em 3 capítulos",
+   "item": "Redação e estudo de caso em 3 capítulos",
    "img": "assets/img/seedf-professor/b-discursiva",
-   "alt": "Sumário da disciplina Discursiva e Estudo de Caso"
+   "alt": "Sumário da disciplina Provas discursivas"
   },
   {
    "item": "Navegação clicável",
@@ -578,17 +578,17 @@
   {
    "item": "Educação, sociedade e concepções pedagógicas",
    "img": "assets/img/seedf-pedagogia/b-educacao",
-   "alt": "Sumário da disciplina Educação, sociedade e concepções pedagógicas"
+   "alt": "Sumário da disciplina Fundamentos teóricos e históricos da educação"
   },
   {
-   "item": "EJA e andragogia em 3 capítulos",
+   "item": "Conteúdos do 1º ao 5º ano em 10 capítulos",
    "img": "assets/img/seedf-pedagogia/b-eja",
-   "alt": "Sumário da disciplina Educação de Jovens e Adultos e andragogia"
+   "alt": "Sumário da disciplina Educação de adultos"
   },
   {
-   "item": "BNCC em 2 capítulos",
+   "item": "BNCC em 2 capítulos e políticas da rede em 4",
    "img": "assets/img/seedf-pedagogia/b-bncc",
-   "alt": "Sumário da disciplina BNCC: competências e habilidades"
+   "alt": "Sumário da disciplina Base Nacional Comum Curricular"
   },
   {
    "item": "Navegação clicável",

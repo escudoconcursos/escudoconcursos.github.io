@@ -16,7 +16,7 @@ Saiu o edital do concurso da Secretaria de Educação do Distrito Federal para P
 
 > **Resposta rápida:** edital publicado: Edital nº 50, de 21/12/2026, no Diário Oficial do DF nº 236, de 22/12/2026, com o Instituto Quadrix. São 1.879 vagas imediatas e 5.638 de cadastro de reserva para Professor de Educação Básica, sendo 611 e 3.658 em Pedagogia, com vencimento básico de R$ 6.749,10 para 40 horas. Inscrições de 26/01 a 08/03/2027, taxa de R$ 190,00 e isenção em 07 e 08/01/2027. A prova objetiva é em 16/05/2027, com 120 itens Certo ou Errado, e as discursivas são em 01/08/2027.
 
-**Curso ESCUDO Professor SEEDF Básicos e Complementares em PDF** (feito sobre o edital de 2022, com atualização grátis pelo novo em preparo)**:** 110 capítulos e 1.060 itens comentados no formato Certo ou Errado, mais 2 simulados de 70 itens. De R$ 47 por R$ 37 com o cupom SEEDF37 até 31/12/2026. [Ver o curso](/seedf-professor-2026/)
+**Curso ESCUDO Professor SEEDF Básicos e Complementares em PDF** (já atualizado pelo Edital nº 50/2026)**:** 118 capítulos e 1.140 itens comentados no formato Certo ou Errado, mais 2 simulados de 70 itens. De R$ 57 por R$ 47 com o cupom SEEDF47 até 08/03/2027. [Ver o curso](/seedf-professor-2026/)
 
 ## O que é o concurso da SEEDF para Professor?
 
@@ -125,7 +125,7 @@ O programa está no item 22 do edital. Só vale a legislação em vigor até 22/
 
 ## E para quem é de Pedagogia?
 
-O curso **Pedagogia SEEDF Específicos** foi escrito para os Específicos do componente de maior número de vagas, com base no programa do cargo Atividades de 2022, e será atualizado pelo edital novo. São 30 capítulos e 290 itens comentados, de R$ 47 por R$ 37 com o cupom PEDSEEDF37 até 31/12/2026. No edital de 2026, o programa de Pedagogia detalha a prática na Educação Infantil e os conteúdos do 1º ao 5º ano, e a atualização vai seguir esse texto. [Ver o curso de Pedagogia](/seedf-pedagogia-2026/)
+O curso **Pedagogia SEEDF Específicos** cobre o programa próprio do componente de maior número de vagas, já pelo Edital nº 50/2026, que detalha a prática na Educação Infantil e os conteúdos do 1º ao 5º ano. São 41 capítulos e 400 itens comentados, de R$ 57 por R$ 47 com o cupom PEDSEEDF47 até 08/03/2027. Os Básicos, os Complementares e a parte comum dos Específicos estão no curso de Professor: quem é de Pedagogia leva os dois. [Ver o curso de Pedagogia](/seedf-pedagogia-2026/)
 
 ## Como estudar para a Quadrix, que usa Certo ou Errado?
 

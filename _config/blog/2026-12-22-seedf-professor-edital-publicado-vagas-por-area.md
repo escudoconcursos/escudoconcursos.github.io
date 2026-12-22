@@ -85,7 +85,7 @@ Sim. O concurso inteiro soma 10.604 vagas, com 2.650 imediatas. Além de Profess
 
 Baixe o edital, ache o seu código no item 4.1.1 e o requisito no item 2.1. Se tiver direito à isenção, separe os documentos agora, porque o prazo é de só dois dias. No estudo, comece pelos Complementares: são 40 itens iguais para todas as áreas, com muita norma recente. Só cai a legislação em vigor até a publicação do edital.
 
-O [guia do concurso SEEDF Professor](../../concurso-seedf-professor/) reúne cronograma, requisitos e o programa resumido. O [curso de Básicos e Complementares](/seedf-professor-2026/?src=blog-seedf-professor-edital-publicado-vagas-por-area) foi feito sobre o edital de 2022, e a atualização pelo programa novo está em preparo, sem custo para quem já comprou.
+O [guia do concurso SEEDF Professor](../../concurso-seedf-professor/) reúne cronograma, requisitos e o programa resumido. O [curso de Básicos e Complementares](/seedf-professor-2026/?src=blog-seedf-professor-edital-publicado-vagas-por-area) já está atualizado pelo programa novo, sem custo para quem tinha comprado a versão anterior.
 
 ## Perguntas frequentes
 
