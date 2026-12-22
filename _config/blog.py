@@ -12,6 +12,7 @@ Cabeçalho:
     atualizado_em: 2026-11-08
     curso_id: pmesp-soldado-2026            (opcional: caixa do curso no fim e link no guia)
     guia: concurso-pm-sp                     (opcional)
+    fonte_imprensa: sim                      (opcional: notícia sem documento oficial; muda a caixa de fontes e a do autor)
     fontes: [{"nome": "Edital DP-4/321/26 (DOESP 05/11/2026)", "url": "https://..."}]
     rascunho: sim                            (opcional: não publica)
 Saída:
@@ -178,7 +179,7 @@ def credito_html(f, adaptada):
     return "<figcaption>%s</figcaption>" % txt
 
 
-def fontes_html(fontes):
+def fontes_html(fontes, imprensa=False):
     if not fontes:
         return ""
     itens = []
@@ -189,7 +190,7 @@ def fontes_html(fontes):
             nome, url = str(f), ""
         itens.append('<li><a href="%s" rel="nofollow noopener" target="_blank">%s</a></li>' % (html.escape(url, quote=True), html.escape(nome))
                      if url else "<li>%s</li>" % html.escape(nome))
-    return '<aside class="blog-fontes"><h2>Fonte oficial</h2><ul>%s</ul></aside>' % "".join(itens)
+    return '<aside class="blog-fontes"><h2>%s</h2><ul>%s</ul></aside>' % ("Fontes" if imprensa else "Fonte oficial", "".join(itens))
 
 
 def monta_post(meta, corpo):
@@ -265,7 +266,12 @@ def monta_post(meta, corpo):
     outros = [m for m in TODOS if m["slug"] != slug and (m.get("guia") == meta.get("guia") or m.get("tipo") == tipo)][:3]
     if outros:
         leia = '<h2 id="leia-tambem">Leia também</h2><ul class="blog-lista">%s</ul>' % "".join(item_lista(m, "../") for m in outros)
-    relacionados = AUTOR_HTML + leia + '<p class="rodape-links">%s</p>' % " · ".join(rel)
+    autor = AUTOR_HTML
+    if meta.get("fonte_imprensa"):  # notícia ainda sem documento oficial (22/12/2026)
+        autor = autor.replace("Todo texto aqui sai do edital e dos documentos oficiais, com o link da fonte no fim.",
+                              "Esta notícia usa informação da imprensa especializada, ainda sem documento oficial, com o link de cada fonte acima.")
+        assert autor != AUTOR_HTML
+    relacionados = autor + leia + '<p class="rodape-links">%s</p>' % " · ".join(rel)
 
     org = {"@type": "Organization", "name": "ESCUDO Concursos", "url": BASE,
            "legalName": CFG.get("razao_social"), "taxID": CFG.get("cnpj"), "sameAs": [INSTA],
@@ -300,7 +306,7 @@ def monta_post(meta, corpo):
         "{{trilha}}": trilha, "{{h1}}": html.escape(h1), "{{selo}}": '<span class="blog-selo">%s</span>' % html.escape(selo),
         "{{atualizado}}": datas, "{{artigo}}": artigo, "{{faq}}": faq_html,
         "{{tw_card}}": "summary_large_image",
-        "{{og_imagem}}": '<meta property="og:image" content="%scapa.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">' % url, "{{fontes}}": fontes_html(meta.get("fontes")),
+        "{{og_imagem}}": '<meta property="og:image" content="%scapa.jpg">\n<meta property="og:image:width" content="1200">\n<meta property="og:image:height" content="630">' % url, "{{fontes}}": fontes_html(meta.get("fontes"), bool(meta.get("fonte_imprensa"))),
         "{{relacionados}}": relacionados, "{{raiz}}": "../../",
     }
     trocas.update(rodape_trocas())
