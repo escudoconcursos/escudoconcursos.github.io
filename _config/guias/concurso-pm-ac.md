@@ -1,19 +1,19 @@
 ---
 slug: concurso-pm-ac
-titulo_seo: "Concurso PM-AC Soldado 2026: edital previsto e o que cai"
-descricao: "Concurso PM-AC Soldado 2026: o edital novo ainda não saiu. Veja a prova do último edital (IBADE, 60 questões), os requisitos da lei e como estudar desde já."
-h1: "Concurso PM-AC Soldado 2026: edital ainda não publicado, prova do último edital e requisitos da lei"
+titulo_seo: "Concurso PM-AC Soldado: Idecan é a banca, edital previsto"
+descricao: "Concurso PM-AC Soldado: Idecan contratado, edital ainda não saiu. Veja a prova do último edital (IBADE, 60 questões), os requisitos da lei e como estudar desde já."
+h1: "Concurso PM-AC Soldado 2026: Idecan contratado, edital ainda não publicado e o que cai"
 curso_id: "pmac-soldado-2026"
 orgao: Polícia Militar do Estado do Acre (PMAC)
-banca: "a definir (o último edital de Soldado, de 2017, foi do IBADE)"
+banca: "Idecan (contratado em 13/11/2026; o último edital de Soldado, de 2017, foi do IBADE)"
 situacao: "edital previsto"
-atualizado_em: 2026-11-20
-fontes: ["Edital nº 001 SGA/PMAC, de 02/03/2017, Aluno Soldado (IBADE), com Anexos I e II", "Lei Complementar estadual nº 164/2006 (Estatuto dos Militares do Estado do Acre), texto vigente em 10/11/2026 no Portal da Legislação do Estado do Acre, e alterações", "Diário Oficial do Estado do Acre, conferido até a edição nº 14.390, de 10/11/2026", "Supremo Tribunal Federal, ADI 7.557 (andamento no portal do STF)"]
+atualizado_em: 2026-12-22
+fontes: ["Edital nº 001 SGA/PMAC, de 02/03/2017, Aluno Soldado (IBADE), com Anexos I e II", "Lei Complementar estadual nº 164/2006 (Estatuto dos Militares do Estado do Acre), texto vigente em 10/11/2026 no Portal da Legislação do Estado do Acre, e alterações", "Diário Oficial do Estado do Acre, conferido até a edição nº 14.390, de 10/11/2026", "Portaria SEAD nº 1037, de 16/11/2026 (gestor e fiscal do Contrato nº 55/2026 com o Idecan), Diário Oficial do Estado do Acre nº 14.395, de 17/11/2026", "Supremo Tribunal Federal, ADI 7.557 (andamento no portal do STF)"]
 ---
 
-A Polícia Militar do Estado do Acre ainda não publicou o edital do novo concurso para Soldado. Em 10/11/2026, o Diário Oficial do Estado não trazia edital novo, e por isso não há vagas, banca, taxa, inscrições nem data de prova oficiais. Este guia mostra o que a lei já fixa para o cargo e o que o último edital de Soldado (2017, IBADE) cobrou, para quem quer estudar desde já.
+A Polícia Militar do Estado do Acre ainda não publicou o edital do novo concurso para Soldado. A banca já está contratada: o Idecan tem o Contrato nº 55/2026, assinado em 13/11/2026 e com vigência de 24 meses, para organizar os concursos da PMAC e do Corpo de Bombeiros, como registra a Portaria SEAD nº 1037, no Diário Oficial do Estado nº 14.395, de 17/11/2026. Inscrições e data de prova só saem no edital. Este guia mostra o que a lei já fixa para o cargo e o que o último edital de Soldado (2017, IBADE) cobrou, para quem quer estudar desde já.
 
-> **Resposta rápida:** pré-edital. Sem edital novo de Soldado no Diário Oficial do Estado do Acre, sem vagas, banca ou datas oficiais. Pela lei do Estatuto (LC 164/2006), o ingresso exige diploma de nível superior, no máximo 32 anos na inscrição e altura mínima de 1,60 m (homens) e 1,55 m (mulheres). Referência de estudo: Edital nº 001 SGA/PMAC/2017 (IBADE), com 60 questões de A a E, 100 pontos e mínimo de 50%.
+> **Resposta rápida:** pré-edital. Sem edital novo de Soldado no Diário Oficial do Estado do Acre, sem datas de inscrição ou de prova. Banca contratada: Idecan (Contrato nº 55/2026). Pela lei do Estatuto (LC 164/2006), o ingresso exige diploma de nível superior, no máximo 32 anos na inscrição e altura mínima de 1,60 m (homens) e 1,55 m (mulheres). Referência de estudo: Edital nº 001 SGA/PMAC/2017 (IBADE), com 60 questões de A a E, 100 pontos e mínimo de 50%.
 
 **Curso ESCUDO PM/AC Soldado 2026 em PDF:** 95 capítulos e 470 questões comentadas, com o Estatuto dos Militares do Acre e 2 simulados de 60 questões. De R$ 47 por R$ 37 com o cupom PMAC37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. [Ver o curso](/pmac-soldado-2026/)
 
@@ -23,11 +23,11 @@ A Polícia Militar do Estado do Acre ainda não publicou o edital do novo concur
 
 O dia a dia do cargo, segundo o último edital, é a dedicação integral ao serviço de polícia ostensiva e preservação da ordem pública, com instruções, ações e operações, patrulhamento, diligências, formaturas, escalas ordinárias, extraordinárias e especiais, em turnos variáveis e em todo o território do Estado do Acre.
 
-O que ainda **não** existe é o edital do concurso novo. Em 10/11/2026 não havia ato de abertura no Diário Oficial do Estado, e as chamadas de 2026 que aparecem lá dizem respeito ao concurso anterior. Por isso, todo número abaixo marcado como "2017" vem do último edital de Soldado (Edital nº 001 SGA/PMAC, de 02/03/2017, executado pelo IBADE) e **pode mudar** no edital novo.
+O que ainda **não** existe é o edital do concurso novo. Até 22/12/2026 não achamos ato de abertura, e as chamadas de 2026 que aparecem lá dizem respeito ao concurso anterior. Por isso, todo número abaixo marcado como "2017" vem do último edital de Soldado (Edital nº 001 SGA/PMAC, de 02/03/2017, executado pelo IBADE) e **pode mudar** no edital novo.
 
 ## Quantas vagas e qual o salário?
 
-**Concurso novo:** número de vagas, remuneração e banca só saem no edital. Não há valor oficial para citar hoje.
+**Concurso novo:** a banca é o Idecan. O governo anunciou 262 vagas de aluno soldado em 25/05/2026, mas portais de concurso citam números diferentes a partir dos documentos da contratação. O número que vale, e a remuneração, só saem no edital.
 
 **Edital de 2017 (referência):**
 
@@ -114,21 +114,24 @@ Pelo edital de 2017, depois da prova objetiva vinham a prova de aptidão física
 
 ## Como estudar antes do edital?
 
-A banca do concurso novo não está definida, então não há perfil seguro. O que o programa de 2017 mostra é uma prova de letra de lei e de conteúdo local, com pontuação desigual. Um plano em quatro passos:
+A banca do concurso novo é o Idecan, mas o programa ainda não saiu. O que o programa de 2017 mostra é uma prova de letra de lei e de conteúdo local, com pontuação desigual. Um plano em quatro passos:
 
 1. **Comece pelo Estatuto e por Língua Portuguesa.** Valiam 50 dos 100 pontos em 2017 e ainda fazem parte do que a lei exige que o candidato domine.
 2. **Dê espaço ao Acre.** História e Geografia do Acre exige leitura própria, com a nomenclatura oficial, por exemplo para o relevo e a hidrografia.
 3. **Não zere nenhuma disciplina.** Matemática e Informática, mesmo com poucos pontos, eliminavam se zeradas.
 4. **Faça questões e releia os comentários.** Entender por que cada alternativa errada erra vale mais do que decorar o gabarito.
 
-Quando o edital sair, confira a banca, o programa (o que entrou e o que saiu), a escolaridade exigida e a data de corte da legislação.
+Quando o edital sair, confira o programa (o que entrou e o que saiu), a escolaridade exigida e a data de corte da legislação.
 
 **Curso ESCUDO PM/AC Soldado 2026 em PDF:** 95 capítulos, 470 questões comentadas e 2 simulados de 60 questões, no quadro da prova de 2017. De R$ 47 por R$ 37 com o cupom PMAC37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. Quando o edital novo sair, o programa será conferido item por item. [Ver o curso](/pmac-soldado-2026/)
 
 ## Perguntas frequentes
 
 ### Já saiu o edital da PM-AC para Soldado?
-Não. Em 10/11/2026 o Diário Oficial do Estado do Acre não trazia edital novo de Soldado, e não há banca, vagas, inscrições nem data de prova oficiais.
+Não. Até 22/12/2026 não achamos edital publicado. A banca já foi contratada, e as inscrições e a data da prova só saem no edital.
+
+### Qual é a banca do concurso da PM-AC?
+O Idecan. O Contrato nº 55/2026 foi assinado em 13/11/2026 e vale para os concursos da PMAC e do Corpo de Bombeiros do Acre. Em 2017 a banca foi o IBADE.
 
 ### Qual é a escolaridade exigida?
 O edital de 2017 pedia nível médio, mas a LC 164/2006, art. 11, VIII, exige hoje diploma de nível superior. O edital novo vai confirmar.
@@ -145,4 +148,4 @@ Pelo edital de 2017, no mínimo 50% dos pontos da objetiva, 50 de 100, sem nota 
 ### Vale a pena estudar antes do edital?
 O programa de 2017 é a melhor referência disponível, e o Estatuto, o Português e o Acre tendem a se repetir. Isso só se confirma com o edital novo, então reserve tempo para ajustar.
 
-*Material independente, sem vínculo com a Polícia Militar do Estado do Acre nem com a banca. Atualizado em 20/11/2026 com base no Edital nº 001 SGA/PMAC/2017 e na LC 164/2006. Confirme sempre as datas no Diário Oficial do Estado do Acre.*
+*Material independente, sem vínculo com a Polícia Militar do Estado do Acre nem com a banca. Atualizado em 22/12/2026 com base no Edital nº 001 SGA/PMAC/2017, na LC 164/2006 e na Portaria SEAD nº 1037/2026. Confirme sempre as datas no Diário Oficial do Estado do Acre.*
