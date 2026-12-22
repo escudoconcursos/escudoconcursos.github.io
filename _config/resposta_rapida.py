@@ -96,6 +96,13 @@ RAPIDAS = {
         "prova": "São 80 questões de 4 alternativas (A a D), de 1 ponto cada: 30 de Conhecimentos Gerais, com mínimo de 15, e 50 de Conhecimentos Específicos, com mínimo de 25. O curso em PDF da ESCUDO cobre os Conhecimentos Gerais, com 62 capítulos, 610 questões comentadas e 2 simulados, e tem 7 dias de garantia pela Hotmart. Os específicos e a discursiva ficam fora.",
         "curso": "62 capítulos, 610 questões comentadas e 2 simulados",
     },
+    "pgeba-analista-juridico-2027": {
+        "nome": "PGE-BA Analista de Procuradoria, Apoio Jurídico",
+        "quando": "A prova objetiva (de manhã) e a Discursiva (à tarde) do concurso de Analista de Procuradoria, Apoio Jurídico, da Procuradoria Geral do Estado da Bahia estão previstas para 25/04/2027, em Salvador, aplicadas pela FCC (Edital SAEB nº 06/2026, publicado no Diário Oficial do Estado em 19/12/2026). As inscrições vão de 11/01 a 19/02/2027.",
+        "vagas": "São 33 vagas (21 de ampla concorrência, 2 para pessoas com deficiência e 10 para negros), para bacharéis em Direito. A remuneração inicial informada no edital é de R$ 5.534,14, e a taxa de inscrição é de R$ 190,00.",
+        "prova": "São 40 questões de Conhecimentos Gerais e 60 de Conhecimentos Específicos, todas de 5 alternativas, de A a E, valendo 1 ponto cada, sem desconto por erro, com mínimo de 70 pontos no total da objetiva. A Discursiva é uma Redação de 20 a 30 linhas, de 0 a 100, também com mínimo de 70. O curso em PDF da ESCUDO cobre o programa e a Redação, com 240 capítulos e 1.180 questões comentadas, e tem 7 dias de garantia pela Hotmart.",
+        "curso": "240 capítulos e 1.180 questões comentadas",
+    },
     "pgeba-assistente-procuradoria-2027": {
         "nome": "PGE-BA Assistente de Procuradoria",
         "quando": "A prova objetiva (de manhã) e a Discursiva (à tarde) do concurso de Assistente de Procuradoria da Procuradoria Geral do Estado da Bahia estão previstas para 25/04/2027, em Salvador, aplicadas pela FCC (Edital SAEB nº 06/2026, publicado no Diário Oficial do Estado em 19/12/2026). As inscrições vão de 11/01 a 19/02/2027.",

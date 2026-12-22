@@ -903,6 +903,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "pgeba-analista-juridico-2027",
+      "atalho": "pgeba-juridico",
+      "carreira": "administrativo",
+      "tema": "tema-ultramar",
+      "tag": "PGE-BA 2027 · FCC",
+      "titulo": "Analista de Procuradoria, Apoio Jurídico, da PGE-BA",
+      "itens": [
+        "240 capítulos e 1.180 questões comentadas",
+        "Leis da Bahia, Tributário do Estado e Redação"
+      ],
+      "imagem": "assets/img/produto-pgeba-analista-juridico-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Analista de Procuradoria, Apoio Jurídico, PGE-BA 2027, 240 capítulos e 1.180 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "PGEBAJUR37",
+        "preco": 37,
+        "ate": "2027-02-19"
+      },
+      "inscricoes_ate": "2027-02-19",
+      "prova": "2027-04-25",
+      "link": "pgeba-analista-juridico-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "pgeba-assistente-procuradoria-2027",
       "atalho": "pgeba",
       "carreira": "administrativo",

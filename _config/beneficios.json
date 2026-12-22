@@ -866,6 +866,33 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "pgeba-analista-juridico-2027": [
+  {
+   "item": "Direito Administrativo com as leis da Bahia e a PGE-BA:",
+   "img": "assets/img/pgeba-juridico/b-especificos",
+   "alt": "Sumário de Direito Administrativo, leis da Bahia e PGE, com 47 capítulos"
+  },
+  {
+   "item": "Direito Constitucional com a Constituição da Bahia:",
+   "img": "assets/img/pgeba-juridico/b-bahia",
+   "alt": "Sumário de Direito Constitucional e Constituição da Bahia, com 29 capítulos"
+  },
+  {
+   "item": "Tributário com a legislação da Bahia:",
+   "img": "assets/img/pgeba-juridico/b-tributario",
+   "alt": "Sumário de Direito Tributário e legislação tributária da Bahia, com 15 capítulos"
+  },
+  {
+   "item": "A Redação da PGE-BA:",
+   "img": "assets/img/pgeba-juridico/b-redacao",
+   "alt": "Capítulo 29, temas e modelos comentados para a Redação"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/pgeba-juridico/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  }
+ ],
  "pgeba-assistente-procuradoria-2027": [
   {
    "item": "Direito Administrativo com as leis da Bahia e a PGE-BA:",
