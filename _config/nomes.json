@@ -52,6 +52,7 @@
     "eam-aprendiz-marinheiro-2027": {"sigla": "EAM", "cargo": "Aprendiz-Marinheiro", "uf": "BR", "ano": "2027"},
     "seecdf-planejamento-urbano-gerais-2027": {"sigla": "SEEC-DF", "cargo": "Planejamento Urbano (Conhecimentos Gerais)", "uf": "DF", "ano": "2027", "banca": "Instituto Consulpam", "situacao": "edital publicado"},
     "pgeba-analista-juridico-2027": {"sigla": "PGE-BA", "cargo": "Analista de Procuradoria, Apoio Jurídico", "uf": "BA", "ano": "2027"},
+    "pgeba-analista-administrativo-2027": {"sigla": "PGE-BA", "cargo": "Analista de Procuradoria, Apoio Administrativo", "uf": "BA", "ano": "2027"},
     "pgeba-assistente-procuradoria-2027": {"sigla": "PGE-BA", "cargo": "Assistente de Procuradoria", "uf": "BA", "ano": "2027"},
     "pref-sjp-agente-administrativo-2027": {"sigla": "São José dos Pinhais", "cargo": "Agente Administrativo", "uf": "PR", "ano": "2027"},
     "agente-administrativo-curitiba-2026": {"sigla": "Curitiba", "cargo": "Agente Administrativo", "uf": "PR"},

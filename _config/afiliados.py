@@ -52,6 +52,7 @@ RECRUTAMENTO = {
     "eam-aprendiz-marinheiro-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/2082E109052123",
     "seecdf-planejamento-urbano-gerais-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/0054S109114964",
     "pgeba-analista-juridico-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/0648P109117282",
+    "pgeba-analista-administrativo-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/1070P109118365",
     "pgeba-assistente-procuradoria-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/8628P109109828",
     "pref-sjp-agente-administrativo-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/0429A108949360",
     "agente-administrativo-curitiba-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/1323C108255689",

@@ -927,6 +927,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "pgeba-analista-administrativo-2027",
+      "atalho": "pgeba-administrativo",
+      "carreira": "administrativo",
+      "tema": "tema-carvao",
+      "tag": "PGE-BA 2027 · FCC",
+      "titulo": "Analista de Procuradoria, Apoio Administrativo, da PGE-BA",
+      "itens": [
+        "166 capítulos e 810 questões comentadas",
+        "Leis da Bahia, Administração, Contabilidade e Redação"
+      ],
+      "imagem": "assets/img/produto-pgeba-analista-administrativo-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Analista de Procuradoria, Apoio Administrativo, PGE-BA 2027, 166 capítulos e 810 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "PGEBAADM37",
+        "preco": 37,
+        "ate": "2027-02-19"
+      },
+      "inscricoes_ate": "2027-02-19",
+      "prova": "2027-04-25",
+      "link": "pgeba-analista-administrativo-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "pgeba-assistente-procuradoria-2027",
       "atalho": "pgeba",
       "carreira": "administrativo",
