@@ -839,6 +839,60 @@
    "alt": "Sumário geral clicável da apostila"
   }
  ],
+ "anpd-especialista-direito-2027": [
+  {
+   "item": "Proteção de Dados e ECA Digital em 24 capítulos:",
+   "img": "assets/img/anpd-direito/b-pd",
+   "alt": "Sumário de Proteção de Dados e ECA Digital"
+  },
+  {
+   "item": "Noções de Direito Administrativo em 27 capítulos:",
+   "img": "assets/img/anpd-direito/b-adm",
+   "alt": "Sumário de Noções de Direito Administrativo"
+  },
+  {
+   "item": "Regulação e agências reguladoras em 14 capítulos:",
+   "img": "assets/img/anpd-direito/b-reg",
+   "alt": "Sumário de Regulação e agências reguladoras"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/anpd-direito/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "2 simulados inéditos",
+   "img": "assets/img/anpd-direito/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
+ "anpd-especialista-qualquer-formacao-2027": [
+  {
+   "item": "Proteção de Dados e ECA Digital em 24 capítulos:",
+   "img": "assets/img/anpd-qualquer/b-pd",
+   "alt": "Sumário de Proteção de Dados e ECA Digital"
+  },
+  {
+   "item": "Gestão Pública em 15 capítulos:",
+   "img": "assets/img/anpd-qualquer/b-gestao",
+   "alt": "Sumário de Gestão Pública"
+  },
+  {
+   "item": "Políticas Públicas Digitais em 9 capítulos:",
+   "img": "assets/img/anpd-qualquer/b-politicas",
+   "alt": "Sumário de Políticas Públicas Digitais"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/anpd-qualquer/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "2 simulados inéditos",
+   "img": "assets/img/anpd-qualquer/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
  "seecdf-planejamento-urbano-gerais-2027": [
   {
    "item": "Legislação do DF em 9 capítulos:",

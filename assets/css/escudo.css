@@ -505,6 +505,8 @@ a.chip{text-decoration:none}
 /* carvao, PGE-BA Analista de Procuradoria, Apoio Administrativo (22/12/2026) */
 .tema-carvao{--c:#4A5568; --cb:#A0AEC0; --cbtn1:#4A5568; --cbtn2:#2D3748; --cd:#2D3748; --cbtn-txt:#fff}
 .tema-malva{--c:#B07AA1; --cb:#D9B0CF; --cbtn1:#93608A; --cbtn2:#77476B; --cd:#77476B; --cbtn-txt:#fff}
+.tema-ametista{--c:#9D7BE8; --cb:#CFBBF7; --cbtn1:#6241B0; --cbtn2:#6241B0; --cd:#6241B0; --cbtn-txt:#fff}
+.tema-lazuli{--c:#6C8CFF; --cb:#BFCBFF; --cbtn1:#3A52B8; --cbtn2:#3A52B8; --cd:#3A52B8; --cbtn-txt:#fff}
 .tema-concreto{--c:#A8A29A; --cb:#D6D2CB; --cbtn1:#7A736A; --cbtn2:#6B655D; --cd:#6B655D; --cbtn-txt:#fff}
 /* pantanal, TRT-23/MT Técnico Judiciário Administrativo (17/12/2026): botão verde pantanal com texto branco */
 .tema-pantanal{--c:#34A04F; --cb:#85D79A; --cbtn1:#34A04F; --cbtn2:#1F6B33; --cd:#1F6B33; --cbtn-txt:#fff}

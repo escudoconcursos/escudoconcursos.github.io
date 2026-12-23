@@ -883,6 +883,44 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "anpd-especialista-direito-2027",
+      "atalho": "anpd",
+      "carreira": "administrativo",
+      "tema": "tema-lazuli",
+      "tag": "ANPD 2027 · Cebraspe",
+      "titulo": "ANPD Especialista: Direito",
+      "itens": [
+        "129 capítulos, 1.250 itens comentados e 2 simulados",
+        "Objetivas e discursiva em 18/04/2027"
+      ],
+      "imagem": "assets/img/produto-anpd-especialista-direito-2027.webp",
+      "alt": "Curso em PDF ESCUDO: ANPD Especialista, Direito",
+      "preco": 59.9,
+      "inscricoes_ate": "2027-01-25",
+      "prova": "2027-04-18",
+      "link": "anpd-especialista-direito-2027/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "anpd-especialista-qualquer-formacao-2027",
+      "atalho": "anpdqf",
+      "carreira": "administrativo",
+      "tema": "tema-ametista",
+      "tag": "ANPD 2027 · Cebraspe",
+      "titulo": "ANPD Especialista: Qualquer Formação",
+      "itens": [
+        "138 capítulos, 1.340 itens comentados e 2 simulados",
+        "Objetivas e discursiva em 18/04/2027"
+      ],
+      "imagem": "assets/img/produto-anpd-especialista-qualquer-formacao-2027.webp",
+      "alt": "Curso em PDF ESCUDO: ANPD Especialista, Qualquer Formação",
+      "preco": 59.9,
+      "inscricoes_ate": "2027-01-25",
+      "prova": "2027-04-18",
+      "link": "anpd-especialista-qualquer-formacao-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "seecdf-planejamento-urbano-gerais-2027",
       "atalho": "seecdf",
       "carreira": "administrativo",

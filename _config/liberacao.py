@@ -61,6 +61,8 @@ SIMULADO2 = {
     "oficial-justica-tjsp-2026": "em 07/03/2027, 7 dias antes da prova, para o último teste.",
     "assistente-administrativo-contagem-2026": "em 17/01/2027, 7 dias antes da prova, para o último teste.",
     "seecdf-planejamento-urbano-gerais-2027": "em 18/04/2027, 7 dias antes da prova, para o último teste.",
+    "anpd-especialista-direito-2027": "em 11/04/2027, 7 dias antes da prova, para o último teste.",
+    "anpd-especialista-qualquer-formacao-2027": "em 11/04/2027, 7 dias antes da prova, para o último teste.",
     "ses-df-especialista-saude-2027": "60 dias após a compra, para o último teste.",
     "pref-sjp-agente-administrativo-2027": "60 dias após a compra, para o último teste.",
     "agente-administrativo-curitiba-2026": "em 06/12/2026, 7 dias antes da prova, para o último teste.",

@@ -89,6 +89,20 @@ RAPIDAS = {
         "prova": "São 50 questões de 2 pontos, em 4 horas: 15 de Língua Portuguesa, 15 de Matemática, 15 de Ciências (Física e Química) e 5 de Inglês. Fica eliminado quem tirar menos de 40 de 100 pontos ou zero em qualquer disciplina. O curso em PDF da ESCUDO cobre as 5 disciplinas, com 93 capítulos e 543 questões comentadas, e tem 7 dias de garantia pela Hotmart.",
         "curso": "93 capítulos e 543 questões comentadas",
     },
+    "anpd-especialista-direito-2027": {
+        "nome": "ANPD Especialista, Direito",
+        "quando": "As provas objetivas e a discursiva do concurso da ANPD para Especialista em Regulação de Proteção de Dados estão previstas para 18/04/2027, à tarde, com 5 horas, nas 27 capitais, pelo Cebraspe (Edital nº 1/2026, de 18/12/2026). As inscrições vão de 28/12/2026 a 25/01/2027.",
+        "vagas": "São 25 vagas para a formação Direito, com exigência de graduação em Direito, e remuneração de R$ 17.726,42. A taxa de inscrição é de R$ 160,00, com pagamento até 19/02/2027.",
+        "prova": "A P1, de conhecimentos gerais, tem 50 itens certo ou errado (mínimo de 10 pontos) e a P2, de específicos, 70 (mínimo de 21), com 36 no conjunto. A discursiva, com redação e questão, vale 40 pontos (mínimo de 20). O curso em PDF da ESCUDO tem 129 capítulos, 1.250 itens comentados e 2 simulados, com 7 dias de garantia pela Hotmart.",
+        "curso": "129 capítulos, 1.250 itens comentados e 2 simulados",
+    },
+    "anpd-especialista-qualquer-formacao-2027": {
+        "nome": "ANPD Especialista, Qualquer Formação",
+        "quando": "As provas objetivas e a discursiva do concurso da ANPD para Especialista em Regulação de Proteção de Dados estão previstas para 18/04/2027, à tarde, com 5 horas, nas 27 capitais, pelo Cebraspe (Edital nº 1/2026, de 18/12/2026). As inscrições vão de 28/12/2026 a 25/01/2027.",
+        "vagas": "São 10 vagas para a formação Qualquer Área de Formação, com exigência de curso superior em qualquer área, e remuneração de R$ 17.726,42. A taxa de inscrição é de R$ 160,00, com pagamento até 19/02/2027.",
+        "prova": "A P1, de conhecimentos gerais, tem 50 itens certo ou errado (mínimo de 10 pontos) e a P2, de específicos, 70 (mínimo de 21), com 36 no conjunto. A discursiva, com redação e questão, vale 40 pontos (mínimo de 20). O curso em PDF da ESCUDO tem 138 capítulos, 1.340 itens comentados e 2 simulados, com 7 dias de garantia pela Hotmart.",
+        "curso": "138 capítulos, 1.340 itens comentados e 2 simulados",
+    },
     "seecdf-planejamento-urbano-gerais-2027": {
         "nome": "SEEC-DF Planejamento Urbano e Infraestrutura",
         "quando": "A prova objetiva e a discursiva do concurso da SEEC-DF, carreira Planejamento Urbano e Infraestrutura, estão previstas para 25/04/2027, em Brasília (Analista-Técnico de manhã e Analista-Especialista à tarde), aplicadas pelo Instituto Consulpam (Edital nº 001/2026-SEEC, de 21/12/2026). As inscrições vão de 14/01 a 05/02/2027.",
