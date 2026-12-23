@@ -12,7 +12,7 @@ ficha: 38-Aparecida-GO-Educacao
 capa_titulo: "PE-I Pedagogia Aparecida: o que estudar"
 capa_destaque: "até 09/12"
 valido_ate: 2026-12-09
-resumo: [["Cargo", "Profissional da Educação I (PE-I), Pedagogia, Secretaria Municipal de Educação"], ["Banca", "Instituto Verbena/UFG"], ["Vagas", "1.056 imediatas e 5.280 de cadastro de reserva"], ["Vencimento", "R$ 4.508,28 por 30 horas semanais"], ["Inscrições", "até 17h de 09/12/2026, boleto de R$ 150,00 pago até 09/12"], ["Prova", "31/01/2027, à tarde: 50 questões e redação em 4 h 30 min"]]
+resumo: [["Cargo", "Profissional da Educação I (PE-I), Pedagogia, Secretaria Municipal de Educação"], ["Banca", "Instituto Verbena/UFG"], ["Vagas", "1.056 imediatas e 1.056 de cadastro de reserva"], ["Vencimento", "R$ 4.508,28 por 30 horas semanais"], ["Inscrições", "até 17h de 09/12/2026, boleto de R$ 150,00 pago até 09/12"], ["Prova", "31/01/2027, à tarde: 50 questões e redação em 4 h 30 min"]]
 calculado: ["07/12", "13/12", "14/12", "20/12", "21/12", "27/12", "28/12", "03/01", "04/01", "10/01", "11/01", "17/01", "18/01", "24/01", "25/01", "30/01", "8 semanas", "27", "45", "6 pontos"]
 fontes: [{"nome": "Edital de Abertura nº 01/2026, de 30/09/2026, Prefeitura de Aparecida de Goiânia e Instituto Verbena/UFG (Quadro 4, item 8, Quadro 7 e Anexo IV)", "url": "https://www.institutoverbena.ufg.br/"}]
 ---
@@ -44,7 +44,7 @@ A nota final do PE-I é **45% da objetiva, 45% da redação e 10% dos títulos**
 | Coerência e coesão | 20 |
 | Adequação ao tema | 40 |
 
-O tema sozinho vale 40 pontos, e fuga ao tema zera o texto. Qualquer assinatura ou marca fora do lugar também zera, porque a correção é anônima. Só tem a redação corrigida quem passou na objetiva e ficou dentro do corte: 7.130 candidatos na ampla concorrência, 1.905 entre os negros e 480 entre as pessoas com deficiência.
+O tema sozinho vale 40 pontos, e fuga ao tema zera o texto. Qualquer assinatura ou marca fora do lugar também zera, porque a correção é anônima. Só tem a redação corrigida quem passou na objetiva e ficou dentro do corte: 2.380 candidatos na ampla concorrência, 635 entre os negros e 160 entre as pessoas com deficiência.
 
 Os títulos valem os outros 10%, e só um conta. Uma especialização de 360 horas na área de Educação vale 60 dos 100 pontos da prova de títulos, ou 6 pontos na nota final. Quem tem o certificado já deve deixá-lo à mão para o envio de 15/04 a 19/04/2027.
 

@@ -1,7 +1,7 @@
 ---
 slug: concurso-gcm-angra-dos-reis
 titulo_seo: "Guarda Municipal Angra dos Reis 2026: 200 vagas e R$ 3.872,27"
-descricao: "Concurso da Guarda Civil Municipal de Angra dos Reis/RJ 2026: 200 vagas, R$ 3.872,27, banca IDIB, prova adiada para 31/01/2027. Veja o que cai."
+descricao: "Concurso da Guarda Civil Municipal de Angra dos Reis/RJ 2026: 200 vagas, R$ 3.872,27, banca IDIB, inscrições até 05/01 e prova em 31/01/2027. Veja o que cai."
 h1: "Concurso GCM Angra dos Reis 2026: 200 vagas, R$ 3.872,27 e prova do IDIB em 31/01/2027"
 curso_id: gcm-angra-dos-reis-2026
 orgao: Prefeitura de Angra dos Reis/RJ (Guarda Civil Municipal)
@@ -9,12 +9,12 @@ banca: IDIB (Instituto de Desenvolvimento Institucional Brasileiro)
 situacao: edital aberto
 data_prova: 2027-01-31
 atualizado_em: 2026-12-23
-fontes: ["Edital nº 01/2026 da Prefeitura de Angra dos Reis/RJ, publicado em 18/11/2026, com os Anexos I, II e V", "Retificação nº 01 ao Edital nº 01/2026, de 01/12/2026: prova em 31/01/2027 e jornada de 35 horas semanais"]
+fontes: ["Edital nº 01/2026 da Prefeitura de Angra dos Reis/RJ, publicado em 18/11/2026, com os Anexos I, II e V", "Retificação nº 01 ao Edital nº 01/2026, de 01/12/2026: prova em 31/01/2027 e jornada de 35 horas semanais", "Retificação nº 02 ao Edital nº 01/2026, de 22/12/2026: inscrições até 05/01/2027, isenção reaberta em 24/12/2026 e locais de prova em 22/01/2027"]
 ---
 
-O concurso da Guarda Civil Municipal de Angra dos Reis/RJ abriu 200 vagas imediatas e um cadastro de reserva de 250 para Guarda Civil Municipal, com vencimento de R$ 3.872,27 mais 30% de adicional de periculosidade. A banca é o IDIB e as inscrições terminaram em 21 de dezembro de 2026. A prova objetiva e a redação são no mesmo dia, 31 de janeiro de 2027 (a Retificação nº 01 adiou a data, que era 24 de janeiro), e o programa traz um conteúdo que só a cidade de Angra pede: o setor nuclear.
+O concurso da Guarda Civil Municipal de Angra dos Reis/RJ abriu 200 vagas imediatas e um cadastro de reserva de 250 para Guarda Civil Municipal, com vencimento de R$ 3.872,27 mais 30% de adicional de periculosidade. A banca é o IDIB e as inscrições foram prorrogadas até 5 de janeiro de 2027. A prova objetiva e a redação são no mesmo dia, 31 de janeiro de 2027 (a Retificação nº 01 adiou a data, que era 24 de janeiro), e o programa traz um conteúdo que só a cidade de Angra pede: o setor nuclear.
 
-> **Resposta rápida:** 200 vagas imediatas mais 250 no cadastro de reserva, vencimento de R$ 3.872,27 com 30% de periculosidade, ensino médio e CNH categoria AB. Banca IDIB, Edital nº 01/2026. Inscrições de 18/11 a 21/12/2026, taxa de R$ 133,00. Prova objetiva com 60 questões de cinco alternativas e redação em 31/01/2027, à tarde, com mínimo de 40 pontos de 80 na objetiva.
+> **Resposta rápida:** 200 vagas imediatas mais 250 no cadastro de reserva, vencimento de R$ 3.872,27 com 30% de periculosidade, ensino médio e CNH categoria AB. Banca IDIB, Edital nº 01/2026. Inscrições de 18/11/2026 a 05/01/2027 (prazo prorrogado), taxa de R$ 133,00. Prova objetiva com 60 questões de cinco alternativas e redação em 31/01/2027, à tarde, com mínimo de 40 pontos de 80 na objetiva.
 
 **Curso ESCUDO GCM Angra dos Reis 2026 em PDF:** 102 capítulos e 490 questões comentadas, lei da guarda, setor nuclear, redação e 2 simulados. R$ 47. [Ver o curso](/gcm-angra-dos-reis-2026/)
 
@@ -55,13 +55,15 @@ O edital fixa só a idade mínima: não há limite máximo. A taxa de inscriçã
 
 ## Qual é o cronograma?
 
-As inscrições terminaram em 21 de dezembro de 2026, com boleto até 22 de dezembro. As datas abaixo são as da Retificação nº 01, de 01/12/2026.
+As inscrições foram prorrogadas até 5 de janeiro de 2027, com boleto até 6 de janeiro. O pedido de isenção reabre só em 24 de dezembro de 2026. As datas abaixo são as da Retificação nº 02, de 22/12/2026.
 
 | Etapa | Data |
 |---|---|
-| Inscrições | 18/11 a 21/12/2026 (boleto até 22/12) |
-| Pedido de isenção da taxa | 18 e 19/11/2026 |
-| Divulgação dos locais de prova | 15/01/2027 |
+| Inscrições | 18/11/2026 a 05/01/2027 (boleto até 06/01/2027) |
+| Pedido de isenção da taxa | reaberto só em 24/12/2026 |
+| Resultado definitivo da isenção | 04/01/2027 |
+| Resultado definitivo das inscrições | 18/01/2027 |
+| Divulgação dos locais de prova | 22/01/2027 |
 | Prova objetiva e redação | 31/01/2027, à tarde: portões das 12h às 13h, prova das 13h às 18h |
 | Gabarito preliminar | 01/02/2027 |
 | Recurso contra o gabarito preliminar | 02 e 03/02/2027 |
@@ -136,7 +138,7 @@ Treine sempre com cinco alternativas, como na prova. Acompanhe o site do IDIB e 
 ## Perguntas frequentes
 
 ### Até quando posso me inscrever no concurso da GCM de Angra dos Reis?
-As inscrições terminaram em 21 de dezembro de 2026, e o boleto podia ser pago até 22 de dezembro.
+Até 5 de janeiro de 2027, com boleto até 6 de janeiro. O prazo anterior terminava em 21 de dezembro de 2026.
 
 ### Quando é a prova da GCM de Angra dos Reis?
 A prova objetiva e a redação são em 31 de janeiro de 2027, à tarde, das 13h às 18h, com portões abertos das 12h às 13h.
@@ -153,4 +155,4 @@ Fazer menos de 40 pontos de 80, menos de 1 ponto em qualquer disciplina de Conhe
 ### Precisa de CNH?
 Sim. O Anexo I exige a Carteira Nacional de Habilitação na categoria AB, além do ensino médio completo.
 
-*Material independente, sem vínculo com a Prefeitura de Angra dos Reis, com a Guarda Civil Municipal nem com o IDIB. Atualizado em 23/12/2026 com base no Edital nº 01/2026 e na Retificação nº 01.*
+*Material independente, sem vínculo com a Prefeitura de Angra dos Reis, com a Guarda Civil Municipal nem com o IDIB. Atualizado em 23/12/2026 com base no Edital nº 01/2026 e nas Retificações nº 01 e nº 02.*

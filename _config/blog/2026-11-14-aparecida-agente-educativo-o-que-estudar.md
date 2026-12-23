@@ -31,7 +31,7 @@ O Quadro 3 do Edital nº 01/2026 dá peso diferente a cada matéria. Uma questã
 | Realidade de Goiás e de Aparecida | 2 | 2 | 4 |
 | **Total** | **40** | | **100** |
 
-Para seguir no concurso é preciso fazer pelo menos 50 pontos no total. O edital não fixa nota mínima por matéria e o erro não desconta, então nenhuma questão deve ficar em branco. Um exemplo da conta: 6 acertos em Português (24 pontos) e 13 em Específicos (26 pontos) já somam 50, sem contar Lógica e Realidade. Só que 50 pontos não garantem lugar: quem fica além de vagas mais cadastro de reserva (9.978 candidatos) é reprovado, então a meta real é bem mais alta.
+Para seguir no concurso é preciso fazer pelo menos 50 pontos no total. O edital não fixa nota mínima por matéria e o erro não desconta, então nenhuma questão deve ficar em branco. Um exemplo da conta: 6 acertos em Português (24 pontos) e 13 em Específicos (26 pontos) já somam 50, sem contar Lógica e Realidade. Só que 50 pontos não garantem lugar: quem fica além de vagas mais cadastro de reserva (3.326 candidatos) é reprovado, então a meta real é bem mais alta.
 
 ## O que estudar em Conhecimentos Específicos, item por item
 

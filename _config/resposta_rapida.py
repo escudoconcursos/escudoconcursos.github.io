@@ -238,7 +238,7 @@ RAPIDAS = {
     },
     "gcm-angra-dos-reis-2026": {
         "nome": "GCM Angra dos Reis Guarda Civil Municipal",
-        "quando": "A prova objetiva e a redação do concurso da Guarda Civil Municipal de Angra dos Reis são em 31/01/2027, à tarde, aplicadas pelo IDIB (Retificação nº 01 do Edital nº 01/2026, que adiou a data anterior, 24/01/2027). As inscrições terminaram em 21/12/2026.",
+        "quando": "A prova objetiva e a redação do concurso da Guarda Civil Municipal de Angra dos Reis são em 31/01/2027, à tarde, aplicadas pelo IDIB (Retificação nº 01 do Edital nº 01/2026, que adiou a data anterior, 24/01/2027). As inscrições vão até 05/01/2027 (Retificação nº 02).",
         "vagas": "São 200 vagas e 250 de cadastro de reserva, com vencimento de R$ 3.872,27 mais 30% de adicional de periculosidade, nível médio com CNH categoria AB e jornada de 35 horas semanais.",
         "prova": "A prova objetiva tem 60 questões de múltipla escolha com cinco alternativas, de A a E, e vale 80 pontos, com peso 2 nos Conhecimentos Específicos. É preciso fazer 50% dos pontos, 1 ponto em cada disciplina dos Conhecimentos Gerais e 2 nos Específicos. A redação vale de 0 a 30 pontos.",
         "curso": "102 capítulos, 490 questões comentadas, redação e 2 simulados de 60 questões",
@@ -253,7 +253,7 @@ RAPIDAS = {
     "agente-educativo-aparecida-2026": {
         "nome": "Aparecida de Goiânia Agente Educativo",
         "quando": "A prova objetiva do concurso de Agente Educativo de Aparecida de Goiânia é em 31/01/2027, de manhã (Edital de Abertura nº 01/2026).",
-        "vagas": "São 1.663 vagas imediatas e 8.315 de cadastro de reserva, com vencimento de R$ 3.070,76.",
+        "vagas": "São 1.663 vagas imediatas e 1.663 de cadastro de reserva, com vencimento de R$ 3.070,76.",
         "prova": "São 40 questões de múltipla escolha com quatro alternativas, de A a D, sem desconto por resposta errada e sem redação para Agente Educativo.",
         "curso": "81 capítulos, 400 questões comentadas e 2 simulados",
     },

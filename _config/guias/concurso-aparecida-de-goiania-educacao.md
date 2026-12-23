@@ -14,13 +14,13 @@ fontes: ["Edital de Abertura nº 01/2026, de 30/09/2026 (Instituto Verbena/UFG)"
 
 A Prefeitura de Aparecida de Goiânia abriu o Edital nº 01/2026 para a Secretaria Municipal de Educação, com banca do Instituto Verbena/UFG. Dois cargos concentram 2.719 das 2.956 vagas imediatas: Agente Educativo (nível médio) e Professor PE-I Pedagogia (nível superior). As inscrições terminaram em 15/12/2026, e a prova dos dois cargos é no mesmo domingo, 31/01/2027, em turnos diferentes.
 
-> **Resposta rápida:** Agente Educativo tem 1.663 vagas e vencimento de R$ 3.070,76; PE-I Pedagogia tem 1.056 vagas e vencimento de R$ 4.508,28. Os dois têm jornada de 30 horas e cadastro de reserva de cinco vezes as vagas. A inscrição foi de 09/11 a 15/12/2026 (taxa de R$ 130,00 para Agente e R$ 150,00 para PE-I). A prova é em 31/01/2027: Agente de manhã, PE-I à tarde.
+> **Resposta rápida:** Agente Educativo tem 1.663 vagas e vencimento de R$ 3.070,76; PE-I Pedagogia tem 1.056 vagas e vencimento de R$ 4.508,28. Os dois têm jornada de 30 horas e cadastro de reserva igual ao número de vagas. A inscrição foi de 09/11 a 15/12/2026 (taxa de R$ 130,00 para Agente e R$ 150,00 para PE-I). A prova é em 31/01/2027: Agente de manhã, PE-I à tarde.
 
 **Cursos ESCUDO para este concurso, em PDF:** [Agente Educativo](/agente-educativo-aparecida-2026/) (81 capítulos e 400 questões comentadas) e [Professor PE-I Pedagogia](/pedagogia-aparecida-2026/) (110 capítulos e 520 questões comentadas, mais redação). Cada curso custa R$ 47.
 
 ## O que é o concurso da Educação de Aparecida de Goiânia?
 
-É um concurso da Prefeitura Municipal para formar quadro e cadastro de reserva em 11 cargos da Secretaria de Educação: o Auxiliar de Secretaria, o Agente Educativo e nove cargos de Profissional da Educação I (PE-I), entre eles Pedagogia. O total é de 2.956 vagas imediatas e 14.780 de cadastro de reserva. A validade é de dois anos, prorrogável uma vez.
+É um concurso da Prefeitura Municipal para formar quadro e cadastro de reserva em 11 cargos da Secretaria de Educação: o Auxiliar de Secretaria, o Agente Educativo e nove cargos de Profissional da Educação I (PE-I), entre eles Pedagogia. O total é de 2.956 vagas imediatas e 3.903 de cadastro de reserva (Edital Complementar nº 1, de 09/11/2026). A validade é de dois anos, prorrogável uma vez.
 
 O **Agente Educativo** trabalha com a criança no dia a dia do CMEI e da escola: recebe e entrega os alunos às famílias, acompanha lanche, banho, almoço, escovação e sono, conduz brincadeiras e dá apoio individual a quem precisa na higiene, na alimentação e na locomoção. O **PE-I Pedagogia** dá aulas na Educação Infantil e nos anos iniciais do Ensino Fundamental e pode atuar no suporte pedagógico direto (direção, coordenação, orientação).
 
@@ -28,10 +28,10 @@ O **Agente Educativo** trabalha com a criança no dia a dia do CMEI e da escola:
 
 | Cargo | Ampla | Negros (20%) | PcD (5%) | Vagas imediatas | Cadastro de reserva |
 |---|---|---|---|---|---|
-| Agente Educativo | 1.246 | 333 | 84 | 1.663 | 8.315 |
-| PE-I Pedagogia | 792 | 211 | 53 | 1.056 | 5.280 |
+| Agente Educativo | 1.246 | 333 | 84 | 1.663 | 1.663 |
+| PE-I Pedagogia | 792 | 211 | 53 | 1.056 | 1.056 |
 
-O vencimento é de **R$ 3.070,76** para Agente Educativo e de **R$ 4.508,28** para PE-I Pedagogia, ambos para 30 horas semanais. Há um corte de aprovados: quem fica além de vagas mais cadastro de reserva (9.978 no Agente e 6.336 em Pedagogia) é reprovado, mesmo com a nota mínima.
+O vencimento é de **R$ 3.070,76** para Agente Educativo e de **R$ 4.508,28** para PE-I Pedagogia, ambos para 30 horas semanais. Há um corte de aprovados: quem fica além de vagas mais cadastro de reserva (3.326 no Agente e 2.112 em Pedagogia) é reprovado, mesmo com a nota mínima.
 
 ## Quem pode se inscrever?
 
@@ -79,7 +79,7 @@ A prova do Agente é de manhã, com 4 horas. A de PE-I é à tarde, com 4 horas 
 
 No Agente, a nota final é a da objetiva, e Português e Específicos somam 90 dos 100 pontos. Uma questão de Português vale o dobro de uma de Específicos. O desempate segue esta ordem: 60 anos ou mais, nota na objetiva, em Específicos, em Português, em Raciocínio Lógico, em Realidade de Goiás, ter sido jurado e, por último, a maior idade.
 
-No **PE-I Pedagogia**, além da objetiva, há **redação** e **títulos**. A nota final é **45% da objetiva, 45% da redação e 10% dos títulos**. A redação é um texto dissertativo-argumentativo de até 30 linhas, a partir de uma coletânea, e vale 100 pontos (mínimo de 50). Os critérios são adequação à modalidade escrita (20), ao gênero textual (20), coerência e coesão (20) e adequação ao tema (40). Só é corrigida a redação de quem passou na objetiva e ficou dentro do corte: 7.130 de ampla concorrência, 1.905 de negros e 480 de PcD. Fuga ao tema, texto não apresentado, letra ilegível ou qualquer marca de identificação zeram a redação.
+No **PE-I Pedagogia**, além da objetiva, há **redação** e **títulos**. A nota final é **45% da objetiva, 45% da redação e 10% dos títulos**. A redação é um texto dissertativo-argumentativo de até 30 linhas, a partir de uma coletânea, e vale 100 pontos (mínimo de 50). Os critérios são adequação à modalidade escrita (20), ao gênero textual (20), coerência e coesão (20) e adequação ao tema (40). Só é corrigida a redação de quem passou na objetiva e ficou dentro do corte: 2.380 de ampla concorrência, 635 de negros e 160 de PcD. Fuga ao tema, texto não apresentado, letra ilegível ou qualquer marca de identificação zeram a redação.
 
 Os títulos valem 100 pontos, e só um deles conta: especialização de 360 horas ou mais vale 50 (área afim) ou 60 (Educação), mestrado vale 70 ou 80 e doutorado vale 90 ou 100. Quem não tem pós-graduação fica com zero nesses 10%, e a nota final máxima passa a ser 90. No desempate do PE-I, depois da idade de 60 anos ou mais, vem a nota da redação.
 
