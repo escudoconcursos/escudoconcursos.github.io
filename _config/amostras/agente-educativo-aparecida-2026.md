@@ -1,27 +1,27 @@
 ---
 curso_id: agente-educativo-aparecida-2026
 pdf: assets/amostras/agente-educativo-aparecida-2026.pdf
-atualizado_em: 2026-11-07
+atualizado_em: 2026-12-23
 ---
 
 ## Como é a prova e como usar esta apostila
 
-Esta apostila prepara você para o cargo de **Agente Educativo** da Prefeitura de Aparecida de Goiânia, aberto pelo **Edital de Abertura nº 01/2026**, de 30 de setembro de 2026, para a Secretaria Municipal de Educação. A banca é o **Instituto Verbena**, da Universidade Federal de Goiás. São 1.663 vagas imediatas, o maior número do edital, e uma prova só: 40 questões objetivas. Este capítulo mostra as regras do jogo, onde estão os pontos e como tirar o máximo de cada capítulo.
+Esta apostila prepara você para o cargo de **Agente Educativo** da Prefeitura de Aparecida de Goiânia, aberto pelo **Edital de Abertura nº 01/2026**, de 30 de setembro de 2026, para a Secretaria Municipal de Educação. A banca é o **Instituto Verbena**, da Universidade Federal de Goiás. São 1.663 vagas imediatas, o maior número do edital, e uma prova só: 40 questões objetivas. Os números já seguem os **Editais Complementares nº 1, de 09/11/2026, e nº 2, de 08/12/2026**. Este capítulo mostra as regras do jogo, onde estão os pontos e como tirar o máximo de cada capítulo.
 
 #### Mapa do capítulo
 
 **Agente Educativo de Aparecida de Goiânia 2026**
 
 - O cargo
-    - 1.663 vagas e 8.315 de cadastro de reserva
+    - 1.663 vagas e 1.663 de cadastro de reserva
     - R$ 3.070,76 por 30 horas semanais
-    - Magistério ou médio com extensão de 120 h
+    - ensino médio completo
 - A prova
     - 40 questões A a D, sem desconto por erro
     - 31/01/2027, manhã, 4 horas
 - O que elimina
     - menos de 50 dos 100 pontos
-    - ficar além do corte de 9.978 aprovados
+    - ficar além do corte de 3.326 aprovados
 - Onde estão os pontos
     - Português: 10 questões de 4 pontos
     - Específicos: 25 questões de 2 pontos
@@ -32,18 +32,18 @@ Esta apostila prepara você para o cargo de **Agente Educativo** da Prefeitura d
 
 #### O concurso em números
 
-O Agente Educativo trabalha com a criança no dia a dia do CMEI e da escola municipal: recebe e entrega as crianças às famílias, acompanha lanche, almoço, banho, escovação e sono, conduz brincadeiras e atividades, organiza materiais e dá apoio individual na higiene, na alimentação e na locomoção do aluno que precisa dele. É um cargo de cuidado e de educação ao mesmo tempo, e o programa da prova foi escrito para essa rotina.
+O Agente Educativo trabalha com a criança no dia a dia do CMEI e da escola municipal: recebe e entrega as crianças às famílias, acompanha lanche, almoço, banho, escovação, uso do banheiro, passeios e sono, ajuda no descanso e na higiene, organiza materiais e dá apoio individual na higiene, na alimentação e na locomoção do aluno com deficiência ou que precisa dele. O Edital Complementar nº 2 reescreveu essa descrição e tirou dela o planejamento e a realização de atividades pedagógicas. É um cargo de cuidado e de educação ao mesmo tempo, e o programa da prova, que não mudou, foi escrito para essa rotina.
 
 | Item | Agente Educativo |
 |---|---|
 | Vagas imediatas | 1.663 (1.246 de ampla concorrência, 333 para negros e 84 para pessoas com deficiência) |
-| Cadastro de reserva | 8.315 (cinco vezes as vagas) |
+| Cadastro de reserva | 1.663 (igual ao número de vagas; eram 8.315 antes do Edital Complementar nº 1) |
 | Vencimento e jornada | R$ 3.070,76, 30 horas semanais |
-| Escolaridade | Ensino Médio na modalidade Magistério, ou Ensino Médio com curso de extensão em educação de no mínimo 120 horas (de preferência em Educação Infantil) |
+| Escolaridade | ensino médio completo (Edital Complementar nº 2) |
 | Taxa | R$ 130,00 |
 | Regime | estatutário, com posse em até 30 dias, prorrogáveis por mais 30 |
 
-> ⚠️ **Pegadinha:** a escolaridade só é conferida na posse. Quem tem Pedagogia, mas não tem Magistério nem o curso de extensão de 120 horas, não tem garantia de ser aceito: o edital diz que a compatibilidade de formações é analisada caso a caso.
+> ⚠️ **Pegadinha:** o edital saiu exigindo Magistério ou ensino médio com curso de extensão em educação de 120 horas. O **Edital Complementar nº 2, de 08/12/2026, retirou essa exigência**: hoje basta o ensino médio completo, conferido na posse. Material antigo ainda traz a regra das 120 horas.
 
 As reservas são de **20% para negros** e **5% para pessoas com deficiência**. Quem pede tempo adicional na prova (uma hora e meia a mais, para deficiência, TDAH ou dislexia) passa pela avaliação biopsicossocial mesmo sem concorrer pela cota e é eliminado se não for enquadrado.
 
@@ -52,8 +52,8 @@ As reservas são de **20% para negros** e **5% para pessoas com deficiência**. 
 As datas do Anexo I são "previstas" e podem mudar por aviso ou edital complementar. Guarde as que exigem ação sua:
 
 1. 09 a 11/11/2026: pedido de isenção da taxa (só três dias)
-2. 09/11 a 09/12/2026: inscrição pelo Portal do candidato, até 17h do último dia
-3. 09/12/2026: último dia para pagar o boleto
+2. 09/11 a 15/12/2026: inscrição pelo Portal do candidato, até 17h do último dia
+3. 16/12/2026: último dia para pagar o boleto
 4. 26/01/2027: comunicado com o local e o horário da prova
 5. 31/01/2027, domingo, manhã: prova objetiva de 4 horas
 6. 01/02/2027: gabarito preliminar; recurso em 48 horas, sem contar dia não útil
@@ -62,7 +62,7 @@ As datas do Anexo I são "previstas" e podem mudar por aviso ou edital complemen
 
 A isenção vale para três casos: família no CadÚnico com renda por pessoa de até meio salário-mínimo, doador de sangue com doação nos 6 meses anteriores à publicação do edital e doador de medula óssea com doação nos 5 anos anteriores (o simples cadastro não vale). Pedir isenção não inscreve ninguém: a inscrição é um passo separado. E não deixe o boleto para o último dia, porque a confirmação do banco pode levar até 5 dias úteis.
 
-> 💡 **Dica:** a prova do Agente é de manhã e a de PE-I Pedagogia é à tarde, no mesmo domingo. O edital permite a inscrição em mais de um cargo quando os horários não se chocam, e esses dois não se chocam. Quem tem Pedagogia e Magistério pode disputar os dois, pagando as duas taxas.
+> 💡 **Dica:** a prova do Agente é de manhã e a de PE-I Pedagogia é à tarde, no mesmo domingo. O edital permite a inscrição em mais de um cargo quando os horários não se chocam, e esses dois não se chocam. Quem tem Pedagogia pode disputar os dois, pagando as duas taxas, desde que tenha feito as duas inscrições no prazo.
 
 #### A prova objetiva
 
@@ -79,7 +79,7 @@ As regras que decidem a sua nota:
 
 - **Não há desconto por erro.** Errada, em branco, rasurada ou com duas marcações vale zero. Marque todas.
 - **Elimina quem fizer menos de 50 pontos no total.** Não há mínimo por disciplina: dá para zerar uma e passar.
-- **O corte real é de 9.978 aprovados** (as vagas mais o cadastro de reserva, divididos entre as três listas). Quem fica além disso é reprovado, mesmo com 50 pontos ou mais.
+- **O corte real é de 3.326 aprovados** (as vagas mais o cadastro de reserva, divididos entre as três listas). Quem fica além disso é reprovado, mesmo com 50 pontos ou mais.
 - **Desempate, nesta ordem:** idade de 60 anos ou mais; maior nota na objetiva; em Conhecimentos Específicos; em Língua Portuguesa; em Raciocínio Lógico-Matemático; em Realidade de Goiás e de Aparecida; ter sido jurado no período previsto no edital; e, por fim, a maior idade.
 
 No dia, leve documento oficial com foto e caneta esferográfica azul ou preta de corpo transparente. Relógio de qualquer tipo, celular, lápis, borracha e marca-texto são proibidos. Há uma frase na capa do caderno que precisa ser copiada no cartão-resposta: deixar de copiar pode eliminar. Chegar depois do fechamento dos portões também elimina, e não há segunda chamada.
@@ -150,11 +150,11 @@ Leia o mapa antes da teoria. Na véspera, releia as revisões relâmpago e respo
 
 #### Revisão relâmpago
 
-- 1.663 vagas e 8.315 de cadastro de reserva; R$ 3.070,76 por 30 horas semanais.
-- Escolaridade: Magistério, ou Ensino Médio com extensão em educação de 120 horas, conferida na posse.
-- Inscrição de 09/11 a 09/12/2026; isenção só de 09 a 11/11/2026.
+- 1.663 vagas e 1.663 de cadastro de reserva; R$ 3.070,76 por 30 horas semanais.
+- Escolaridade: ensino médio completo, conferido na posse (Edital Complementar nº 2).
+- Inscrição de 09/11 a 15/12/2026; isenção só de 09 a 11/11/2026.
 - Prova em **31/01/2027**, domingo de manhã: 40 questões A a D em 4 horas, sem desconto por erro.
-- Elimina quem fizer menos de 50 pontos; não há mínimo por disciplina; o corte é de 9.978 aprovados.
+- Elimina quem fizer menos de 50 pontos; não há mínimo por disciplina; o corte é de 3.326 aprovados.
 - Português vale **4 pontos** por questão; Específicos, 2, mas tem 25 questões e desempata antes.
 - Português e Específicos somam 90 dos 100 pontos.
 

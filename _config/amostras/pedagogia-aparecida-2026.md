@@ -1,19 +1,19 @@
 ---
 curso_id: pedagogia-aparecida-2026
 pdf: assets/amostras/pedagogia-aparecida-2026.pdf
-atualizado_em: 2026-11-07
+atualizado_em: 2026-12-23
 ---
 
 ## Como é a prova e como usar esta apostila
 
-Esta apostila prepara você para o cargo de **Profissional da Educação I (PE-I), Pedagogia**, da Prefeitura de Aparecida de Goiânia, aberto pelo **Edital de Abertura nº 01/2026**, de 30 de setembro de 2026, para a Secretaria Municipal de Educação. A banca é o **Instituto Verbena**, da Universidade Federal de Goiás. São 1.056 vagas imediatas para professor da Educação Infantil e dos anos iniciais do Ensino Fundamental, e três provas que se somam: objetiva, redação e títulos. Este capítulo mostra as regras, o peso de cada fase e como usar a apostila.
+Esta apostila prepara você para o cargo de **Profissional da Educação I (PE-I), Pedagogia**, da Prefeitura de Aparecida de Goiânia, aberto pelo **Edital de Abertura nº 01/2026**, de 30 de setembro de 2026, para a Secretaria Municipal de Educação. A banca é o **Instituto Verbena**, da Universidade Federal de Goiás. São 1.056 vagas imediatas para professor da Educação Infantil e dos anos iniciais do Ensino Fundamental, e três provas que se somam: objetiva, redação e títulos. Os números já seguem os **Editais Complementares nº 1, de 09/11/2026, e nº 2, de 08/12/2026**. Este capítulo mostra as regras, o peso de cada fase e como usar a apostila.
 
 #### Mapa do capítulo
 
 **PE-I Pedagogia de Aparecida de Goiânia 2026**
 
 - O cargo
-    - 1.056 vagas e 5.280 de cadastro de reserva
+    - 1.056 vagas e 1.056 de cadastro de reserva
     - R$ 4.508,28 por 30 horas semanais
 - As três provas
     - objetiva: 50 questões A a D
@@ -36,20 +36,20 @@ O PE-I Pedagogia dá aulas na Educação Infantil e nos anos iniciais e pode exe
 | Item | PE-I Pedagogia |
 |---|---|
 | Vagas imediatas | 1.056 (792 de ampla concorrência, 211 para negros e 53 para pessoas com deficiência) |
-| Cadastro de reserva | 5.280 (cinco vezes as vagas) |
+| Cadastro de reserva | 1.056 (igual ao número de vagas; eram 5.280 antes do Edital Complementar nº 1) |
 | Vencimento e jornada | R$ 4.508,28, 30 horas semanais |
 | Escolaridade | licenciatura plena em Pedagogia com habilitação para a docência na Educação Infantil e nos anos iniciais do Ensino Fundamental |
 | Taxa | R$ 150,00 |
 | Regime | estatutário, com posse em até 30 dias, prorrogáveis por mais 30 |
 
-As reservas são de **20% para negros** e **5% para pessoas com deficiência**. O corte de aprovados é de **6.336** (vagas mais cadastro de reserva): quem fica além disso é reprovado, mesmo com nota mínima.
+As reservas são de **20% para negros** e **5% para pessoas com deficiência**. O corte de aprovados é de **2.112** (vagas mais cadastro de reserva): quem fica além disso é reprovado, mesmo com nota mínima.
 
 #### O calendário
 
 As datas do Anexo I são "previstas" e podem mudar por aviso ou edital complementar. O concurso de professor é longo porque tem três provas:
 
 1. 09 a 11/11/2026: pedido de isenção da taxa (só três dias)
-2. 09/11 a 09/12/2026: inscrição, até 17h do último dia, e boleto pago até 09/12
+2. 09/11 a 15/12/2026: inscrição, até 17h do último dia, e boleto pago até 16/12
 3. 31/01/2027, domingo, tarde: objetiva e redação, 4 horas e 30 minutos
 4. 01/03/2027: lista de quem terá a redação corrigida
 5. 12/04/2027: resultado final da redação
@@ -58,7 +58,7 @@ As datas do Anexo I são "previstas" e podem mudar por aviso ou edital complemen
 
 A isenção vale para família no CadÚnico com renda por pessoa de até meio salário-mínimo, doador de sangue (doação nos 6 meses anteriores à publicação do edital) e doador de medula óssea (doação nos 5 anos anteriores). O recurso contra gabarito e resultados é de 48 horas, sem contar dia não útil.
 
-> 💡 **Dica:** a prova de Agente Educativo é na manhã do mesmo domingo. Como os horários não se chocam, o edital permite fazer os dois cargos, pagando as duas taxas. O Agente exige Magistério ou Ensino Médio com extensão em educação de 120 horas; o diploma de Pedagogia sozinho não garante a posse nele.
+> 💡 **Dica:** a prova de Agente Educativo é na manhã do mesmo domingo. Como os horários não se chocam, o edital permite fazer os dois cargos, pagando as duas taxas. O Agente exige só o ensino médio completo desde o Edital Complementar nº 2, de 08/12/2026.
 
 #### A prova objetiva
 
@@ -90,7 +90,7 @@ A redação é **dissertativo-argumentativa**, com **no máximo 30 linhas**, sob
 
 Três regras fazem da redação uma prova à parte:
 
-- **Nem toda redação é corrigida.** Só a de quem passou na objetiva e ficou dentro do Quadro 5: em Pedagogia, **7.130 de ampla concorrência, 1.905 de negros e 480 de pessoas com deficiência**, com todos os empatados na última posição. Quem passou na objetiva, mas ficou fora desse número, está eliminado sem ter o texto lido.
+- **Nem toda redação é corrigida.** Só a de quem passou na objetiva e ficou dentro do Quadro 5: em Pedagogia, **2.380 de ampla concorrência, 635 de negros e 160 de pessoas com deficiência**, com todos os empatados na última posição. Quem passou na objetiva, mas ficou fora desse número, está eliminado sem ter o texto lido.
 - **O tema vale 40 dos 100 pontos**, o dobro de cada um dos outros critérios.
 - **Nota zero:** fuga ao tema, texto não apresentado, letra ilegível, assinatura, rubrica ou qualquer marca que identifique o candidato, e sair da sala levando o caderno de resposta.
 
@@ -117,11 +117,11 @@ A nota final é **45% da objetiva, mais 45% da redação, mais 10% dos títulos*
 **Desempate, nesta ordem:** idade de 60 anos ou mais; maior nota na **redação**; na objetiva; em Conhecimentos Específicos; em Língua Portuguesa; em Raciocínio Lógico-Matemático; em Realidade de Goiás e de Aparecida; nos títulos; ter sido jurado no período previsto no edital; e a maior idade. Depois da idade, a redação é o primeiro critério.
 
 1. Fez menos de 50 na objetiva? -> Eliminado
-2. Ficou fora do Quadro 5 (7.130 AC, 1.905 N, 480 PcD)? -> Eliminado sem a redação corrigida
+2. Ficou fora do Quadro 5 (2.380 AC, 635 N, 160 PcD)? -> Eliminado sem a redação corrigida
 3. Fugiu ao tema, se identificou ou ficou ilegível? -> Redação zero e eliminação
 4. Fez menos de 50 na redação? -> Eliminado
 5. Envia os títulos; nota final de 45%, 45% e 10%
-6. Ficou além dos 6.336 aprovados? -> Reprovado; dentro do corte, classificado
+6. Ficou além dos 2.112 aprovados? -> Reprovado; dentro do corte, classificado
 
 #### O que o programa cobra e o plano de estudo
 
@@ -172,7 +172,7 @@ Os quadros têm função fixa: 💡 **Dica** é atalho de raciocínio; ⚠️ **
 
 #### Revisão relâmpago
 
-- 1.056 vagas e 5.280 de cadastro de reserva; R$ 4.508,28 por 30 horas semanais.
+- 1.056 vagas e 1.056 de cadastro de reserva; R$ 4.508,28 por 30 horas semanais.
 - Prova em **31/01/2027**, domingo à tarde: 50 questões A a D e a redação em 4 horas e 30 minutos.
 - Objetiva: elimina abaixo de 50; Específicos vale 60 pontos; sem desconto por erro.
 - Redação: até 30 linhas, 100 pontos, mínimo de 50; o tema vale 40; corrigida só dentro do Quadro 5.
