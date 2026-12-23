@@ -1,20 +1,20 @@
 ---
 slug: concurso-gcm-parnaiba
-titulo_seo: "Concurso GCM Parnaíba 2027: 25 vagas, R$ 5.184 e prova"
-descricao: "Concurso Guarda Civil Municipal de Parnaíba/PI 2027: 25 vagas imediatas e 75 de cadastro, R$ 5.184,00, banca IGEDUC, inscrições até 01/03/2027 e prova em 11/04/2027."
-h1: "Concurso GCM Parnaíba 2027: 25 vagas, R$ 5.184,00 e prova do IGEDUC em 11/04/2027"
+titulo_seo: "Concurso GCM Parnaíba 2027: 25 vagas, R$ 5.187 e prova"
+descricao: "Concurso Guarda Civil Municipal de Parnaíba/PI 2027: 25 vagas imediatas e 75 de cadastro, R$ 5.187,20, banca IGEDUC, inscrições até 01/03/2027 e prova em 11/04/2027."
+h1: "Concurso GCM Parnaíba 2027: 25 vagas, R$ 5.187,20 e prova do IGEDUC em 11/04/2027"
 curso_id: gcm-parnaiba-2027
 orgao: Prefeitura Municipal de Parnaíba/PI (Guarda Civil Municipal)
 banca: Instituto IGEDUC
 situacao: edital aberto
 data_prova: 2027-04-11
-atualizado_em: 2026-12-02
-fontes: ["Edital nº 001/2026 do Concurso Público de Guarda Civil Municipal de Parnaíba/PI, banca Instituto IGEDUC (publicado em 30/11/2026 e retificado em 01/12/2026), com o Anexo I (requisitos), o Anexo II (conteúdo programático) e o Anexo III (cronograma)"]
+atualizado_em: 2026-12-23
+fontes: ["Edital nº 001/2026 do Concurso Público de Guarda Civil Municipal de Parnaíba/PI, banca Instituto IGEDUC (publicado em 30/11/2026 retificado em 01 e 02/12/2026 e atualizado em 16/12/2026), com o Anexo I (requisitos), o Anexo II (conteúdo programático) e o Anexo III (cronograma)"]
 ---
 
-O concurso da Guarda Civil Municipal de Parnaíba, no Piauí, abriu 100 vagas: 25 imediatas e 75 de cadastro de reserva, com remuneração inicial de R$ 5.184,00 e exigência de ensino médio completo e CNH nas categorias A e B. A banca é o Instituto IGEDUC, as inscrições vão até 1º de março de 2027 e a prova objetiva está prevista para 11 de abril de 2027. Um detalhe que decide muita gente: Legislação de Trânsito vale 25 dos 100 pontos e é o primeiro desempate depois da idade de 60 anos.
+O concurso da Guarda Civil Municipal de Parnaíba, no Piauí, abriu 100 vagas: 25 imediatas e 75 de cadastro de reserva, com remuneração inicial de R$ 5.187,20 e exigência de ensino médio completo e CNH nas categorias A e B. A banca é o Instituto IGEDUC, as inscrições vão até 1º de março de 2027 e a prova objetiva está prevista para 11 de abril de 2027. Um detalhe que decide muita gente: Legislação de Trânsito vale 25 dos 100 pontos e é o primeiro desempate depois da idade de 60 anos.
 
-> **Resposta rápida:** 25 vagas imediatas (10 de ampla concorrência, 5 para mulheres, 2 para pessoas com deficiência e 8 para pessoas negras) mais 75 no cadastro de reserva, remuneração inicial de R$ 5.184,00, ensino médio e CNH A e B, 40 horas semanais. Banca Instituto IGEDUC, Edital nº 001/2026. Inscrições até 01/03/2027, taxa de R$ 155,00. Prova objetiva prevista para 11/04/2027, com 60 questões de cinco alternativas (A a E) e mínimo de 60 pontos em 100.
+> **Resposta rápida:** 25 vagas imediatas (10 de ampla concorrência, 5 para mulheres, 2 para pessoas com deficiência e 8 para pessoas negras) mais 75 no cadastro de reserva, remuneração inicial de R$ 5.187,20, ensino médio e CNH A e B, 40 horas semanais. Banca Instituto IGEDUC, Edital nº 001/2026. Inscrições até 01/03/2027, taxa de R$ 155,00. Prova objetiva prevista para 11/04/2027, com 60 questões de cinco alternativas (A a E) e mínimo de 60 pontos em 100.
 
 **Curso ESCUDO GCM Parnaíba 2027 em PDF:** 148 capítulos e 735 questões comentadas, Trânsito em 28 capítulos, Lei Orgânica e Lei 1.989/2003. De R$ 47 por R$ 37 com o cupom PARNAIBA37 até 31/12/2026. [Ver o curso](/gcm-parnaiba-2027/)
 
@@ -33,7 +33,7 @@ A Prefeitura de Parnaíba publicou o Edital nº 001/2026 em 30 de novembro de 20
 | **Total imediato** | **25** |
 | Cadastro de reserva | 75 |
 
-A remuneração inicial é de R$ 5.184,00: vencimento-base de R$ 1.620,00, gratificação de função policial de R$ 2.430,00 e gratificação de risco de vida de R$ 1.134,00. A jornada é de 40 horas semanais, em plantão, com escalas que incluem noites, fins de semana e feriados.
+A remuneração inicial é de R$ 5.187,20: vencimento-base de R$ 1.621,00, gratificação de função policial de R$ 2.431,50 e gratificação de risco de vida de R$ 1.134,70. A jornada é de 40 horas semanais, em plantão, com escalas que incluem noites, fins de semana e feriados.
 
 ## Quem pode se inscrever?
 
@@ -45,8 +45,9 @@ Os requisitos incluem ensino médio completo, nacionalidade brasileira, pleno go
 |---|---|
 | Publicação do edital | 30/11/2026 (retificado em 01/12/2026) |
 | Pedido de isenção e impugnação | 30/11 a 04/12/2026 |
-| Resultado definitivo da isenção | 21/12/2026 |
+| Resultado da isenção | cronograma alterado em 16/12/2026: conferir na página do IGEDUC |
 | Inscrições | 30/11/2026 a 01/03/2027 |
+| Cartão de Confirmação de Inscrição | 17/03/2027 |
 | Prova objetiva (prevista) | 11/04/2027 |
 | Recurso contra o gabarito preliminar | 12 a 14/04/2027 |
 

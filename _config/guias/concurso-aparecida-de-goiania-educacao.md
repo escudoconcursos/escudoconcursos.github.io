@@ -8,15 +8,15 @@ orgao: Prefeitura de Aparecida de Goiânia (Secretaria Municipal de Educação)
 banca: Instituto Verbena/UFG
 situacao: edital aberto
 data_prova: 2027-01-31
-atualizado_em: 2026-11-07
-fontes: ["Edital de Abertura nº 01/2026, de 30/09/2026 (Instituto Verbena/UFG); sem retificação na página da banca em 08/10/2026"]
+atualizado_em: 2026-12-23
+fontes: ["Edital de Abertura nº 01/2026, de 30/09/2026 (Instituto Verbena/UFG)", "Edital Complementar nº 2, de 08/12/2026: inscrições até 15/12/2026 e ensino médio completo para Agente Educativo"]
 ---
 
-A Prefeitura de Aparecida de Goiânia abriu o Edital nº 01/2026 para a Secretaria Municipal de Educação, com banca do Instituto Verbena/UFG. Dois cargos concentram 2.719 das 2.956 vagas imediatas: Agente Educativo (nível médio) e Professor PE-I Pedagogia (nível superior). As inscrições abrem em 09/11/2026, e a prova dos dois cargos é no mesmo domingo, 31/01/2027, em turnos diferentes.
+A Prefeitura de Aparecida de Goiânia abriu o Edital nº 01/2026 para a Secretaria Municipal de Educação, com banca do Instituto Verbena/UFG. Dois cargos concentram 2.719 das 2.956 vagas imediatas: Agente Educativo (nível médio) e Professor PE-I Pedagogia (nível superior). As inscrições terminaram em 15/12/2026, e a prova dos dois cargos é no mesmo domingo, 31/01/2027, em turnos diferentes.
 
-> **Resposta rápida:** Agente Educativo tem 1.663 vagas e vencimento de R$ 3.070,76; PE-I Pedagogia tem 1.056 vagas e vencimento de R$ 4.508,28. Os dois têm jornada de 30 horas e cadastro de reserva de cinco vezes as vagas. A inscrição vai de 09/11 a 09/12/2026 (taxa de R$ 130,00 para Agente e R$ 150,00 para PE-I). A prova é em 31/01/2027: Agente de manhã, PE-I à tarde.
+> **Resposta rápida:** Agente Educativo tem 1.663 vagas e vencimento de R$ 3.070,76; PE-I Pedagogia tem 1.056 vagas e vencimento de R$ 4.508,28. Os dois têm jornada de 30 horas e cadastro de reserva de cinco vezes as vagas. A inscrição foi de 09/11 a 15/12/2026 (taxa de R$ 130,00 para Agente e R$ 150,00 para PE-I). A prova é em 31/01/2027: Agente de manhã, PE-I à tarde.
 
-**Cursos ESCUDO para este concurso, em PDF:** [Agente Educativo](/agente-educativo-aparecida-2026/) (81 capítulos e 400 questões comentadas) e [Professor PE-I Pedagogia](/pedagogia-aparecida-2026/) (110 capítulos e 520 questões comentadas, mais redação). Cada curso custa R$ 47, ou R$ 37 com o cupom AGENTE37 ou PEDAGOGIA37 até 09/12/2026.
+**Cursos ESCUDO para este concurso, em PDF:** [Agente Educativo](/agente-educativo-aparecida-2026/) (81 capítulos e 400 questões comentadas) e [Professor PE-I Pedagogia](/pedagogia-aparecida-2026/) (110 capítulos e 520 questões comentadas, mais redação). Cada curso custa R$ 47.
 
 ## O que é o concurso da Educação de Aparecida de Goiânia?
 
@@ -35,7 +35,7 @@ O vencimento é de **R$ 3.070,76** para Agente Educativo e de **R$ 4.508,28** pa
 
 ## Quem pode se inscrever?
 
-**Agente Educativo:** Ensino Médio na modalidade Magistério, ou Ensino Médio com curso de extensão em educação (de preferência em Educação Infantil) de no mínimo 120 horas. A formação só é conferida na posse. Quem tem Pedagogia, mas não tem Magistério nem a extensão, não tem garantia de ser aceito: o edital diz que a compatibilidade de formações é analisada caso a caso.
+**Agente Educativo:** ensino médio completo. O Edital Complementar nº 2, de 08/12/2026, retirou a exigência de Magistério ou de curso de extensão de 120 horas que estava no edital de abertura. A formação só é conferida na posse.
 
 **PE-I Pedagogia:** licenciatura plena em Pedagogia, com habilitação para a docência no Ensino Fundamental (séries iniciais) e na Educação Infantil.
 
@@ -49,8 +49,10 @@ As datas do edital são "previstas" e podem mudar por aviso ou edital complement
 |---|---|
 | Publicação do edital | 30/09/2026 |
 | Pedido de isenção da taxa | 09/11 a 11/11/2026 |
-| Inscrições (até 17h do último dia) | 09/11 a 09/12/2026 |
-| Último dia para pagar o boleto | 09/12/2026 |
+| Inscrições (até 17h do último dia) | 09/11 a 15/12/2026 (prorrogadas) |
+| Último dia para pagar o boleto | 15/12/2026 |
+| Resultado preliminar das inscrições | 22/12/2026 |
+| Resultado final das inscrições | 04/01/2027 |
 | Comunicado de local e horário | 26/01/2027 |
 | **Provas objetiva e redação** | **31/01/2027 (domingo)** |
 | Gabarito preliminar | 01/02/2027 |
@@ -98,7 +100,7 @@ Os títulos valem 100 pontos, e só um deles conta: especialização de 360 hora
 
 A legislação vale como estava em 30/09/2026: alterações posteriores não caem, salvo se o programa as listar.
 
-**Cursos ESCUDO em PDF:** o [curso de Agente Educativo](/agente-educativo-aparecida-2026/) tem 29 capítulos de Específicos e 14 de Realidade de Goiás e de Aparecida. O [curso de PE-I Pedagogia](/pedagogia-aparecida-2026/) tem 49 capítulos de Específicos e 5 de redação. R$ 47 cada um, ou R$ 37 com o cupom até 09/12/2026.
+**Cursos ESCUDO em PDF:** o [curso de Agente Educativo](/agente-educativo-aparecida-2026/) tem 29 capítulos de Específicos e 14 de Realidade de Goiás e de Aparecida. O [curso de PE-I Pedagogia](/pedagogia-aparecida-2026/) tem 49 capítulos de Específicos e 5 de redação. R$ 47 cada um.
 
 ## Quais são as outras etapas?
 
@@ -114,7 +116,7 @@ Para o Agente, a objetiva é a única fase de prova. Para o PE-I, vêm a redaç�
 
 Antes de se inscrever, acompanhe o site do Instituto Verbena: o edital permite retificações, e as datas podem mudar.
 
-**Cursos ESCUDO em PDF:** [Agente Educativo](/agente-educativo-aparecida-2026/) e [Professor PE-I Pedagogia](/pedagogia-aparecida-2026/), cada um com 2 simulados no formato da prova. R$ 47 cada, ou R$ 37 com o cupom AGENTE37 ou PEDAGOGIA37 até 09/12/2026.
+**Cursos ESCUDO em PDF:** [Agente Educativo](/agente-educativo-aparecida-2026/) e [Professor PE-I Pedagogia](/pedagogia-aparecida-2026/), cada um com 2 simulados no formato da prova. R$ 47 cada.
 
 ## Perguntas frequentes
 
@@ -122,13 +124,13 @@ Antes de se inscrever, acompanhe o site do Instituto Verbena: o edital permite r
 A prova é em 31/01/2027, domingo. O Agente Educativo faz a prova de manhã (4 horas) e o PE-I Pedagogia à tarde (4 horas e 30 minutos, com a redação). O local e o horário saem em comunicado de 26/01/2027.
 
 ### Qual o período de inscrição?
-De 09/11 até as 17h de 09/12/2026, com o boleto pago até 09/12. O pedido de isenção vai de 09/11 a 11/11/2026.
+As inscrições foram de 09/11 até as 17h de 15/12/2026, prorrogadas pelo Edital Complementar nº 2, com o boleto pago até o mesmo dia. O pedido de isenção foi de 09/11 a 11/11/2026.
 
 ### Qual é o salário?
 R$ 3.070,76 para Agente Educativo e R$ 4.508,28 para PE-I Pedagogia, ambos para 30 horas semanais.
 
 ### Dá para fazer os dois cargos?
-Sim. As provas são em turnos diferentes, então o edital permite. Você paga as duas taxas (R$ 280,00). Mas o Agente exige Magistério ou extensão de 120 horas em educação, e o diploma de Pedagogia sozinho não garante a posse.
+Sim. As provas são em turnos diferentes, então o edital permite. Você paga as duas taxas (R$ 280,00). Desde o Edital Complementar nº 2, o Agente exige só o ensino médio completo, e o PE-I, a licenciatura em Pedagogia. As inscrições já terminaram.
 
 ### Erro na prova desconta ponto?
 Não. Errada, em branco, rasurada ou com duas marcações vale zero. Marque todas.

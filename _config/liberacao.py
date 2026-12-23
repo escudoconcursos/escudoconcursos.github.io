@@ -47,7 +47,7 @@ SIMULADO2 = {
     "professor-geografia-seduc-ma-2026": "60 dias após a compra, a tempo do último teste antes da prova de 04/04/2027 (data fixa 28/03/2027 para quem compra a partir de 28/01/2027).",
     "professor-matematica-seduc-ma-2026": "60 dias após a compra, a tempo do último teste antes da prova de 04/04/2027.",
     "supervisao-escolar-seduc-ma-2026": "60 dias após a compra, a tempo do último teste antes da prova de 04/04/2027.",
-    "gcm-angra-dos-reis-2026": "em 17/01/2027, 7 dias antes da prova, para o último teste.",
+    "gcm-angra-dos-reis-2026": "em 17/01/2027, 14 dias antes da prova, para o último teste.",
     "agente-educativo-aparecida-2026": "em 24/01/2027, 7 dias antes da prova, para o último teste.",
     "pedagogia-aparecida-2026": "em 24/01/2027, 7 dias antes da prova, para o último teste.",
     "gcm-santana-2026": "em 10/01/2027, 7 dias antes da prova, para o último teste.",
