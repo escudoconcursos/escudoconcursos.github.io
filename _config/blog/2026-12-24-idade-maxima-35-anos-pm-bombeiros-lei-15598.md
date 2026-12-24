@@ -65,12 +65,14 @@ A lei entrou em vigor em 23/12/2026 e não traz regra para concurso em andamento
 | [PM-BA Soldado](/concurso-pm-ba/) | 30 anos (2022) | se mantém 30 ou passa a 35 |
 | [PM-PA Soldado](/concurso-pm-pa/) | 30 anos (2023) | se mantém 30 ou passa a 35 |
 | [PMMG Soldado](/concurso-pm-mg/) | 30 anos (2024) | se mantém 30 ou passa a 35 |
-| [PMERJ Soldado](/concurso-pm-rj/) | 32 anos (2023) | se mantém 32 ou passa a 35 |
+| [PMERJ Soldado](/concurso-pm-rj/) | 32 anos no edital de 2023, mas a lei estadual desse limite caiu na Justiça | qual limite o edital vai usar |
 | [CBM-ES Soldado](/concurso-cbm-es/) | 28 anos (2022) | se mantém 28 ou passa a 35 |
 | [PM-RR Soldado](/concurso-pm-rr/) | 35 anos na matrícula do curso (2018) | se a idade passa a contar na publicação do edital |
 | [Cadete do CBMERJ](/concurso-cadete-cbmerj/) | sem idade máxima no último edital | se passa a exigir no máximo 35 anos |
 
-Repare no último caso: onde não havia limite, a lei nova pode fechar a porta para quem já passou dos 35.
+No Rio de Janeiro, o Tribunal de Justiça declarou inconstitucional, em 06/10/2025, a Lei estadual nº 9.546/2022, que fixava os 32 anos para a PMERJ e o CBMERJ, [segundo a imprensa especializada](https://folha.qconcursos.com/n/concursos-cbmerj-e-pmerj-limite-de-idade-derrubado). Por isso o limite do próximo concurso de Soldado está em aberto.
+
+Repare no Cadete do CBMERJ: onde não havia limite, a lei nova pode fechar a porta para quem já passou dos 35.
 
 ## Quem já é militar tem limite de idade?
 

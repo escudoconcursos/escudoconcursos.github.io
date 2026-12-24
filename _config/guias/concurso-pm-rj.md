@@ -52,7 +52,7 @@ A isenção da taxa só valia para inscritos no CadÚnico de família de baixa r
 
 Os demais requisitos eram verificados no ingresso: ensino médio completo, Carteira Nacional de Habilitação (qualquer categoria, exceto somente a categoria A), quitação com as obrigações eleitorais (e militares, para os homens), ausência de antecedentes criminais (analisados caso a caso) e boa conduta. O exame antropométrico exigia altura mínima de 1,65 m para homens e 1,60 m para mulheres. Se o edital novo mudar idade, altura ou escolaridade, vale a regra nova.
 
-**Idade: o que muda com a Lei nº 15.598/2026.** Desde 23/12/2026, a Lei Orgânica Nacional das PMs e dos Bombeiros Militares (Lei nº 14.751/2023, art. 13, XI) fixa no máximo 35 anos na data da publicação do edital, ou 40 para oficiais médicos, de saúde e de outras especializações. A lei não diz se o estado pode manter um limite menor. Por isso, o limite de 32 anos do edital de 2023 continua sendo a referência até o edital novo sair, e é nele que você confere o limite e a data em que a idade é contada. [Entenda a lei](/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/).
+**Idade: o que muda com a Lei nº 15.598/2026.** Desde 23/12/2026, a Lei Orgânica Nacional das PMs e dos Bombeiros Militares (Lei nº 14.751/2023, art. 13, XI) fixa no máximo 35 anos na data da publicação do edital, ou 40 para oficiais médicos, de saúde e de outras especializações. A lei não diz se o estado pode manter um limite menor. E os 32 anos de 2023 já não são referência segura: segundo a imprensa especializada, o Tribunal de Justiça do Rio declarou inconstitucional, em 06/10/2025, a Lei estadual nº 9.546/2022, que fixava esse limite. Só o edital novo vai dizer o limite e a data em que a idade é contada. [Entenda a lei](/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/).
 
 ## Qual é o cronograma?
 
@@ -164,7 +164,7 @@ Não nas fontes oficiais usadas aqui. Em 20/11/2026 a referência é o Edital n�
 2.000 vagas para ambos os sexos: 1.400 de ampla concorrência, 400 para negros e indígenas e 200 para hipossuficiência econômica. Não houve reserva para pessoas com deficiência.
 
 ### Qual é a idade máxima?
-O edital de 2023 pedia no máximo 32 anos, contados até o primeiro dia de inscrição. Desde 23/12/2026, a Lei nº 15.598/2026 fixa no máximo 35 anos na publicação do edital, sem dizer se o estado pode manter limite menor. O edital novo vai definir.
+O edital de 2023 pedia no máximo 32 anos, contados até o primeiro dia de inscrição, mas a lei estadual desse limite foi declarada inconstitucional pelo Tribunal de Justiça do Rio em 2025, segundo a imprensa especializada. Desde 23/12/2026, a Lei nº 15.598/2026 fixa no máximo 35 anos na publicação do edital, sem dizer se o estado pode manter limite menor. O edital novo vai definir.
 
 ### Quanto paga o cargo de Soldado?
 O edital de 2023 informava R$ 2.956,41 para o Aluno Soldado durante o curso e R$ 5.233,88 depois da formação. Confira os valores no edital novo.
