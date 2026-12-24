@@ -98,6 +98,9 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - 16/01: GCM Salvador e GCM Santana, gabarito preliminar em 18/01/2027; GM Marabá e GM Pedra Branca, cartão com o local de prova em 18/01/2027.
 - 23/01: GM Marabá, gabarito preliminar em 25/01/2027 (GM São Gonçalo está com o cronograma suspenso).
 - 30/01: GCM Angra, gabarito preliminar em 01/02/2027 (a Retificação nº 01, de 01/12/2026, adiou a prova de 24/01 para 31/01/2027; reescrever gcm-angra-inscricoes-terminam-21-12).
+- 05/01: IFG Assistente, deferimento das inscrições em 06/01/2027 (reescrever ifg-assistente-inscricoes-terminam-23-12 em 06 ou 07/01).
+- 20/01: IFG Assistente, edital de horário e local da prova em 22/01/2027.
+- 13/02: IFG Assistente, prova em 14/02 e gabarito preliminar em 15/02/2027.
 - 15/03: GCM Parnaíba, Cartão de Confirmação com o local de prova em 17/03/2027.
 - 27/12: PC-AC, resultado preliminar da isenção reaberta em 29/12/2026 (Edital nº 002 SEAD/PCAC; reescrever pcac-inscricoes-abrem-11-11).
 - 17/02: PC-AC, locais de prova em 19/02/2027 (prova adiada para 28/02/2027 pelo Edital nº 002 SEAD/PCAC).

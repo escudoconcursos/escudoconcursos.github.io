@@ -1,22 +1,24 @@
 ---
 slug: bnb-analista-bancario-60-vagas-180-cadastro-fgv
 tipo: noticia
-titulo_seo: "Concurso BNB: 60 vagas de Analista Bancário e FGV cotada"
-descricao: "Portais citam termo de referência do BNB com 60 vagas imediatas e 180 de cadastro para Analista Bancário e a FGV como banca cotada. Nada é oficial ainda."
-h1: "Concurso BNB: 60 vagas imediatas e 180 de cadastro para Analista Bancário, com a FGV cotada"
+titulo_seo: "Concurso BNB: FGV anunciada em vídeo, falta ato oficial"
+descricao: "Presidente do BNB anunciou a FGV em vídeo de 22/12, já fora do ar. Imprensa cita 60 vagas e 180 de cadastro para Analista Bancário. Sem edital."
+h1: "Concurso BNB: presidente do banco anuncia a FGV em vídeo, mas falta a publicação oficial"
 publicado: 2026-12-22
-atualizado_em: 2026-12-22
+atualizado_em: 2026-12-24
 curso_id: bnb-analista-bancario-2027
-capa_titulo: "BNB: 60 vagas de Analista e FGV cotada"
-capa_destaque: "60 vagas"
+capa_titulo: "BNB: presidente anuncia a FGV"
+capa_destaque: "FGV"
 fonte_imprensa: sim
-resumo: [["Órgão", "Banco do Nordeste do Brasil (BNB)"], ["Cargo", "Analista Bancário, nível médio"], ["Vagas", "60 imediatas e 180 de cadastro de reserva, segundo a imprensa"], ["Banca", "FGV cotada, sem confirmação oficial"], ["Edital", "não publicado; a imprensa fala em 2027"], ["Salário", "R$ 3.788,16 no edital de 2024"]]
-fontes: [{"nome": "Gran: Concurso BNB, FGV pode ser nova banca, detalhes do termo de referência (22/12/2026)", "url": "https://blog.grancursosonline.com.br/concurso-banco-do-nordeste-banca-termo-referencia-2026/"}, {"nome": "Estratégia: Concurso Banco do Nordeste, distribuição das 744 vagas (22/12/2026)", "url": "https://concursos.estrategia.com/portal/concurso-banco-nordeste-2027-distribuicao-de-vagas/"}, {"nome": "JC Concursos: banca preliminarmente definida (03/12/2026)", "url": "https://jcconcursos.com.br/noticia/concursos/concurso-bnb-banca-para-nova-selecao-preliminarmente-definida-146929"}, {"nome": "Banco do Nordeste: Edital nº 1/2024, da Cesgranrio (oficial)", "url": "https://www.bnb.gov.br/documents/45807/5758094/Edital+n%C2%BA+1+-+Abertura+de+concurso+p%C3%BAblico+2024.pdf"}, {"nome": "FGV: Edital nº 1/2014 do Banco do Nordeste, retificado em 07/05/2014 (oficial)", "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_versao_bnb_2014_05_07.pdf"}]
+resumo: [["Órgão", "Banco do Nordeste do Brasil (BNB)"], ["Cargo", "Analista Bancário, nível médio"], ["Vagas", "60 imediatas e 180 de cadastro de reserva, segundo a imprensa"], ["Banca", "FGV, anunciada em vídeo pelo presidente do banco, segundo a imprensa; sem contrato publicado"], ["Edital", "não publicado; concurso anunciado para 2027"], ["Salário", "R$ 3.788,16 no edital de 2024"]]
+fontes: [{"nome": "Folha Dirigida: concurso BNB 2027, banca (22/12/2026, atualizada em 23/12/2026)", "url": "https://folha.qconcursos.com/n/concurso-bnb-2027-banca"}, {"nome": "Notícias Concursos: Banco do Nordeste anuncia FGV como banca (23/12/2026)", "url": "https://noticiasconcursos.com.br/banco-do-nordeste-anuncia-fgv-como-banca-para-concurso-com-744-oportunidades-de-niveis-medio-e-superior"}, {"nome": "Banco do Nordeste: página de empregados e concursos, conferida em 24/12/2026 (oficial, ainda sem concurso novo)", "url": "https://www.bnb.gov.br/acesso-a-informacao/empregados-e-concursos"}, {"nome": "Gran: Concurso BNB, FGV pode ser nova banca, detalhes do termo de referência (22/12/2026)", "url": "https://blog.grancursosonline.com.br/concurso-banco-do-nordeste-banca-termo-referencia-2026/"}, {"nome": "Estratégia: Concurso Banco do Nordeste, distribuição das 744 vagas (22/12/2026)", "url": "https://concursos.estrategia.com/portal/concurso-banco-nordeste-2027-distribuicao-de-vagas/"}, {"nome": "JC Concursos: banca preliminarmente definida (03/12/2026)", "url": "https://jcconcursos.com.br/noticia/concursos/concurso-bnb-banca-para-nova-selecao-preliminarmente-definida-146929"}, {"nome": "Banco do Nordeste: Edital nº 1/2024, da Cesgranrio (oficial)", "url": "https://www.bnb.gov.br/documents/45807/5758094/Edital+n%C2%BA+1+-+Abertura+de+concurso+p%C3%BAblico+2024.pdf"}, {"nome": "FGV: Edital nº 1/2014 do Banco do Nordeste, retificado em 07/05/2014 (oficial)", "url": "https://conhecimento.fgv.br/sites/default/files/concursos/edital_versao_bnb_2014_05_07.pdf"}]
 ---
 
-O próximo concurso do **Banco do Nordeste** deve ter **60 vagas imediatas e 180 de cadastro de reserva** para **Analista Bancário**, cargo de nível médio. Os números estão no termo de referência da contratação da banca, segundo portais de concurso que publicaram a distribuição em **22/12/2026**. A **FGV** passou a ser a banca cotada, no lugar da Cesgranrio.
+**Atualização em 24/12/2026:** quando este texto saiu, em 22/12, a FGV era só cotada. Depois disso, a imprensa registrou o anúncio feito pelo presidente do banco em vídeo.
 
-**Nada disso é oficial ainda.** O banco não publicou o edital, o termo de referência não está disponível para consulta e a banca não foi anunciada. Os números podem mudar.
+O presidente do **Banco do Nordeste**, Paulo Câmara, anunciou em vídeo, em **22/12/2026**, que o banco fará um novo concurso em **2027** e que a **FGV** será a banca, segundo a imprensa especializada. O vídeo saiu nas redes sociais do banco e foi retirado do ar pouco depois. Para **Analista Bancário**, cargo de nível médio, os portais citam **60 vagas imediatas e 180 de cadastro de reserva**.
+
+**Ainda falta o papel.** Até 24/12/2026 não achamos edital nem contrato com a FGV publicado, e a página de concursos do banco só lista seleções encerradas. O portal Notícias Concursos procurou o banco e não teve resposta. Banca e números ainda podem mudar.
 
 ## Quantas vagas terá cada cargo?
 
@@ -37,7 +39,15 @@ Para quem quer trabalhar numa agência do BNB, a conta fica menor do que se espe
 
 ## A banca será a FGV ou a Cesgranrio?
 
-Ainda não dá para cravar. Em 03/12/2026, a Cesgranrio era dada como definida em caráter preliminar. Em 22/12/2026, o Gran informou que a FGV assumiu a frente e que o contrato já estaria assinado, sem publicação oficial que comprove.
+Tudo aponta para a FGV, mas sem documento. Veja a ordem dos fatos:
+
+| Data | O que saiu |
+|---|---|
+| 03/12/2026 | A imprensa dava a Cesgranrio como definida em caráter preliminar |
+| 22/12/2026 | O presidente do banco anuncia a FGV em vídeo, ao lado da diretora de Administração, Ana Teresa de Carvalho; o vídeo sai do ar pouco depois |
+| 23/12/2026 | Portais procuram o banco para confirmar e não localizam o extrato da contratação |
+
+O que falta é o extrato do contrato ou uma nota do banco. É isso que transforma o anúncio em fato oficial.
 
 A FGV não seria novidade no banco: foi ela que aplicou a prova de Analista Bancário 1 em 2014. Veja as duas provas lado a lado, pelos editais oficiais:
 
@@ -76,10 +86,10 @@ O [curso em PDF de Analista Bancário do BNB](/bnb-analista-bancario-2027/?src=b
 ## Perguntas frequentes
 
 ### O edital do concurso do BNB já saiu?
-Não. Até 22/12/2026 o Banco do Nordeste não publicou edital, e não há data de inscrição nem de prova.
+Não. Até 24/12/2026 não achamos edital publicado, e não há data de inscrição nem de prova. O concurso foi anunciado para 2027.
 
 ### A FGV já é a banca do concurso do BNB?
-Não oficialmente. A imprensa especializada cita a FGV no lugar da Cesgranrio, mas o banco ainda não anunciou a contratação.
+Segundo a imprensa, o presidente do banco anunciou a FGV em vídeo em 22/12/2026, e o vídeo foi retirado do ar. Falta a publicação do contrato para a banca ser oficial.
 
 ### Qual é a escolaridade e o salário de Analista Bancário do BNB?
 No edital de 2024, o cargo pedia ensino médio e pagava R$ 3.788,16 de remuneração inicial, com jornada de 6 horas por dia. O valor do próximo concurso só sai no edital.
