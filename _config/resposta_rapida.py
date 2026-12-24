@@ -89,6 +89,13 @@ RAPIDAS = {
         "prova": "São 50 questões de 2 pontos, em 4 horas: 15 de Língua Portuguesa, 15 de Matemática, 15 de Ciências (Física e Química) e 5 de Inglês. Fica eliminado quem tirar menos de 40 de 100 pontos ou zero em qualquer disciplina. O curso em PDF da ESCUDO cobre as 5 disciplinas, com 93 capítulos e 543 questões comentadas, e tem 7 dias de garantia pela Hotmart.",
         "curso": "93 capítulos e 543 questões comentadas",
     },
+    "simpiaui-professor-2027": {
+        "nome": "SimPIAUÍ 2027 Professor (Educação Infantil, Anos Iniciais e EJA)",
+        "quando": "A prova do SimPIAUÍ 2027 para Professor da Educação Infantil, Anos Iniciais e EJA está prevista para 25/04/2027, das 13h às 17h, pela COPESE/UFPI. As inscrições vão das 14h de 06/01 às 23h59 de 30/01/2027, e a isenção, de 06 a 15/01/2027.",
+        "vagas": "Nos editais publicados até 23/12/2026 (26 editais legíveis, faltando quatro municípios), são 395 vagas imediatas e 423 de cadastro de reserva, em 19 municípios. Cada prefeitura tem edital, vagas, lista e nomeação próprios.",
+        "prova": "São 50 questões e 100 pontos: Língua Portuguesa (10, mínimo de 5 pontos), Legislação Educacional (10 questões de 2 pontos, mínimo de 10) e Conhecimentos Específicos (30 questões, 70 pontos, mínimo de 35), com 60 pontos no total. O curso em PDF da ESCUDO tem 51 capítulos, 400 questões reais comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
+        "curso": "51 capítulos, 400 questões reais comentadas e 2 simulados",
+    },
     "anpd-especialista-direito-2027": {
         "nome": "ANPD Especialista, Direito",
         "quando": "As provas objetivas e a discursiva do concurso da ANPD para Especialista em Regulação de Proteção de Dados estão previstas para 18/04/2027, à tarde, com 5 horas, nas 27 capitais, pelo Cebraspe (Edital nº 1/2026, de 18/12/2026). As inscrições vão de 28/12/2026 a 25/01/2027.",

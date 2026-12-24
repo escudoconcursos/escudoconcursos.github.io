@@ -883,6 +883,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "simpiaui-professor-2027",
+      "atalho": "simpiaui",
+      "carreira": "educacao",
+      "tema": "tema-opala",
+      "tag": "SimPIAUÍ 2027 · COPESE/UFPI",
+      "titulo": "Professor do SimPIAUÍ: Infantil, Anos Iniciais e EJA",
+      "itens": [
+        "51 capítulos, 400 questões reais e 2 simulados",
+        "Caderno EDU-D01"
+      ],
+      "imagem": "assets/img/produto-simpiaui-professor-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Professor do SimPIAUÍ 2027, Educação Infantil, Anos Iniciais e EJA, 51 capítulos e 400 questões reais comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "SIMPI37",
+        "preco": 37,
+        "ate": "2027-01-30"
+      },
+      "inscricoes_ate": "2027-01-30",
+      "prova": "2027-04-25",
+      "link": "simpiaui-professor-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "anpd-especialista-direito-2027",
       "atalho": "anpd",
       "carreira": "administrativo",
