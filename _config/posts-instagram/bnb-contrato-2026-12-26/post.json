@@ -1,0 +1,78 @@
+{
+ "formato": "carrossel",
+ "concurso": "BNB 2027 · Analista Bancário",
+ "cor": "urucum",
+ "tema": "bancario",
+ "padrao": "alternado",
+ "slides": [
+  {
+   "tipo": "capa",
+   "etiqueta": "Notícia",
+   "kicker": "Banco do Nordeste · BNB 2027",
+   "titulo": "BNB assina com\na *FGV*: *60 vagas*\nde nível médio",
+   "sub": "Mais *180 de cadastro* para Analista Bancário,\ncom salário inicial de *R$ 4.381,78*",
+   "faixa": "Nota oficial do banco · edital ainda sem data",
+   "aviso": "Material independente, sem vínculo com o Banco do Nordeste do Brasil nem com a FGV."
+  },
+  {
+   "tipo": "macete",
+   "etiqueta": "Agora é oficial",
+   "titulo": "O que o banco\n*confirmou*",
+   "linhas": [
+    [
+     "60 + 180",
+     "**Analista Bancário**, nível médio: imediatas e cadastro de reserva"
+    ],
+    [
+     "R$ 4.381,78",
+     "é o **salário inicial** do cargo, já com a gratificação mensal"
+    ],
+    [
+     "23/12",
+     "foi o dia da assinatura do **contrato com a FGV**. No total, são *744*: 186 imediatas e 558 de cadastro"
+    ]
+   ],
+   "dica_rotulo": "E o edital?",
+   "dica": "Ainda *sem data*. O presidente do banco prevê o concurso para o *1º semestre de 2027*."
+  },
+  {
+   "tipo": "macete",
+   "etiqueta": "As duas provas",
+   "titulo": "A FGV já fez\n*a prova do BNB*",
+   "linhas": [
+    [
+     "2014",
+     "**FGV**, *80 questões*: Português 20 (peso 2), Matemática 15, Conhecimentos Gerais 15 e específicos 30 (peso 2)"
+    ],
+    [
+     "2024",
+     "**Cesgranrio**, *60 questões*: Português 10, Matemática e Raciocínio Lógico 10 e Bancários 40 (peso 2)"
+    ]
+   ],
+   "dica_rotulo": "Dica",
+   "dica": "Em 2014, *Português* teve o mesmo peso dos específicos. O próximo edital pode trazer *outro desenho*."
+  },
+  {
+   "tipo": "lista",
+   "etiqueta": "Estude já",
+   "titulo": "As 4 matérias\n*previstas*, segundo\na imprensa",
+   "itens": [
+    "**Conhecimentos Bancários**: valeram *80%* dos pontos em 2024",
+    "**Língua Portuguesa**: entra com qualquer banca",
+    "**Raciocínio Lógico e Quantitativo**: juros, taxas e *amortização*",
+    "**Tecnologia da Informação e Competências Digitais**: a *novidade* como matéria própria"
+   ]
+  },
+  {
+   "tipo": "cta",
+   "etiqueta": "Material",
+   "titulo": "Material para o\n*SEU* edital",
+   "itens": [
+    "Curso **100% em PDF** pelo edital de 2024, conferido quando sair o novo",
+    "Cupom *BNB37*: de R$ 47 por **R$ 37** até 31/01/2027",
+    "Link na bio: **@escudoconcursos**"
+   ],
+   "aviso": "Material independente, sem vínculo com o Banco do Nordeste do Brasil nem com a FGV."
+  }
+ ]
+}
