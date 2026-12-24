@@ -839,6 +839,28 @@
    "alt": "Sumário geral clicável da apostila"
   }
  ],
+ "simpiaui-professor-2027": [
+  {
+   "item": "Língua Portuguesa em 24 capítulos:",
+   "img": "assets/img/simpiaui-professor/b-portugues",
+   "alt": "Sumário da disciplina Língua Portuguesa"
+  },
+  {
+   "item": "Matemática em 13 capítulos:",
+   "img": "assets/img/simpiaui-professor/b-matematica",
+   "alt": "Sumário da disciplina Matemática"
+  },
+  {
+   "item": "Navegação clicável: do sumário você vai",
+   "img": "assets/img/simpiaui-professor/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "2 simulados de 50 questões",
+   "img": "assets/img/simpiaui-professor/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
  "anpd-especialista-direito-2027": [
   {
    "item": "Proteção de Dados e ECA Digital em 24 capítulos:",
