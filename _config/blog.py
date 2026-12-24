@@ -13,6 +13,7 @@ Cabeçalho:
     curso_id: pmesp-soldado-2026            (opcional: caixa do curso no fim e link no guia)
     guia: concurso-pm-sp                     (opcional)
     fonte_imprensa: sim                      (opcional: notícia sem documento oficial; muda a caixa de fontes e a do autor)
+    fonte_imprensa: parcial                  (opcional: dado oficial e dado de imprensa no mesmo texto)
     fontes: [{"nome": "Edital DP-4/321/26 (DOESP 05/11/2026)", "url": "https://..."}]
     rascunho: sim                            (opcional: não publica)
 Saída:
@@ -269,6 +270,8 @@ def monta_post(meta, corpo):
     autor = AUTOR_HTML
     if meta.get("fonte_imprensa"):  # notícia ainda sem documento oficial (22/12/2026)
         autor = autor.replace("Todo texto aqui sai do edital e dos documentos oficiais, com o link da fonte no fim.",
+                              "Os dados do concurso saem da nota oficial do órgão; o que vem da imprensa está indicado no texto, com o link de cada fonte acima."
+                              if meta["fonte_imprensa"] == "parcial" else
                               "Esta notícia usa informação da imprensa especializada, ainda sem documento oficial, com o link de cada fonte acima.")
         assert autor != AUTOR_HTML
     relacionados = autor + leia + '<p class="rodape-links">%s</p>' % " · ".join(rel)
