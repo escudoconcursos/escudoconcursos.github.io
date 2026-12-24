@@ -7,13 +7,13 @@ curso_id: "cbmes-soldado-2026"
 orgao: Corpo de Bombeiros Militar do Espírito Santo (CBMES)
 banca: "IDECAN (banca do último edital, de 2022); a do edital novo ainda não foi confirmada"
 situacao: edital previsto
-atualizado_em: 2026-11-20
+atualizado_em: 2026-12-24
 fontes: ["Edital de Abertura nº 001/2022, de 04/04/2022, Soldado Combatente (QPCBM), CBMES e IDECAN, com os 8 Termos de Retificação (o 8º, de 21/05/2024)", "Anexo II (conteúdo programático), Anexo III (TAF) e Anexo VIII (cronograma, 3º Termo de Retificação) do mesmo edital", "Provas e gabaritos do concurso de 2022 e prova do CFO de 2026, publicados no site do CBMES (cb.es.gov.br)"]
 ---
 
 Quem quer ser Soldado Combatente do Corpo de Bombeiros Militar do Espírito Santo precisa saber de uma coisa antes de tudo: nos documentos oficiais usados neste guia, o edital novo ainda não existe. A melhor referência é o Edital de Abertura nº 001/2022, que tinha 120 vagas (ampliadas depois para 220), prova de 120 questões e TAF com natação no mar. Este guia mostra esse edital ponto a ponto, para você estudar desde já e ajustar quando o novo sair.
 
-> **Resposta rápida:** edital novo ainda não publicado nas fontes oficiais consultadas, por isso sem data de inscrição nem de prova. Último edital (nº 001/2022, IDECAN): ensino médio completo e CNH categoria B, 18 a 28 anos, altura mínima de 1,65 m (homens) e 1,60 m (mulheres), taxa de R$ 79,00, 120 questões objetivas (1 ponto cada) em 7 disciplinas, mínimo de 60 pontos e nenhuma área zerada. Soldado formado: R$ 3.735,79 mais auxílio-alimentação de R$ 600,00 (valores de 2022 e 2024).
+> **Resposta rápida:** edital novo ainda não publicado nas fontes oficiais consultadas, por isso sem data de inscrição nem de prova. Último edital (nº 001/2022, IDECAN): ensino médio completo e CNH categoria B, 18 a 28 anos (a Lei 15.598/2026 fixou 35; o edital novo dirá qual vale), altura mínima de 1,65 m (homens) e 1,60 m (mulheres), taxa de R$ 79,00, 120 questões objetivas (1 ponto cada) em 7 disciplinas, mínimo de 60 pontos e nenhuma área zerada. Soldado formado: R$ 3.735,79 mais auxílio-alimentação de R$ 600,00 (valores de 2022 e 2024).
 
 **Curso ESCUDO Soldado CBMES 2026 em PDF:** 142 capítulos e 705 questões comentadas, com Química, Física e Biologia explicadas do zero, e 2 simulados de 120 questões. De R$ 47 por R$ 37 com o cupom CBMES37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. [Ver o curso](/cbmes-soldado-2026/)
 
@@ -56,6 +56,8 @@ O item 3.1 do edital de 2022 lista os requisitos. Estes são os que mais pesam:
 | Compromisso | Servir em qualquer localidade do Espírito Santo |
 
 A idade máxima conta no primeiro dia de inscrição, e não na data da prova nem da matrícula. Se o edital novo repetir a regra, quem fizer 29 anos antes de abrir o período de inscrição fica de fora. A taxa de 2022 foi de R$ 79,00, e o edital previa isenção nos casos das leis estaduais citadas, como doador de medula óssea.
+
+**Idade: o que muda com a Lei nº 15.598/2026.** Desde 23/12/2026, a Lei Orgânica Nacional das PMs e dos Bombeiros Militares (Lei nº 14.751/2023, art. 13, XI) fixa no máximo 35 anos na data da publicação do edital, ou 40 para oficiais médicos, de saúde e de outras especializações. A lei não diz se o estado pode manter um limite menor. Por isso, o limite de 28 anos do edital de 2022 continua sendo a referência até o edital novo sair, e é nele que você confere o limite e a data em que a idade é contada. [Entenda a lei](/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/).
 
 ## Qual é o cronograma?
 
@@ -171,7 +173,7 @@ O edital de 2022 abriu 120 vagas, mais 880 de cadastro de reserva, e o 8º Termo
 Pelo edital de 2022, com o 8º Termo, o Soldado formado recebia R$ 3.735,79 mais R$ 600,00 de auxílio-alimentação. Como aluno do curso, R$ 1.505,95 mais o auxílio. São valores antigos.
 
 ### Qual a idade máxima e a altura mínima?
-Em 2022, no máximo 28 anos no primeiro dia de inscrição e mínimo de 18 anos na matrícula no curso. Altura de 1,65 m para homens e 1,60 m para mulheres.
+Em 2022, no máximo 28 anos no primeiro dia de inscrição e mínimo de 18 anos na matrícula no curso. Desde 23/12/2026, a Lei nº 15.598/2026 fixa no máximo 35 anos na publicação do edital, sem dizer se o estado pode manter limite menor. O edital novo vai definir. Altura de 1,65 m para homens e 1,60 m para mulheres.
 
 ### Como é a prova objetiva?
 Foram 120 questões de 1 ponto: Português 20, Matemática 25, História 10, Geografia 10, Química 15, Física 20 e Biologia 20, em 4h30. Era preciso 60 pontos e nenhuma área zerada.

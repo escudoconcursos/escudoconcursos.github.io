@@ -7,13 +7,13 @@ curso_id: pmmg-soldado-2026
 orgao: Polícia Militar de Minas Gerais (PMMG)
 banca: Centro de Recrutamento e Seleção (CRS) da PMMG, sem banca externa
 situacao: edital previsto
-atualizado_em: 2026-11-20
+atualizado_em: 2026-12-24
 fontes: ["Edital DRH/CRS nº 10/2024, de 09/05/2024, Curso de Formação de Soldados (CFSd QP-PM/2025)", "Ato de Retificação nº 01 do Edital DRH/CRS nº 10/2024, de 31/07/2024", "Ato de Retificação nº 02 do Edital DRH/CRS nº 10/2024, de 30/08/2024", "Portal de inscrições do CRS/PMMG, conferido em 07/11/2026"]
 ---
 
 O concurso para Soldado da Polícia Militar de Minas Gerais ainda não tem edital novo. Na última conferência do portal oficial de inscrições do CRS, em 07/11/2026, o edital mais recente de Soldado continuava sendo o do CFSd 2025, e não havia outro listado. Este guia mostra o que esse último edital pediu (3.102 vagas, prova de 50 questões, mínimo de 60%), porque é o melhor mapa de estudo até o edital novo sair.
 
-> **Resposta rápida:** edital novo de Soldado da PMMG ainda não publicado. Referência: Edital DRH/CRS nº 10/2024 (CFSd 2025), com 3.102 vagas, remuneração inicial de R$ 4.360,83, nível superior, 18 a 30 anos, CNH categoria B e altura mínima de 1,60 m. Prova objetiva de 50 questões de 4 alternativas, 2 pontos cada, 3 horas, mínimo de 60 pontos. Quem organiza é o próprio CRS da PMMG, não uma banca externa.
+> **Resposta rápida:** edital novo de Soldado da PMMG ainda não publicado. Referência: Edital DRH/CRS nº 10/2024 (CFSd 2025), com 3.102 vagas, remuneração inicial de R$ 4.360,83, nível superior, 18 a 30 anos (a Lei 15.598/2026 fixou 35; o edital novo dirá qual vale), CNH categoria B e altura mínima de 1,60 m. Prova objetiva de 50 questões de 4 alternativas, 2 pontos cada, 3 horas, mínimo de 60 pontos. Quem organiza é o próprio CRS da PMMG, não uma banca externa.
 
 **Curso ESCUDO PM/MG Soldado 2026 em PDF:** 110 capítulos e 545 questões comentadas, com Literatura, Inglês e 2 simulados de 50 questões, montados sobre o programa do último edital. De R$ 47 por R$ 37 com o cupom PMMG37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. [Ver o curso](/pmmg-soldado-2026/)
 
@@ -56,6 +56,8 @@ O item 2.1 do edital de 2024 listou os requisitos, previstos na Lei nº 5.301/19
 | Tatuagem | Sem tatuagem visível, com o uniforme, cujo significado seja incompatível com a atividade policial militar |
 
 A inscrição foi feita só pela internet, no site do CRS. O edital manda conferir os requisitos antes de pagar a taxa e avisa que a eliminação por requisito não cumprido é responsabilidade do candidato.
+
+**Idade: o que muda com a Lei nº 15.598/2026.** Desde 23/12/2026, a Lei Orgânica Nacional das PMs e dos Bombeiros Militares (Lei nº 14.751/2023, art. 13, XI) fixa no máximo 35 anos na data da publicação do edital, ou 40 para oficiais médicos, de saúde e de outras especializações. A lei não diz se o estado pode manter um limite menor. Por isso, o limite de 30 anos do edital de 2024 continua sendo a referência até o edital novo sair, e é nele que você confere o limite e a data em que a idade é contada. [Entenda a lei](/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/).
 
 ## Qual é o cronograma?
 
@@ -128,6 +130,9 @@ No edital de 2024 foram 50 questões de 4 alternativas, valendo 2 pontos cada, e
 
 ### Precisa de nível superior para ser Soldado da PMMG?
 No edital de 2024, sim: o item 2.1 exigia nível superior de escolaridade, além de idade de 18 a 30 anos, CNH categoria B e altura mínima de 1,60 m. Confira se o edital novo mantém essas regras.
+
+### Qual é a idade máxima?
+O edital de 2024 pedia de 18 a 30 anos. Desde 23/12/2026, a Lei nº 15.598/2026 fixa no máximo 35 anos na publicação do edital, sem dizer se o estado pode manter limite menor. O edital novo vai definir.
 
 ### As obras de Literatura mudam a cada edital?
 Em 2024 foram "Campo Geral" e "Vidas Secas". O edital novo pode trazer outras obras, então só feche a leitura depois de ver o Anexo B.

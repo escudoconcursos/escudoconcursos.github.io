@@ -8,7 +8,7 @@ orgao: Polícia Militar da Bahia
 banca: a definir (o último edital, de 2022, foi da FCC)
 situacao: pré-edital
 data_prova: "a definir"
-atualizado_em: 2026-12-22
+atualizado_em: 2026-12-24
 fontes: ["Levantamento de 05/11/2026 sobre o concurso autorizado (sem edital novo)", "Último edital de Soldado: Edital SAEB nº 05/2022, FCC, DOE/BA de 28/09/2022"]
 ---
 
@@ -45,6 +45,8 @@ Os valores de remuneração de 2022 estão defasados: leia o edital novo antes d
 ## Quem pode se inscrever?
 
 No edital de 2022 os requisitos eram ensino médio completo, idade de 18 a 30 anos e altura mínima de 1,60 m para homens e 1,55 m para mulheres. A taxa foi de R$ 90,00. Se o edital novo repetir essas regras, é só confirmar; se mudar, vale a regra nova. Não há como saber antes da publicação, então confira idade, altura e escolaridade assim que o edital sair.
+
+**Idade: o que muda com a Lei nº 15.598/2026.** Desde 23/12/2026, a Lei Orgânica Nacional das PMs e dos Bombeiros Militares (Lei nº 14.751/2023, art. 13, XI) fixa no máximo 35 anos na data da publicação do edital, ou 40 para oficiais médicos, de saúde e de outras especializações. A lei não diz se o estado pode manter um limite menor. Por isso, o limite de 30 anos do edital de 2022 continua sendo a referência até o edital novo sair, e é nele que você confere o limite e a data em que a idade é contada. [Entenda a lei](/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/).
 
 ## Qual é o cronograma?
 
@@ -108,6 +110,9 @@ Não. Em 22/12/2026 o concurso está autorizado, mas sem edital, sem período de
 
 ### Quantas vagas tem o concurso da PM-BA?
 Foram autorizadas 2.500 vagas de Soldado (2.700 no total, contando 200 de Oficial). A distribuição final só sai no edital.
+
+### Qual é a idade máxima?
+O edital de 2022 pedia de 18 a 30 anos. Desde 23/12/2026, a Lei nº 15.598/2026 fixa no máximo 35 anos na publicação do edital, sem dizer se o estado pode manter limite menor. O edital novo vai definir.
 
 ### Quando será a prova?
 Não há data. O comandante-geral chegou a falar em prova no início de 2027, mas o governador depois previu o edital até fevereiro de 2027. Nada disso é calendário oficial.

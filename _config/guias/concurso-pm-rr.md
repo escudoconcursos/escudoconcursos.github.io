@@ -7,7 +7,7 @@ curso_id: "pmrr-soldado-2026"
 orgao: Polícia Militar de Roraima (PMRR)
 banca: a definir (o último edital, de 2018, foi da UERR)
 situacao: "edital previsto"
-atualizado_em: 2026-11-20
+atualizado_em: 2026-12-24
 fontes: ["Portal do Governo de Roraima, notícia de 28/10/2026 sobre a autorização de estudos para o concurso da PMRR", "Edital nº 001/2018 do Concurso Público da PMRR (Soldado PM 2ª Classe, QPCPM), consolidado com os Editais 002, 006 e 007/2018, UERR/SEGAD/PMRR", "Gabarito oficial definitivo da prova de 09/12/2018 (UERR)", "Anexo II do Edital nº 001/2018 (conteúdo programático)"]
 ---
 
@@ -57,6 +57,8 @@ No edital de 2018 os requisitos eram os da tabela abaixo. Se o edital novo repet
 | Saúde | Aptidão física e mental para o cargo |
 
 Repare que a idade conta na data da matrícula, e não na da inscrição. Quem se prepara para o concurso novo precisa conferir se esse critério muda.
+
+**Idade: o que muda com a Lei nº 15.598/2026.** Desde 23/12/2026, a Lei Orgânica Nacional das PMs e dos Bombeiros Militares (Lei nº 14.751/2023, art. 13, XI) fixa no máximo 35 anos na data da publicação do edital, ou 40 para oficiais médicos, de saúde e de outras especializações. O limite de 35 anos é o mesmo do edital de 2018, mas a data mudou: em 2018 a idade contava na matrícula, e a lei nova conta na publicação do edital. Confira no edital novo como a regra foi escrita. [Entenda a lei](/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/).
 
 ## Qual é o cronograma?
 
@@ -139,6 +141,9 @@ Não. Em 20/11/2026 o que existe em fonte oficial é a autorização dos estudos
 
 ### Quantas vagas tem o concurso da PM-RR?
 A previsão oficial é de 600 vagas para praças, com formação escalonada ao longo de quatro anos. A distribuição final só sai no edital. O último edital de Soldado, de 2018, teve 400 vagas.
+
+### Qual é a idade máxima?
+São 35 anos. O edital de 2018 contava a idade na matrícula do curso; a Lei nº 15.598/2026, em vigor desde 23/12/2026, conta na data da publicação do edital. O edital novo vai confirmar.
 
 ### Quando será a prova?
 Não há data em documento oficial. A prova do último edital foi em 09/12/2018.

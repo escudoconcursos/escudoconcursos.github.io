@@ -2,6 +2,12 @@
  "_leia": "Notícias pequenas do concurso (autorização, banca escolhida, comissão, retificação pequena, prorrogação). Chave = slug do guia. Cada item: data AAAA-MM-DD, texto (1 frase, fato do documento oficial), fonte (link oficial). Notícia grande vira post em _config/blog/ e entra sozinha na lista. Conferir com blog_conferir.py --atualizacoes.",
  "concurso-pm-sp": [
   {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. Este edital é anterior à lei: siga o limite de 30 anos que está nele, salvo retificação.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  },
+  {
    "data": "2026-11-05",
    "texto": "Edital nº DP-4/321/26 publicado no Diário Oficial do Estado: 2.000 cargos de Aluno-Soldado PM, banca Fundação VUNESP.",
    "fonte": "https://www.concursopublico.sp.gov.br/"
@@ -56,6 +62,12 @@
   }
  ],
  "concurso-pm-al": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. Este edital é anterior à lei: siga o limite de 30 anos que está nele, salvo retificação.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  },
   {
    "data": "2026-11-10",
    "texto": "O Edital nº 18 PMAL retificou o subitem 14.1.1: se faltarem candidatos com deficiência ou PPIQ aprovados, as vagas do exame toxicológico vão para os mais bem classificados da ampla concorrência, pela soma das notas das objetivas e da discursiva.",
@@ -125,6 +137,12 @@
  ],
  "concurso-pm-pr": [
   {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. O edital novo vai mostrar se o limite de 30 anos já anunciado continua.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  },
+  {
    "data": "2026-12-14",
    "texto": "A Fundaseg autorizou a contratação direta da FGV (Despacho nº 568/2026-PRES) para a prova objetiva e a redação de 1.000 vagas de Aluno-Soldado; o termo prevê 60 questões de 1 ponto e redação de 20 pontos.",
    "fonte": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/21152703/PM-PR-banca-definida.pdf"
@@ -136,6 +154,12 @@
   }
  ],
  "concurso-pm-ac": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. O edital novo vai mostrar se o limite de 32 anos da lei estadual continua.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  },
   {
    "data": "2026-11-17",
    "texto": "Portaria SEAD nº 1037 (Diário Oficial do Acre nº 14.395) nomeou gestor e fiscal do Contrato nº 55/2026, assinado com o Idecan em 13/11/2026 para organizar os concursos da PMAC e do Corpo de Bombeiros. O edital ainda não saiu.",
@@ -178,6 +202,110 @@
    "data": "2026-11-09",
    "texto": "O Edital Complementar nº 1 reduziu o cadastro de reserva: 1.663 em Agente Educativo e 1.056 em PE-I Pedagogia. Em Pedagogia, serão corrigidas 2.380 redações da ampla concorrência, 635 de negros e 160 de PcD.",
    "fonte": "https://sistemas.institutoverbena.ufg.br/2026/concurso-prefeitura-aparecida-de-goiania-educacao/"
+  }
+ ],
+ "concurso-pm-ba": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. O edital novo vai mostrar se o limite de 30 anos de 2022 continua.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-pm-pa": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. O edital novo vai mostrar se o limite de 30 anos de 2023 continua.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-pm-mg": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. O edital novo vai mostrar se o limite de 30 anos de 2024 continua.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-pm-rj": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. O edital novo vai mostrar se o limite de 32 anos de 2023 continua.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-cbm-es": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. O edital novo vai mostrar se o limite de 28 anos de 2022 continua.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-pm-rr": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. O limite de 35 anos é o mesmo do edital de 2018, que contava a idade na matrícula.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-cadete-cbmerj": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. O último edital não tinha limite de idade.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-pm-pe": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. Este edital é anterior à lei: siga o limite de 30 anos que está nele, salvo retificação.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-cbm-al": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. Este edital é anterior à lei: siga o limite de 30 anos que está nele, salvo retificação.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-cbm-pe": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. Este edital é anterior à lei: siga o limite de 30 anos que está nele, salvo retificação.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-cfo-pmerj": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. Este edital é anterior à lei: siga o limite de 32 anos que está nele, salvo retificação.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-cfo-pmmg": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. Este edital é anterior à lei: siga o limite de 30 anos que está nele, salvo retificação.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-pm-sc": [
+  {
+   "data": "2026-12-24",
+   "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. Este edital é anterior à lei: vale a regra que está nele, de não ter completado 30 anos, salvo retificação.",
+   "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
+   "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
   }
  ]
 }

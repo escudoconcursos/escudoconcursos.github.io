@@ -7,7 +7,7 @@ curso_id: pmpa-soldado-2026
 orgao: Polícia Militar do Pará (PMPA)
 banca: a definir (o último edital, de 2023, foi do Cebraspe)
 situacao: edital previsto
-atualizado_em: 2026-11-20
+atualizado_em: 2026-12-24
 fontes: ["Edital nº 1 CFP/PMPA/2023, de 19/09/2023, versão atualizada com as retificações até o Edital nº 5 (Cebraspe)", "Editais nº 2, nº 3 e nº 5 CFP/PMPA/2023 (retificações)", "Edital nº 133 CFP/PMPA/2023, de 28/03/2025 (resultado final e homologação)", "Edital nº 237 CFP/PMPA/2023, de 28/09/2026 (último ato publicado, DOE/PA nº 36.783)", "Provas e gabaritos oficiais definitivos de 17/12/2023 (Cebraspe)"]
 ---
 
@@ -50,6 +50,8 @@ Pelos itens 3 e 4 do edital de 2023, o candidato precisava:
 - se for o caso, ter sido licenciado da organização militar no mínimo no comportamento bom.
 
 A taxa foi de R$ 109,22, com isenção total para inscritos no CadÚnico, família de baixa renda, nos termos dos Decretos federais nº 6.593/2008 e nº 11.016/2022. A inscrição era só pela internet, no site do Cebraspe. Se o edital novo mudar qualquer requisito, vale a regra nova.
+
+**Idade: o que muda com a Lei nº 15.598/2026.** Desde 23/12/2026, a Lei Orgânica Nacional das PMs e dos Bombeiros Militares (Lei nº 14.751/2023, art. 13, XI) fixa no máximo 35 anos na data da publicação do edital, ou 40 para oficiais médicos, de saúde e de outras especializações. A lei não diz se o estado pode manter um limite menor. Por isso, o limite de 30 anos do edital de 2023 continua sendo a referência até o edital novo sair, e é nele que você confere o limite e a data em que a idade é contada. [Entenda a lei](/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/).
 
 ## Qual é o cronograma?
 
@@ -157,6 +159,9 @@ Não. Nos documentos oficiais reunidos até 04/11/2026 não consta edital novo. 
 
 ### Quantas vagas teve o último concurso?
 4.000 vagas de Praça da PMPA, sem divisão por sexo (Edital nº 5 de 2023). Não houve vaga para pessoa com deficiência, pela Lei nº 6.626/2004.
+
+### Qual é a idade máxima?
+O edital de 2023 pedia no máximo 30 anos na data da inscrição. Desde 23/12/2026, a Lei nº 15.598/2026 fixa no máximo 35 anos na publicação do edital, sem dizer se o estado pode manter limite menor. O edital novo vai definir.
 
 ### Qual era a nota mínima da prova?
 Não havia nota mínima no total. Era eliminado quem tirasse menos de 10 pontos na P1 ou menos de 40 pontos na P2.

@@ -7,7 +7,7 @@ curso_id: "cbmerj-cadete-2027"
 orgao: Corpo de Bombeiros Militar do Estado do Rio de Janeiro (CBMERJ)
 banca: "UERJ, por meio do DSEA, na parte acadêmica (a banca do edital novo ainda não foi divulgada)"
 situacao: "edital previsto"
-atualizado_em: 2026-11-21
+atualizado_em: 2026-12-24
 fontes: ["Concurso Público ABMDPII - CBMERJ/2026, Edital de Abertura do CFO, DOERJ de 05/12/2025, com a retificação e os Anexos I e II"]
 ---
 
@@ -55,6 +55,8 @@ O item 3.4 do edital de 2026 listava os requisitos. Se o edital novo repetir as 
 | Militares | Comportamento no mínimo "bom", comprovado por documento da instituição |
 
 O candidato precisa ser aprovado em todas as etapas, e os requisitos são comprovados com documento original. Só vale o que o edital novo disser: confira cada item assim que ele sair.
+
+**Idade: o que muda com a Lei nº 15.598/2026.** Desde 23/12/2026, a Lei Orgânica Nacional das PMs e dos Bombeiros Militares (Lei nº 14.751/2023, art. 13, XI) fixa no máximo 35 anos na data da publicação do edital, ou 40 para oficiais médicos, de saúde e de outras especializações. O último edital não tinha idade máxima, então aqui a lei pode restringir: quem já passou dos 35 anos deve esperar o edital novo antes de contar com a vaga. O art. 15, § 2º, da mesma lei tira o limite de idade para integrantes da instituição militar no concurso do Quadro de Oficiais de Estado-Maior. [Entenda a lei](/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/).
 
 ## Qual é o cronograma?
 
@@ -162,6 +164,9 @@ O número oficial só sai no edital novo. No edital de 2026, foram 50 vagas de C
 
 ### Qual é o salário de Cadete e de Aspirante a Oficial?
 No edital de 2026, a remuneração inicial do Cadete BM era de R$ 4.227,16, e a do Aspirante a Oficial, após o curso, de R$ 9.313,32. O edital novo pode trazer outros valores.
+
+### Qual é a idade máxima?
+O último edital não fixou idade máxima. Desde 23/12/2026, a Lei nº 15.598/2026 fixa no máximo 35 anos na data da publicação do edital, então o edital novo deve trazer esse ponto.
 
 ### Qual escolaridade é exigida?
 Ensino médio concluído até a data da matrícula, no edital de 2026, além de 18 anos no ato da matrícula.

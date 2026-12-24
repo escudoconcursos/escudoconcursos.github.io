@@ -7,13 +7,13 @@ curso_id: soldado-pmpr-2026
 orgao: Polícia Militar do Paraná (PMPR)
 banca: FGV (contratada pela Fundaseg em dezembro de 2026; o último edital, de 2025, foi do IBFC)
 situacao: edital previsto
-atualizado_em: 2026-12-22
+atualizado_em: 2026-12-24
 fontes: ["Agência Estadual de Notícias do Paraná, PMPR define banca examinadora para concurso com previsão de mil vagas para soldado, 27/11/2026", "FUNDASEG, Despacho de Autorização de Contratação Direta nº 568/2026-PRES (14/12/2026) e Termo de Dispensa nº 06/2026 (11/12/2026), protocolo 26.709.625-2", "Edital nº 01 - Soldado PMPR-2025, de 28 de março de 2025, versão retificada (PMPR e IBFC), Anexos IV e V"]
 ---
 
 O concurso novo de Soldado da PM do Paraná já tem banca: a **FGV**, contratada pela Fundaseg para aplicar a prova objetiva e a redação de **1.000 vagas** de Aluno-Soldado, com cadastro de reserva. A contratação direta foi autorizada em 14/12/2026 e o edital está previsto para **janeiro de 2027**, com prova no primeiro semestre de 2027 em Curitiba, Londrina e Foz do Iguaçu. O edital ainda **não foi publicado**: não há inscrições nem data de prova.
 
-> **Resposta rápida:** banca definida (FGV), edital previsto para janeiro de 2027. 1.000 vagas, curso superior em qualquer área, até 30 anos no primeiro dia de inscrição, CNH B, subsídio de R$ 6.856,06 depois da formação e auxílio-alimentação de R$ 876,47. Prova prevista no termo de contratação: 60 questões de 1 ponto (A a E) e redação de 20 pontos, em até 5 horas. O último edital, o nº 01 - Soldado PMPR-2025 (IBFC, 2.000 vagas), continua como referência para o que não foi anunciado.
+> **Resposta rápida:** banca definida (FGV), edital previsto para janeiro de 2027. 1.000 vagas, curso superior em qualquer área, até 30 anos no primeiro dia de inscrição (anunciado antes da Lei 15.598/2026, que fixou 35; o edital dirá qual vale), CNH B, subsídio de R$ 6.856,06 depois da formação e auxílio-alimentação de R$ 876,47. Prova prevista no termo de contratação: 60 questões de 1 ponto (A a E) e redação de 20 pontos, em até 5 horas. O último edital, o nº 01 - Soldado PMPR-2025 (IBFC, 2.000 vagas), continua como referência para o que não foi anunciado.
 
 **Curso ESCUDO Soldado PM/PR 2026 em PDF:** 126 capítulos e 595 questões comentadas, com redação e 2 simulados no formato da prova, feitos sobre o programa do último edital. De R$ 47 por R$ 37 com o cupom PMPR37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. [Ver o curso](/soldado-pmpr-2026/)
 
@@ -32,7 +32,7 @@ Os dados abaixo vêm da notícia oficial do Governo do Paraná de 27/11/2026 e d
 | Polos de prova | Curitiba, Londrina e Foz do Iguaçu |
 | Subsídio de Soldado de 1ª Classe | R$ 6.856,06, depois da formação |
 | Auxílio-alimentação | R$ 876,47, em todas as fases |
-| Requisitos anunciados | curso superior em qualquer área, até 30 anos no primeiro dia de inscrição, CNH B, quite com obrigações militares e eleitorais |
+| Requisitos anunciados | curso superior em qualquer área, até 30 anos no primeiro dia de inscrição (antes da Lei nº 15.598/2026), CNH B, quite com obrigações militares e eleitorais |
 
 O polo de prova e a região de concorrência são escolhas diferentes na inscrição. O termo da FGV fala em oito regiões de concorrência; a notícia de novembro citou sete (Curitiba, Londrina, Maringá, Ponta Grossa, Cascavel, São José dos Pinhais e Pato Branco). Quem fecha esse número é o edital. O próprio termo lembra a razão do concurso: a PMPR tem 7.891 cargos vagos de Cabos e Soldados.
 
@@ -85,6 +85,8 @@ O edital de 2025 exigia, entre outros requisitos do item 3.2:
 | Demais critérios | Os previstos no art. 21, inciso II, da Lei estadual nº 1.943/1954 |
 
 A idade conta no **primeiro dia** das inscrições, e não na data da prova nem na da posse. A escolaridade, ao contrário, podia ser comprovada até a posse. Se o edital novo mudar algum desses itens, vale a regra nova.
+
+**Idade: o que muda com a Lei nº 15.598/2026.** Desde 23/12/2026, a Lei Orgânica Nacional das PMs e dos Bombeiros Militares (Lei nº 14.751/2023, art. 13, XI) fixa no máximo 35 anos na data da publicação do edital, ou 40 para oficiais médicos, de saúde e de outras especializações. A lei não diz se o estado pode manter um limite menor. Por isso, o limite de 30 anos, anunciado pela PMPR em novembro, continua sendo a referência até o edital novo sair, e é nele que você confere o limite e a data em que a idade é contada. [Entenda a lei](/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/).
 
 ## Qual é o cronograma?
 
@@ -200,6 +202,9 @@ Foram 2.000 vagas regionalizadas: 1.799 de ampla concorrência e 201 para afrode
 
 ### Qual é o salário de Soldado da PM-PR?
 Pela notícia oficial de 27/11/2026, o subsídio de Soldado de 1ª Classe é de R$ 6.856,06 depois da formação, mais R$ 876,47 de auxílio-alimentação em todas as fases. No edital de 2025, a bolsa-auxílio durante o curso de formação era de R$ 2.530,12.
+
+### Qual é a idade máxima?
+O edital de 2025 e o anúncio de novembro de 2026 falam em 30 anos no primeiro dia de inscrição. Desde 23/12/2026, a Lei nº 15.598/2026 fixa no máximo 35 anos na publicação do edital, sem dizer se o estado pode manter limite menor. O edital novo vai definir.
 
 ### Preciso de curso superior para ser Soldado da PM-PR?
 Sim, pelo edital de 2025: curso superior completo em qualquer área, além de CNH categoria B no mínimo e até 30 anos no primeiro dia de inscrição. O edital novo pode mudar essas regras.
