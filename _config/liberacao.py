@@ -23,6 +23,7 @@ SIMULADO1 = {  # exceções por página: "slug": "texto"
     "pmesp-soldado-2026": "na compra, para medir onde você está logo no início do estudo.",
     "gm-campinas-2026": "na compra, para medir onde você está logo no início do estudo.",
     "pmmg-cfo-2027": "8 dias após a compra, porque a prova está a poucas semanas.",
+    "gcm-angra-dos-reis-2026": "na compra, porque faltam poucas semanas para a prova e você já pode medir onde está.",
     "agente-administrativo-curitiba-2026": "na compra, porque faltam poucas semanas para a prova e você já pode medir onde está.",
 }
 
