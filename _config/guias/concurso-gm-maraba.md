@@ -14,7 +14,7 @@ fontes: ["Edital nº 01/2026 GMM, de 11/11/2026, da Prefeitura de Marabá e da F
 
 O concurso da Guarda Municipal de Marabá, no sul do Pará, abriu 60 vagas imediatas e um cadastro de reserva de 67 para Guarda Municipal, com salário-base de R$ 2.076,40. A banca é a Fadesp, as inscrições seguem abertas até 28 de dezembro de 2026 e a prova objetiva é em 24 de janeiro de 2027. O ponto que mais pesa na estratégia: Conhecimentos Específicos valem 60% da nota, e a nota final do concurso é a da prova objetiva.
 
-> **Resposta rápida:** 60 vagas imediatas (57 de ampla concorrência e 3 para pessoas com deficiência) mais 67 no cadastro de reserva, salário-base de R$ 2.076,40 e jornada de 40 horas semanais. Exige ensino médio, CNH categoria AB na posse e idade de 18 a 35 anos na data da inscrição. Banca Fadesp, Edital nº 01/2026. Inscrições de 17/11 a 28/12/2026, taxa de R$ 115,00. Prova em 24/01/2027, de manhã, com 40 questões de cinco alternativas e mínimo de 60 pontos de 100.
+> **Resposta rápida:** 60 vagas imediatas (57 de ampla concorrência e 3 para pessoas com deficiência) mais 67 no cadastro de reserva, salário-base de R$ 2.076,40 e jornada de 40 horas semanais. Exige ensino médio, CNH categoria AB na posse e idade de no mínimo 18 anos até o início do Curso de Formação e no máximo 35 na data da inscrição. Banca Fadesp, Edital nº 01/2026. Inscrições de 17/11 a 28/12/2026, taxa de R$ 115,00. Prova em 24/01/2027, de manhã, com 40 questões de cinco alternativas e mínimo de 60 pontos de 100.
 
 **Curso ESCUDO GM Marabá 2026 em PDF:** 101 capítulos e 500 questões comentadas, Município de Marabá, leis da Guarda e 2 simulados. De R$ 47 por R$ 37 com o cupom MARABA37 até 31/12/2026. [Ver o curso](/gm-maraba-2026/)
 
@@ -43,13 +43,13 @@ Os requisitos principais são cumulativos.
 
 | Requisito | Regra do edital |
 |---|---|
-| Idade | de 18 a 35 anos, na data da inscrição |
+| Idade | 18 anos completos até o início do Curso de Formação e máximo de 35 anos na data da inscrição (Edital nº 02/2026) |
 | Escolaridade | ensino médio completo |
 | Habilitação | CNH categoria AB, exigida na data da posse |
 | Antecedentes | não registrar antecedentes criminais e ter idoneidade moral |
 | Obrigações | em dia com as eleitorais e, para homens, com as militares |
 
-A idade é medida na data da inscrição, não na da prova nem na da posse. Já a CNH só é cobrada na posse, o que dá tempo de tirar a categoria que falta. O edital pede ainda que o candidato seja aprovado em todas as etapas e tenha aptidão física e mental para o cargo. A taxa de inscrição é de R$ 115,00. Há pedido de isenção de 17 a 19 de novembro para PcD, doadores de sangue e de medula óssea, doadoras de leite materno, mulheres vítimas de violência doméstica e familiar e integrantes do CadÚnico.
+O limite de 35 anos é medido na data da inscrição, não na da prova nem na da posse. Já a CNH só é cobrada na posse, o que dá tempo de tirar a categoria que falta. O edital pede ainda que o candidato seja aprovado em todas as etapas e tenha aptidão física e mental para o cargo. A taxa de inscrição é de R$ 115,00. Há pedido de isenção de 17 a 19 de novembro para PcD, doadores de sangue e de medula óssea, doadoras de leite materno, mulheres vítimas de violência doméstica e familiar e integrantes do CadÚnico.
 
 ## Qual é o cronograma?
 
@@ -154,7 +154,7 @@ A prova objetiva está prevista para 24 de janeiro de 2027, domingo, de manhã. 
 O salário-base é de R$ 2.076,40, mais vantagens legais, para jornada de 40 horas semanais.
 
 ### Qual é o limite de idade?
-O mínimo é de 18 anos e o máximo de 35 anos, na data da inscrição.
+O máximo é de 35 anos na data da inscrição. Os 18 anos precisam estar completos até o início do Curso de Formação, conforme a retificação de 17/11/2026.
 
 ### Quantas questões tem a prova e qual a nota mínima?
 São 40 questões objetivas de cinco alternativas, valendo 100 pontos. É preciso ao menos 60 pontos, e os Conhecimentos Específicos respondem por 60 deles.

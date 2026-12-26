@@ -1,0 +1,78 @@
+---
+slug: dpeam-assistente-inscricoes-terminam-04-01
+tipo: noticia
+titulo_seo: "DPE-AM Assistente: inscrições até 04/01 e o que revisar"
+descricao: "Inscrições da DPE-AM para Assistente vão até 23h59 de 04/01/2027. Polo e cargo não mudam depois: veja o que revisar na ficha, o prazo do boleto e os postos com internet."
+h1: "DPE-AM Assistente: inscrições terminam em 04/01/2027; veja o que não dá para mudar depois"
+publicado: 2026-12-26
+atualizado_em: 2026-12-26
+curso_id: assistente-tecnico-dpe-am-2026
+guia: concurso-dpe-am-assistente
+capa_titulo: "DPE-AM Assistente: inscrições até 04/01"
+capa_destaque: "04/01"
+valido_ate: 2027-01-04
+resumo: [["Cargo", "Assistente Técnico Administrativo da Defensoria Pública do Amazonas, nível médio"], ["Banca", "Fundação Carlos Chagas (FCC)"], ["Vagas", "1 imediata em Manacapuru e cadastro de reserva em 12 polos do interior"], ["Remuneração inicial", "R$ 4.713,02"], ["Inscrições", "até 23h59 de 04/01/2027 (Brasília); taxa de R$ 100,00 paga até 05/01/2027"], ["Prova", "07/03/2027, domingo, de manhã"]]
+fontes: [{"nome": "Edital nº 01/2026 do VI Concurso de Servidores Auxiliares da DPE-AM (capítulos 4, 5, 6 e 8 e Anexo V)", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/edital_de_abertura_dpeam_servidores_revisado_30_10_2026__2_.pdf"}, {"nome": "Comunicado da FCC de 18/12/2026: isenção após recursos", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/comunicado_de_isencao_apos_recursos_dpeam124.pdf"}, {"nome": "FCC: página do concurso, conferida em 26/12/2026", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/index.html"}]
+---
+
+As inscrições para **Assistente Técnico Administrativo da Defensoria Pública do Amazonas** terminam **segunda-feira, 04/01/2027, às 23h59 (horário de Brasília)**, no site da FCC. A taxa é de **R$ 100,00**, com pagamento até **05/01/2027**. A remuneração inicial é de **R$ 4.713,02** e a prova é em **07/03/2027**. O ponto que pede calma é a ficha: depois de efetivada, o **cargo e o polo não podem mais ser trocados**.
+
+## O que não dá para mudar depois?
+
+| Na ficha | O que o edital diz |
+|---|---|
+| Cargo e polo | Nenhum pedido de alteração é aceito após a inscrição (item 4.21.3) |
+| Cidade da prova | É a do polo escolhido, com a viagem por conta do candidato |
+| Vagas para pessoas negras, indígenas e quilombolas | A autodeclaração e a opção pela reserva são feitas no ato da inscrição (item 6.2.2) |
+| Prova ampliada, Libras, tempo extra, sala para amamentar | O pedido vai até 04/01/2027, dentro do link de inscrição |
+| Valor pago | Não há devolução, salvo os casos previstos em lei |
+
+Confira também o **e-mail**. É por ele que a FCC envia o Cartão Informativo com o local de prova, e endereço errado fica sem cartão. Mesmo assim, o que vale oficialmente é o edital de convocação, previsto para 05/02/2027.
+
+## Fiz duas inscrições. Qual vale?
+
+Só dá para concorrer a um cargo por período de prova. Se houver mais de uma inscrição para o mesmo período, a FCC confirma **a última**, pela data do pagamento, e cancela as outras (itens 4.21.2 e 4.21.4). Se as duas foram pagas no mesmo dia, conta o último pedido registrado.
+
+As provas de nível médio são de manhã e as de nível superior, à tarde. São períodos diferentes, então a regra do edital não impede quem tem diploma de concorrer também a um cargo superior.
+
+## Até que horas posso pagar?
+
+O boleto pode ser gerado até as **22h de 05/01/2027**, mas o pagamento tem de ser feito **dentro do horário bancário** desse dia. Pagar às 22h pelo aplicativo é arriscado: o edital trata o pagamento fora do horário do banco como feito no dia útil seguinte, e a inscrição não é aceita.
+
+O edital aceita só o boleto gerado no site da FCC. Depósito em conta e transferência ficam de fora.
+
+## A isenção foi negada. E agora?
+
+O resultado depois dos recursos saiu em 18/12/2026. Quem teve o pedido **deferido** já está inscrito e não gera boleto. Quem teve o pedido **negado** precisa voltar ao site da FCC, gerar o boleto e pagar até 05/01/2027.
+
+## Não tenho internet. Onde me inscrever?
+
+O Anexo V lista **postos de inscrição** com acesso à internet nos polos da Defensoria. O edital traz os endereços, mas não os horários, então confirme o atendimento antes de sair, por causa do fim de ano.
+
+| Cidade | Endereço do posto |
+|---|---|
+| Manacapuru | R. União, s/n, Bairro Aparecida |
+| Itacoatiara | Rua Borba, nº 2233, Pedreiras |
+| Parintins | Estrada Macurany, s/n, Conjunto João Novo |
+| Tefé | Estr. do Aeroporto, 4775, Bairro São Francisco |
+| Coari | Avenida do Futuro, s/n, União |
+| Manaus | Av. André Araújo, nº 679, Aleixo |
+
+Há postos também em Benjamin Constant, Eirunepé, Iranduba, Lábrea, Maués, São Gabriel da Cachoeira e Tabatinga. O de Manaus serve só para se inscrever: este cargo não tem vaga na capital.
+
+## Inscrição feita, por onde seguir?
+
+De 04/01 até a prova são quase nove semanas. Comece pelas 40 questões de Conhecimentos Específicos, que somam dois terços da nota. O [plano até 07/03](/noticias/dpeam-assistente-36-acertos-plano-ate-07-03/) mostra a conta dos 36 acertos e a divisão por semana, e o [guia do concurso DPE-AM](../../concurso-dpe-am-assistente/) traz a lista completa de polos.
+
+É um bom jeito de já pensar como servidor da Defensoria: conferir o documento antes de protocolar.
+
+## Perguntas frequentes
+
+### Até quando vão as inscrições da DPE-AM para Assistente?
+Até as 23h59 de 04/01/2027, no horário de Brasília, pelo site da FCC. O pagamento vai até 05/01/2027, dentro do horário bancário.
+
+### Posso trocar o polo depois de me inscrever?
+Não. O edital não aceita pedido de alteração de cargo nem de polo depois da inscrição efetivada.
+
+### Tem vaga em Manaus?
+Não para Assistente Técnico Administrativo. As vagas ficam em 12 polos do interior, e só o de Manacapuru tem vaga imediata.

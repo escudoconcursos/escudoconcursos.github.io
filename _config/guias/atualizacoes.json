@@ -94,6 +94,11 @@
  ],
  "concurso-dpe-am-assistente": [
   {
+   "data": "2026-12-18",
+   "texto": "Saiu o resultado dos pedidos de isenção depois dos recursos. Quem teve o pedido negado precisa gerar o boleto no site da FCC e pagar até 05/01/2027.",
+   "fonte": "https://www.concursosfcc.com.br/concursos/dpeam124/comunicado_de_isencao_apos_recursos_dpeam124.pdf"
+  },
+  {
    "data": "2026-12-02",
    "texto": "A Retificação nº 02/2026 dividiu os Conhecimentos Gerais em 12 questões de Língua Portuguesa, 4 de Legislação da Defensoria e 4 de Conhecimentos Jurídicos e Institucionais.",
    "fonte": "https://www.concursosfcc.com.br/concursos/dpeam124/edital_02_2026_retificacao_assinado.pdf"
@@ -311,6 +316,18 @@
    "texto": "A Lei nº 15.598/2026 fixou em 35 anos a idade máxima para PM e bombeiros militares, contada na publicação do edital. Este edital é anterior à lei: vale a regra que está nele, de não ter completado 30 anos, salvo retificação.",
    "link": "/noticias/idade-maxima-35-anos-pm-bombeiros-lei-15598/",
    "fonte": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"
+  }
+ ],
+ "concurso-gm-maraba": [
+  {
+   "data": "2026-11-30",
+   "texto": "A Fadesp incluiu na página do concurso a Lei nº 18.220/2023, que altera a Lei nº 17.361/2009, e a Lei nº 18.362/2024, que altera o Estatuto da Guarda (Lei nº 17.431/2010).",
+   "fonte": "https://portalfadesp.org.br/?page_id=28663"
+  },
+  {
+   "data": "2026-11-17",
+   "texto": "A retificação (Edital nº 02/2026) passou a exigir os 18 anos completos até o início do Curso de Formação, e não na data da inscrição. O máximo de 35 anos segue na data da inscrição.",
+   "fonte": "https://portalfadesp.org.br/wp-content/uploads/2026/11/Edital-No-02_2026_GMM_Retifica-o-Edital-no-01_2026-Pos-Periodo-de-Impugnacao.pdf"
   }
  ]
 }

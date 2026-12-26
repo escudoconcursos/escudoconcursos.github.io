@@ -5,7 +5,7 @@ titulo_seo: "DPE-AM Assistente: inscrições abrem hoje, 30/11, às 10h"
 descricao: "Inscrições da DPE-AM para Assistente Técnico Administrativo abrem hoje, 30/11, às 10h, no site da FCC. Taxa de R$ 100,00, isenção até 04/12 e prova em 07/03/2027."
 h1: "DPE-AM Assistente: inscrições abrem hoje, 30/11, às 10h, e o polo escolhido decide a cidade da prova"
 publicado: 2026-11-30
-atualizado_em: 2026-12-10
+atualizado_em: 2026-12-26
 curso_id: assistente-tecnico-dpe-am-2026
 guia: concurso-dpe-am-assistente
 capa_titulo: "DPE-AM Assistente: inscrições abrem 30/11"
@@ -63,7 +63,7 @@ O horário da prova segue o de Manaus. É uma prova só, de 60 questões de A a 
 
 ## Por onde começar a estudar?
 
-Quem se inscreve hoje tem pouco mais de 14 semanas até a prova. Como os Específicos valem 80% da nota e são o primeiro critério de desempate, eles abrem o plano: Direito Administrativo e Constitucional nas primeiras semanas, Noções de Administração em seguida. Nos Gerais, a Legislação da Defensoria cai pela letra da lei, então vale ler a Lei Complementar nº 80/1994 e a Lei Complementar estadual nº 01/1990 com o mesmo cuidado com que o futuro assistente vai consultá-las no atendimento ao assistido. Português entra todos os dias, em doses curtas.
+Quem se inscreve hoje tem pouco mais de 14 semanas até a prova. Como os Específicos valem dois terços da nota e são o primeiro critério de desempate, eles abrem o plano: Direito Administrativo e Constitucional nas primeiras semanas, Noções de Administração em seguida. Nos Gerais, a Legislação da Defensoria cai pela letra da lei, então vale ler a Lei Complementar nº 80/1994 e a Lei Complementar estadual nº 01/1990 com o mesmo cuidado com que o futuro assistente vai consultá-las no atendimento ao assistido. Português entra todos os dias, em doses curtas.
 
 ## Perguntas frequentes
 
@@ -71,7 +71,7 @@ Quem se inscreve hoje tem pouco mais de 14 semanas até a prova. Como os Especí
 Hoje, 30/11/2026, às 10h, no site da FCC. Vão até as 23h59 de 04/01/2027.
 
 ### Até quando posso pedir isenção da taxa?
-Até 04/12/2026. O resultado sai em 10/12/2026.
+O prazo terminou em 04/12/2026. O resultado saiu em 11/12/2026 e, depois dos recursos, em 18/12/2026.
 
 ### Posso fazer a prova em Manaus?
 Não para este cargo. A prova é na cidade-sede do polo escolhido na inscrição, e os 12 polos ficam no interior.
