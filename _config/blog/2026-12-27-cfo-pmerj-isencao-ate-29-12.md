@@ -8,14 +8,15 @@ publicado: 2026-12-27
 atualizado_em: 2026-12-27
 curso_id: pmerj-cfo-2027
 guia: concurso-cfo-pmerj
-fonte_imprensa: parcial
 capa_titulo: "CFO PMERJ: isenção até 29/12"
 capa_destaque: "29/12"
 valido_ate: 2026-12-29
-calculado: ["R$ 115,93", "R$ 57,97", "23/12"]
+calculado: ["R$ 115,93", "R$ 57,97", "23/12", "14/09/2026", "17/05/2026", "27/12/2026"]
 resumo: [["Concurso", "Curso de Formação de Oficiais da Polícia Militar do Estado do Rio de Janeiro"], ["Banca", "Fundação Cesgranrio"], ["Vagas", "100 e cadastro de reserva, para bacharéis em Direito"], ["Pedido de isenção", "até 23h59 de 29/12/2026"], ["Inscrições", "até 23h59 de 12/01/2027; taxa de R$ 173,89 paga até 14/01/2027"], ["Provas", "objetiva em 20/02/2027 e discursiva em 21/02/2027"]]
-fontes: [{"nome": "Edital de Abertura nº 001/2026 do CFO PMERJ, de 14/12/2026 (itens 4 e 5), na página de concursos da Cesgranrio", "url": "https://www.cesgranrio.org.br/concursos/"}, {"nome": "Folha Dirigida: o que mudou na retificação de 23/12/2026", "url": "https://folha.qconcursos.com/n/concurso-pmerj-cfo-2027-edital-retificado"}]
+fontes: [{"nome": "Edital de Abertura nº 001/2026 do CFO PMERJ, de 14/12/2026 (itens 4 e 5), na página de concursos da Cesgranrio", "url": "https://www.cesgranrio.org.br/concursos/"}, {"nome": "Retificação do edital do CFO PMERJ: Diário Oficial do Estado do Rio de Janeiro de 23/12/2026, Parte I, página 57 do arquivo digital", "url": "https://www.ioerj.com.br/portal/modules/conteudoonline/do_seleciona_edicao.php?data=MjAyNjEyMjM="}]
 ---
+
+**Correção em 27/12/2026:** a primeira versão deste texto, publicada hoje de manhã, usava regras do edital de abertura que a retificação de 23/12/2026 mudou. Corrigimos a renda exigida do doador de sangue, o período em que as doações contam e a parte dos documentos.
 
 O pedido de isenção da taxa do **CFO da PMERJ** termina **terça-feira, 29/12/2026, às 23h59**, no site da Cesgranrio. A taxa é de **R$ 173,89**. Podem pedir inscritos no CadÚnico de baixa renda, mesários da Justiça Eleitoral no Rio, doadores de sangue e candidatas vítimas de violência doméstica. Quem não se encaixa segue o caminho normal: inscrição até **12/01/2027** e boleto pago até **14/01/2027**.
 
@@ -23,45 +24,40 @@ O pedido de isenção da taxa do **CFO da PMERJ** termina **terça-feira, 29/12/
 
 | Situação | O que o edital exige |
 |---|---|
-| CadÚnico | Renda familiar por pessoa de até meio salário mínimo e NIS confirmado no cadastro na data da inscrição |
+| CadÚnico | Estar inscrito no cadastro e ter renda familiar por pessoa de até meio salário mínimo |
 | Mesário no Rio de Janeiro | Convocação nos 2 anos anteriores à publicação do edital, com documento da Justiça Eleitoral |
-| Doador regular de sangue | Pelo menos 3 doações em 12 meses |
-| Doador de sangue com menos doações | Desconto parcial da Lei Estadual nº 8.920/2020 |
-| Vítima de violência doméstica e familiar | Candidata amparada pela Lei Estadual nº 10.932/2025 |
+| Doador de sangue | Renda líquida mensal de até 3 salários mínimos e doações em instituição oficial de saúde; a isenção é total ou parcial |
+| Vítima de violência doméstica e familiar | Decisão que concedeu a medida protetiva, termo de concessão da medida ou sentença com trânsito em julgado (Lei Estadual nº 10.932/2025) |
 
-Pedido pelo CadÚnico sem o NIS nem é analisado. E ter conseguido isenção em outro concurso não garante a deste.
+Ter conseguido isenção em outro concurso não garante a deste.
 
 Para o mesário, a conta de 2 anos importa: a eleição de 2026 entra, e a de outubro de 2024 já ficou fora do período.
 
 ## Quanto o doador de sangue deixa de pagar?
 
-A Lei nº 8.920/2020 prevê duas faixas de desconto, além da isenção total do doador regular. Sobre a taxa de R$ 173,89, fica assim:
+A retificação traz três faixas, com base na Lei Estadual nº 8.920/2020. O período das doações é contado para trás a partir do fim das inscrições, em **12/01/2027**. O comprovante, porém, vai junto com o pedido, até 29/12. Sobre a taxa de R$ 173,89, fica assim:
 
-| Doações | Desconto | Valor a pagar, em conta aproximada |
-|---|---|---|
-| 1 nos últimos 120 dias | 1/3 | R$ 115,93 |
-| 2 nos últimos 240 dias | 2/3 | R$ 57,97 |
-| 3 nos últimos 12 meses | Total | Nada |
+| Doações | Conta desde, aproximadamente | Desconto | Valor a pagar, aproximado |
+|---|---|---|---|
+| 1 em 120 dias | 14/09/2026 | 1/3 | R$ 115,93 |
+| 2 em 240 dias | 17/05/2026 | 2/3 | R$ 57,97 |
+| 3 em 12 meses | janeiro de 2026 | Total | Nada |
 
-A lei também pede renda familiar mensal de até 3 salários mínimos.
+Em **todas** as faixas é preciso comprovar renda líquida mensal de até 3 salários mínimos, **individual ou familiar**. O comprovante é do candidato ou de quem o sustenta. Antes da retificação, o edital tinha uma categoria de doador regular sem essa exigência. Ela saiu.
 
-## O que mudou na retificação de 23/12?
+## Já pedi a isenção antes de 23/12. Preciso rever?
 
-Segundo a Folha Dirigida, uma retificação publicada no Diário Oficial do Estado em 23/12/2026 detalhou essas regras, sem mexer no prazo final. Não conseguimos abrir o texto oficial, então confira o edital retificado na página da Cesgranrio antes de enviar. Os pontos noticiados são estes:
+Vale a pena, principalmente se você pediu como doador de sangue e não enviou comprovante de renda. Releia a nova redação do item 5 do edital, publicada no Diário Oficial do Estado de 23/12/2026, e confira na área do candidato o que foi enviado. Em caso de dúvida, fale com a Cesgranrio antes de 29/12.
 
-- as doações passam a ser contadas até o fim das inscrições e precisam ter sido feitas em instituição oficial de saúde;
-- a renda de até 3 salários mínimos vale também para a isenção total do doador;
-- a vítima de violência doméstica envia a decisão que concedeu a medida protetiva, o termo da medida ou a sentença com trânsito em julgado.
-
-Se você já pediu a isenção antes do dia 23, vale reler essa parte.
+Se for baixar o edital na página da banca, atenção à data: o arquivo que estava lá em 27/12/2026 ainda era o de 14/12/2026, sem a retificação.
 
 ## Como enviar sem perder o pedido
 
-O edital não deixa completar o pedido depois do envio. Confira tudo antes de confirmar:
+Confira tudo antes de confirmar o envio:
 
-1. Separe a identidade ou o CPF e o comprovante da sua situação, em cópia legível.
-2. Salve em PDF ou TIF. No caso do mesário, o edital limita o arquivo a 1 MB.
-3. Envie pelo site da Cesgranrio. Correio, fax e e-mail não valem.
+1. Separe o comprovante da sua situação, em cópia legível. O doador precisa do comprovante de cada doação e do comprovante de renda.
+2. Veja no formulário o formato e o tamanho de arquivo aceitos.
+3. Envie pelo site da Cesgranrio.
 4. Não deixe para a noite de 29/12: arquivo pesado e site cheio podem custar a isenção.
 
 Sem internet em casa, há posto de inscrição na Rua Santa Alexandrina, 1011, Rio Comprido, de segunda a sexta, das 9h às 16h. Confirme o atendimento nesta semana de fim de ano.
@@ -91,4 +87,4 @@ Até 23h59 de 29/12/2026, no site da Cesgranrio. O resultado preliminar sai em 0
 Sim. As inscrições vão até 12/01/2027, com taxa de R$ 173,89 paga por boleto até 14/01/2027.
 
 ### Quem doou sangue uma vez tem direito a algo?
-Pela Lei nº 8.920/2020, uma doação nos últimos 120 dias dá desconto de 1/3 da taxa, com renda familiar de até 3 salários mínimos.
+Sim, a desconto de 1/3 da taxa. A doação precisa estar nos 120 dias anteriores ao fim das inscrições, em 12/01/2027, e a renda líquida, individual ou familiar, deve ser de até 3 salários mínimos.
