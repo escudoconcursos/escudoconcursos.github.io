@@ -84,7 +84,7 @@ RAPIDAS = {
     },
     "eam-aprendiz-marinheiro-2027": {
         "nome": "EAM 2027 Aprendiz-Marinheiro",
-        "quando": "A prova escrita objetiva do CPAEAM/2027, da Marinha do Brasil, está marcada para 25/04/2027, com início às 10h30 (horário de Brasília) e duração de 4 horas, segundo o cronograma do edital de 17/12/2026. As inscrições vão de 25/01 a 24/02/2027, pela internet, com taxa de R$ 56,00.",
+        "quando": "A prova escrita objetiva do CPAEAM/2027, da Marinha do Brasil, está marcada para 25/04/2027, com início às 10h30 (horário de Brasília) e duração de 4 horas, segundo o cronograma do edital de 17/12/2026. As inscrições vão de 25/01 a 08/03/2027, pela internet, com taxa de R$ 56,00.",
         "vagas": "O edital oferece 1.000 vagas (840 para homens e 160 para mulheres) nas Escolas de Aprendizes-Marinheiros de Fortaleza, Vila Velha, Florianópolis e Olinda. Exige ensino médio concluído ou em conclusão e idade de 18 anos completos a menos de 22 em 30/06/2028. O Aprendiz-Marinheiro recebe bolsa-auxílio de R$ 1.424,26 durante o curso de formação.",
         "prova": "São 50 questões de 2 pontos, em 4 horas: 15 de Língua Portuguesa, 15 de Matemática, 15 de Ciências (Física e Química) e 5 de Inglês. Fica eliminado quem tirar menos de 40 de 100 pontos ou zero em qualquer disciplina. O curso em PDF da ESCUDO cobre as 5 disciplinas, com 93 capítulos e 543 questões comentadas, e tem 7 dias de garantia pela Hotmart.",
         "curso": "93 capítulos e 543 questões comentadas",
