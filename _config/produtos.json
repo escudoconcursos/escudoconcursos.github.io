@@ -504,11 +504,11 @@
       ],
       "imagem": "assets/img/produto-tecnico-banco-central-2027.webp",
       "alt": "Curso em PDF ESCUDO: Técnico do Banco Central, pré-edital 2027, 140 capítulos e 1.088 questões comentadas",
-      "preco": 47,
+      "preco": 57,
       "cupom": {
-        "codigo": "BACEN37",
-        "preco": 37,
-        "ate": "2026-12-31"
+        "codigo": "BACEN47",
+        "preco": 47,
+        "ate": "2027-01-31"
       },
       "prova": "2099-12-31",
       "link": "tecnico-banco-central-2027/",
