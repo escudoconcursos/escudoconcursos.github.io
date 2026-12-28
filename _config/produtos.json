@@ -611,6 +611,52 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "prf-agente-administrativo-2027",
+      "atalho": "prfadm",
+      "carreira": "administrativo",
+      "tema": "tema-anil",
+      "tag": "PRF · Pré-edital",
+      "titulo": "Agente Administrativo da PRF",
+      "itens": [
+        "127 capítulos e 630 questões comentadas de A a E",
+        "2 simulados de 60 questões, base no edital de 2014"
+      ],
+      "imagem": "assets/img/produto-prf-agente-administrativo-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Agente Administrativo da PRF, pré-edital, 127 capítulos e 630 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "PRFADM37",
+        "preco": 37,
+        "ate": "2027-01-31"
+      },
+      "prova": "2099-12-31",
+      "link": "prf-agente-administrativo-2027/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "gm-toledo-2027",
+      "atalho": "toledo",
+      "carreira": "policial",
+      "tema": "tema-cobalto",
+      "tag": "GM Toledo/PR · Pré-edital",
+      "titulo": "Guarda Municipal de Toledo/PR",
+      "itens": [
+        "73 capítulos e 365 questões comentadas de A a E",
+        "2 simulados de 40 questões e a lei da carreira"
+      ],
+      "imagem": "assets/img/produto-gm-toledo-2027.webp",
+      "alt": "Curso em PDF ESCUDO: Guarda Municipal de Toledo/PR, pré-edital, 73 capítulos e 365 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "TOLEDO37",
+        "preco": 37,
+        "ate": "2027-01-31"
+      },
+      "prova": "2099-12-31",
+      "link": "gm-toledo-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "inss-tecnico-seguro-social-2026",
       "atalho": "inss",
       "carreira": "administrativo",

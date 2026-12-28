@@ -164,3 +164,6 @@
 .tema-platina .etq span{background:rgba(212,218,227,.14)}
 .tema-quartzo .etq span{background:rgba(255,191,178,.14)}
 .tema-pitaya .etq span{background:rgba(255,0,149,.14)}
+
+.tema-cobalto .etq span{background:rgba(30,90,168,.22)}
+.tema-cobalto .avise p,.tema-cobalto .avise .lista-nota{color:#B8C4D8}

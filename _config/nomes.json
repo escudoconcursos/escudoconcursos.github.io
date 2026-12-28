@@ -71,6 +71,8 @@
     "ifg-assistente-administracao-2026": {"sigla": "IFG", "cargo": "Assistente em Administração", "uf": "GO"},
     "trt4-tecnico-administrativo-2026": {"sigla": "TRT-4", "cargo": "Técnico Judiciário Área Administrativa", "uf": "RS"},
     "inss-tecnico-seguro-social-2026": {"sigla": "INSS", "cargo": "Técnico do Seguro Social", "uf": "BR"},
+    "gm-toledo-2027": {"sigla": "GM Toledo", "cargo": "Guarda Municipal", "uf": "PR", "ano": "2027"},
+    "prf-agente-administrativo-2027": {"sigla": "PRF", "cargo": "Agente Administrativo", "uf": "BR", "ano": "2027"},
     "tecnico-banco-central-2027": {"sigla": "Banco Central", "cargo": "Técnico", "uf": "BR", "ano": "2027"},
     "bnb-analista-bancario-2027": {"sigla": "BNB", "cargo": "Analista Bancário", "uf": "NE", "ano": "2027"},
     "policial-penal-pr-2026": {"sigla": "Polícia Penal PR", "cargo": "Policial Penal", "uf": "PR"},

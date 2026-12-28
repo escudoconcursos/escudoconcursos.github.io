@@ -604,3 +604,6 @@ a.chip{text-decoration:none}
 
 /* urucum, BNB Analista Bancario 1 2027 (18/12/2026): vermelho-alaranjado do Nordeste, botao com texto navy. Acrescentar ao fim de 07-site/assets/css/escudo.css no lancamento */
 .tema-urucum{--c:#E2492F; --cb:#F5A08E; --cd:#9A2412; --cbtn1:#F5A08E; --cbtn2:#E2492F; --cbtn-txt:#0B1A33}
+
+/* anil, PRF Agente Administrativo (28/12/2026). Acrescentar ao fim de 07-site/assets/css/escudo.css no lancamento */
+.tema-anil{--c:#6C7DD6; --cb:#A3B0EA; --cd:#3D4E9E; --cbtn1:#4A5DB5; --cbtn2:#2F3D85; --cbtn-txt:#fff}
