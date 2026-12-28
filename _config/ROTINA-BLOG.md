@@ -52,6 +52,11 @@ Responder e escrever sempre em português do Brasil, sem travessão. Horários s
 11. O IndexNow é avisado sozinho pelo GitHub Actions a cada push no `main`.
 12. Resumo final em 3 a 5 linhas: posts publicados (link), barrados e motivo, pautas descartadas, quantos cursos pré-edital a varredura olhou e o que achou, e as linhas "INSTAGRAM:" de novidade de concurso com curso nosso.
 
+## Fontes que abrem neste ambiente (28/12/2026)
+
+- Páginas de concurso do Cebraspe (`www.cebraspe.org.br/concursos/<sigla>`): só com navegador. Playwright + Chromium do ambiente mostram a lista de editais com data e hora.
+- Diário Oficial da União do dia: `https://www.in.gov.br/leiturajornal?data=DD-MM-AAAA&secao=do3` traz o JSON `params` com todos os atos; filtrar por órgão. O texto de cada ato está em `https://www.in.gov.br/web/dou/-/<urlTitle>`. Olhar todo dia: foi assim que o edital do Banco Central foi confirmado na manhã em que saiu.
+
 ## Quando um fato muda
 
 Retificação de algo já publicado: editar o mesmo post, mudar `atualizado_em` e acrescentar uma linha "Atualização em dd/mm/aaaa: ..." no topo. Não criar post novo para o mesmo fato. E acrescentar a linha da mudança em `_config/guias/atualizacoes.json` (se for pequena) para ela aparecer no topo do guia.
@@ -100,13 +105,17 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - 03/02: DPE-AM Assistente, edital de convocação com os locais de prova em 05/02/2027.
 - 23/01: GM Marabá, gabarito preliminar em 25/01/2027 (GM São Gonçalo está com o cronograma suspenso).
 - 30/01: GCM Angra, gabarito preliminar em 01/02/2027 (a Retificação nº 01, de 01/12/2026, adiou a prova de 24/01 para 31/01/2027; reescrever gcm-angra-inscricoes-terminam-21-12).
+- 05/01: Banco Central Técnico, isenção até as 18h de 06/01/2027 (reescrever banco-central-tecnico-edital-publicado-50-vagas ou post novo); inscrições até 04/02/2027 (posts nos últimos 10 dias, prioridade de vendas).
 - 05/01: IFG Assistente, deferimento das inscrições em 06/01/2027 (reescrever ifg-assistente-inscricoes-terminam-23-12 em 06 ou 07/01).
 - 20/01: IFG Assistente, edital de horário e local da prova em 22/01/2027.
 - 13/02: IFG Assistente, prova em 14/02 e gabarito preliminar em 15/02/2027.
 - 15/03: GCM Parnaíba, Cartão de Confirmação com o local de prova em 17/03/2027.
 - ~~27/12: PC-AC, resultado preliminar da isenção reaberta em 29/12/2026~~ (feito 27/12: reescrever pcac-inscricoes-abrem-11-11 em 29 ou 30/12 com o resultado e em 13/01 com o definitivo).
 - 05/01: CFO PMERJ, resultado preliminar da isenção em 05/01/2027 e definitivo em 12/01 (reescrever cfo-pmerj-isencao-ate-29-12 em 30 ou 31/12 para o prazo de inscrição, até 12/01/2027).
+- 01/02: ANPD Especialista, resultado provisório da isenção de 03 a 05/02/2027 e final em 17/02 (reescrever anpd-especialista-inscricoes-abrem-28-12); inscrições até 25/01/2027 (post nos últimos 10 dias).
 - 10/02: CFO PMERJ, cartão com os locais de prova a partir de 12/02/2027.
 - 17/02: PC-AC, locais de prova em 19/02/2027 (prova adiada para 28/02/2027 pelo Edital nº 002 SEAD/PCAC).
 - 26/02: PC-AC, gabarito preliminar em 01/03/2027.
+- 31/03: ANPD Especialista, edital com a consulta aos locais de prova em 02/04/2027.
+- 02/04: Banco Central Técnico, locais de prova a partir de 05/04/2027.
 A cada nova etapa achada num edital ou retificação, acrescentar a linha aqui na ordem da data.
