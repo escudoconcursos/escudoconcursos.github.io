@@ -1,6 +1,7 @@
 ---
 slug: banco-central-tecnico-edital-publicado-50-vagas
 tipo: noticia
+curso_id: tecnico-banco-central-2027
 titulo_seo: "Banco Central: edital de Técnico com 50 vagas e R$ 8.300"
 descricao: "Saiu o edital do Banco Central para Técnico: 50 vagas, nível médio, R$ 8.300,00, inscrições de 04/01 a 04/02/2027 e prova da FGV em 11/04. Veja o que cai."
 h1: "Banco Central: saiu o edital de Técnico, com 50 vagas de nível médio e salário de R$ 8.300"
@@ -10,7 +11,7 @@ capa_titulo: "Banco Central: saiu o edital de Técnico"
 capa_destaque: "50 vagas"
 valido_ate: 2027-02-04
 resumo: [["Órgão", "Banco Central do Brasil"], ["Edital do Técnico", "nº 2/2026, no Diário Oficial da União de 28/12/2026"], ["Banca", "FGV"], ["Vagas", "50 imediatas, mais cadastro de reserva; nível médio"], ["Remuneração inicial", "R$ 8.300,00, para 40 horas semanais"], ["Inscrições", "04/01/2027 (16h) a 04/02/2027 (18h), taxa de R$ 70,00"], ["Provas", "11/04/2027, das 8h às 13h30, em todas as capitais"]]
-calculado: ["28/12/2026", "28/12", "04/01/2027", "04/02/2027", "05/02/2027", "06/01/2027", "04/01", "04/02", "06/01", "11/04", "11/04/2027", "05/04/2027", "150", "40%"]
+calculado: ["28/12/2026", "28/12", "04/01/2027", "04/02/2027", "05/02/2027", "06/01/2027", "04/01", "04/02", "06/01", "11/04", "11/04/2027", "05/04/2027", "150", "40%", "131", "1.016", "80", "31/01/2027", "R$ 47", "R$ 57"]
 fontes: [{"nome": "Edital nº 2/2026 do Banco Central, cargo de Técnico (Diário Oficial da União de 28/12/2026)", "url": "https://www.in.gov.br/web/dou/-/edital-n-2/2026-24-de-dezembro-de-2026-752812729"}, {"nome": "Edital nº 1/2026 do Banco Central, cargo de Auditor (Diário Oficial da União de 28/12/2026)", "url": "https://www.in.gov.br/web/dou/-/edital-n-1/2026-de-24-de-dezembro-de-2026-752803951"}]
 ---
 
@@ -83,7 +84,7 @@ Microeconomia, Macroeconomia e Sistema Financeiro Nacional não aparecem como ma
 
 Comece pelas matérias que valem mais: Direito Constitucional e Administrativo tem 10 questões com peso 1,2, e a Lei nº 8.112/1990 aparece nos específicos e em Cidadania. Reserve também uma redação por semana desde já.
 
-O [curso ESCUDO de Técnico do Banco Central em PDF](/tecnico-banco-central-2027/?src=blog-banco-central-tecnico-edital-publicado-50-vagas) foi feito antes deste edital e está em atualização. Ele já traz Português, Raciocínio Lógico, Direito, Lei nº 8.112, Ética, Gestão Pública, Gestão de Pessoas, Recursos Materiais e Redação. Ainda não tem como disciplina as matérias novas: Letramento em Tecnologia, Matemática Financeira, Gestão Orçamentária e Financeira e Segurança Institucional.
+O [curso ESCUDO de Técnico do Banco Central em PDF](/tecnico-banco-central-2027/?src=blog-banco-central-tecnico-edital-publicado-50-vagas) já segue o Edital nº 2/2026: 131 capítulos, 1.016 questões comentadas e 2 simulados de 80 questões, com um módulo para cada disciplina, inclusive Letramento em Tecnologia, Gestão Orçamentária e Financeira e Segurança Institucional, e a Matemática Financeira dentro de Raciocínio Lógico. Sai por R$ 47 com o cupom BACEN47 até 31/01/2027 (preço cheio de R$ 57).
 
 ## Perguntas frequentes
 

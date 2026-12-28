@@ -1121,10 +1121,10 @@
   {"item": "2 simulados inéditos de 60 questões", "img": "assets/img/bnb-analista-bancario/b-simulado", "alt": "Primeira página do Simulado 1"}
  ],
  "tecnico-banco-central-2027": [
-  {"item": "Fundamentos de Contabilidade em 20 capítulos,", "img": "assets/img/banco-central-tecnico/b-contabilidade", "alt": "Sumário de Fundamentos de Contabilidade"},
-  {"item": "Sistema Financeiro Nacional e Banco Central em 7 capítulos", "img": "assets/img/banco-central-tecnico/b-sfn", "alt": "Sumário de Sistema Financeiro Nacional e Banco Central"},
-  {"item": "Navegação clicável: do sumário você vai", "img": "assets/img/banco-central-tecnico/b-sumario", "alt": "Sumário geral clicável da apostila"},
-  {"item": "2 simulados inéditos de 60 questões", "img": "assets/img/banco-central-tecnico/b-simulado", "alt": "Primeira página do Simulado 1"}
+  {"item": "Letramento em Tecnologia em 15 capítulos", "img": "assets/img/banco-central-tecnico/b-tecnologia", "alt": "Sumário de Letramento em Tecnologia"},
+  {"item": "Gestão Orçamentária e Financeira em 22 capítulos", "img": "assets/img/banco-central-tecnico/b-orcamentaria", "alt": "Sumário de Gestão Orçamentária e Financeira"},
+  {"item": "Logística e Patrimônio", "img": "assets/img/banco-central-tecnico/b-logistica", "alt": "Sumário de Gestão Logística e Patrimonial"},
+  {"item": "2 simulados inéditos de 80 questões", "img": "assets/img/banco-central-tecnico/b-simulado", "alt": "Primeira página do Simulado 1"}
  ],
  "inss-tecnico-seguro-social-2026": [
   {"item": "Direito Previdenciário em 78 capítulos:", "img": "assets/img/inss-tecnico/b-previdenciario", "alt": "Sumário de Plano de Benefícios e EC 103/2019"},

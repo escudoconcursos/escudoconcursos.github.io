@@ -1,6 +1,7 @@
 {
   "_sobre": "Kit completo (curso + extras) vendido como oferta própria do curso na Hotmart, com turma Kit que libera o módulo de extras. Usado pelo conversao.py. Sem cupom e sem parcelamento.",
   "kits": {
+    "tecnico-banco-central-2027": {"link": "https://pay.hotmart.com/I108738985L?checkoutMode=10&off=zma0xvjv&src=site", "preco": "89,90", "separado": "112,60", "itens": ["Curso completo em PDF", "Revisão Expressa", "Bateria Extra de Questões", "Lei Seca do Edital", "Planilha de Estudos + App"]},
     "escrevente-tjsp-2026": {
       "link": "https://pay.hotmart.com/E108172281E?checkoutMode=10&off=erp7parj&src=site",
       "preco": "79,90",
