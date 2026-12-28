@@ -28,6 +28,9 @@ SIMULADO1 = {  # exceções por página: "slug": "texto"
 }
 
 SIMULADO2 = {
+    "seedf-apoio-administrativo-2026": "em 30/05/2027, 7 dias antes da prova, para o último teste.",
+    "seedf-monitor-2026": "em 30/05/2027, 7 dias antes da prova, para o último teste.",
+    "seedf-gestor-parte-comum-2026": "em 30/05/2027, 7 dias antes da prova, para o último teste.",
     "pmpe-soldado-2026": "em 14/02/2027, 7 dias antes da prova, para o último teste.",
     "gm-sao-goncalo-2026": "em 17/01/2027, 7 dias antes da prova, para o último teste.",
     "pmal-soldado-2026": "em 10/01/2027, 7 dias antes da prova, para o último teste.",

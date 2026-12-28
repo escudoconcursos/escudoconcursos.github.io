@@ -198,6 +198,78 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "seedf-gestor-parte-comum-2026",
+      "atalho": "seedfgestor",
+      "carreira": "educacao",
+      "tema": "tema-indigo",
+      "tag": "SEEDF 2026 · Quadrix",
+      "titulo": "Gestor da SEEDF: parte comum (sem os específicos)",
+      "itens": [
+        "84 capítulos e 800 itens comentados",
+        "2 simulados de 80 itens Certo ou Errado"
+      ],
+      "imagem": "assets/img/produto-seedf-gestor-parte-comum-2026.webp",
+      "alt": "Curso em PDF ESCUDO: Gestor da SEEDF: parte comum (sem os específicos), 84 capítulos e 800 itens comentados",
+      "preco": 47,
+      "cupom": {
+        "codigo": "SEEDFGES37",
+        "preco": 37,
+        "ate": "2027-03-08"
+      },
+      "inscricoes_ate": "2027-03-08",
+      "prova": "2027-06-06",
+      "link": "seedf-gestor-parte-comum-2026/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "seedf-monitor-2026",
+      "atalho": "seedfmonitor",
+      "carreira": "educacao",
+      "tema": "tema-laranja",
+      "tag": "SEEDF 2026 · Quadrix",
+      "titulo": "Monitor em Gestão Educacional da SEEDF",
+      "itens": [
+        "128 capítulos e 1.250 itens comentados",
+        "2 simulados de 120 itens Certo ou Errado"
+      ],
+      "imagem": "assets/img/produto-seedf-monitor-2026.webp",
+      "alt": "Curso em PDF ESCUDO: Monitor em Gestão Educacional da SEEDF, 128 capítulos e 1.250 itens comentados",
+      "preco": 57,
+      "cupom": {
+        "codigo": "SEEDFMON47",
+        "preco": 47,
+        "ate": "2027-03-08"
+      },
+      "inscricoes_ate": "2027-03-08",
+      "prova": "2027-06-06",
+      "link": "seedf-monitor-2026/",
+      "botao": "Ver o curso"
+    },
+    {
+      "id": "seedf-apoio-administrativo-2026",
+      "atalho": "seedfapoio",
+      "carreira": "educacao",
+      "tema": "tema-ciano",
+      "tag": "SEEDF 2026 · Quadrix",
+      "titulo": "Apoio Administrativo da SEEDF",
+      "itens": [
+        "124 capítulos e 1.210 itens comentados",
+        "2 simulados de 120 itens Certo ou Errado"
+      ],
+      "imagem": "assets/img/produto-seedf-apoio-administrativo-2026.webp",
+      "alt": "Curso em PDF ESCUDO: Apoio Administrativo da SEEDF, 124 capítulos e 1.210 itens comentados",
+      "preco": 57,
+      "cupom": {
+        "codigo": "SEEDFAPOIO47",
+        "preco": 47,
+        "ate": "2027-03-08"
+      },
+      "inscricoes_ate": "2027-03-08",
+      "prova": "2027-06-06",
+      "link": "seedf-apoio-administrativo-2026/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "seedf-professor-2026",
       "atalho": "seedf-professor",
       "carreira": "educacao",

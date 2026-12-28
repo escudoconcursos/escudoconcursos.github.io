@@ -547,6 +547,30 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "seedf-gestor-parte-comum-2026": [
+  {"item": "Curso em PDF", "img": "assets/img/seedf-gestor/capa", "alt": "Capa do curso"},
+  {"item": "Conhecimentos Básicos:", "img": "assets/img/seedf-gestor/b-portugues", "alt": "Sumário de Língua Portuguesa"},
+  {"item": "Conhecimentos Complementares:", "img": "assets/img/seedf-gestor/b-administrativo", "alt": "Sumário de Direito Administrativo"},
+  {"item": "Específicos comuns", "img": "assets/img/seedf-gestor/b-educacional", "alt": "Sumário de Legislação Educacional"},
+  {"item": "Prova discursiva:", "img": "assets/img/seedf-gestor/b-discursiva", "alt": "Sumário da prova discursiva"},
+  {"item": "Navegação clicável", "img": "assets/img/seedf-gestor/b-sumario", "alt": "Sumário geral clicável da apostila"}
+ ],
+ "seedf-monitor-2026": [
+  {"item": "Curso em PDF", "img": "assets/img/seedf-monitor/capa", "alt": "Capa do curso"},
+  {"item": "Conhecimentos Básicos:", "img": "assets/img/seedf-monitor/b-portugues", "alt": "Sumário de Língua Portuguesa"},
+  {"item": "Conhecimentos Complementares:", "img": "assets/img/seedf-monitor/b-administrativo", "alt": "Sumário de Direito Administrativo"},
+  {"item": "Conhecimentos Específicos:", "img": "assets/img/seedf-monitor/b-educacional", "alt": "Sumário de Legislação Educacional"},
+  {"item": "Prova discursiva:", "img": "assets/img/seedf-monitor/b-discursiva", "alt": "Sumário da prova discursiva"},
+  {"item": "Navegação clicável", "img": "assets/img/seedf-monitor/b-sumario", "alt": "Sumário geral clicável da apostila"}
+ ],
+ "seedf-apoio-administrativo-2026": [
+  {"item": "Curso em PDF", "img": "assets/img/seedf-apoio/capa", "alt": "Capa do curso"},
+  {"item": "Conhecimentos Básicos:", "img": "assets/img/seedf-apoio/b-portugues", "alt": "Sumário de Língua Portuguesa"},
+  {"item": "Conhecimentos Complementares:", "img": "assets/img/seedf-apoio/b-administrativo", "alt": "Sumário de Direito Administrativo"},
+  {"item": "Conhecimentos Específicos:", "img": "assets/img/seedf-apoio/b-educacional", "alt": "Sumário de Legislação Educacional"},
+  {"item": "Prova discursiva:", "img": "assets/img/seedf-apoio/b-discursiva", "alt": "Sumário da prova discursiva"},
+  {"item": "Navegação clicável", "img": "assets/img/seedf-apoio/b-sumario", "alt": "Sumário geral clicável da apostila"}
+ ],
  "seedf-professor-2026": [
   {
    "item": "Complementares em 30 capítulos",

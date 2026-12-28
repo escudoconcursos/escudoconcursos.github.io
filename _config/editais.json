@@ -1,6 +1,18 @@
 {
  "_leia": "Selo do edital nas páginas de curso (onda1.py). 'aberto': edital publicado (texto do edital e banca). 'pre': pré-edital, com o último edital usado como base (vazio = sem número). Ao sair edital novo ou retificação que mude o número, atualizar aqui e rodar onda1.py.",
  "aberto": {
+  "seedf-apoio-administrativo-2026": {
+   "edital": "Edital nº 50/2026, de 22/12/2026",
+   "banca": "Instituto Quadrix"
+  },
+  "seedf-monitor-2026": {
+   "edital": "Edital nº 50/2026, de 22/12/2026",
+   "banca": "Instituto Quadrix"
+  },
+  "seedf-gestor-parte-comum-2026": {
+   "edital": "Edital nº 50/2026, de 22/12/2026",
+   "banca": "Instituto Quadrix"
+  },
   "tecnico-banco-central-2027": {"edital": "Edital nº 2/2026, publicado em 28/12/2026", "banca": "FGV"},
   "pmpe-soldado-2026": {
    "edital": "Edital de Abertura nº 001/2026",
