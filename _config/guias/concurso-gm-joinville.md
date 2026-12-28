@@ -15,7 +15,7 @@ A Prefeitura de Joinville (SC) já contratou o Instituto AOCP para um novo concu
 
 > **Resposta rápida:** pré-edital. Banca definida: Instituto AOCP (Termo de Dispensa nº 559/2026, de 22/09/2026), para um concurso conjunto de Guarda Municipal e Agentes de Trânsito. Edital, vagas, salário, taxa e data de prova ainda não saíram. Referência de estudo: edital 004/2019-SGP, com 35 questões de cinco alternativas, nota mínima de 40 pontos e 15 questões de conhecimentos específicos.
 
-**Curso ESCUDO GM Joinville 2026 em PDF:** 115 capítulos e 570 questões comentadas, 2 simulados de 35 questões, feitos sobre o programa do último edital. De R$ 47 por R$ 37 com o cupom JOINVILLE37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. [Ver o curso](/gm-joinville-2026/)
+**Curso ESCUDO GM Joinville 2026 em PDF:** 118 capítulos e 585 questões comentadas, 2 simulados de 35 questões, feitos sobre o programa do último edital. De R$ 47 por R$ 37 com o cupom JOINVILLE37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. [Ver o curso](/gm-joinville-2026/)
 
 ## O que é o concurso da Guarda Municipal de Joinville?
 
@@ -44,7 +44,7 @@ Durante o curso de formação de 2019, o candidato recebia o equivalente ao venc
 
 O edital novo vai fixar os requisitos. Hoje, a LC 397/2013, com a redação da LC 678/2024, exige: ensino médio completo, idoneidade moral comprovada por investigação social e certidões, sem antecedentes criminais, aptidão física, mental e psicológica, exame toxicológico, CNH categoria AB e aprovação no curso de formação.
 
-Há ainda uma mudança em tramitação. O PLC 54/2026, do Poder Executivo, foi protocolado na Câmara de Vereadores em 09/10/2026 e propõe idade mínima de 18 e máxima de 35 anos na data da inscrição. Em 06/11/2026 o relator da CCJ deu parecer pela aprovação, com a Emenda 1, que sobe a idade máxima para 40 anos. Em 07/11/2026 o projeto aguardava discussão e votação e ainda não era lei. Confira o resultado antes de contar com qualquer limite de idade.
+A regra de idade mudou em dezembro de 2026. A Lei Complementar 793, de 8 de dezembro de 2026, que veio do PLC 54/2026, incluiu na lei da Guarda (LC 397/2013) idade mínima de 18 e máxima de 40 anos na data da inscrição.
 
 No edital de 2019 os requisitos eram ensino médio completo, CNH categoria B, idade mínima de 18 anos, nacionalidade brasileira, quitação eleitoral e militar, ausência de antecedentes criminais e de demissão do serviço público nos últimos 5 anos.
 
@@ -56,6 +56,7 @@ Não há data oficial para o edital, as inscrições nem a prova.
 |---|---|---|
 | Termo de dispensa da AOCP | 22/09/2026 | não se aplica |
 | PLC 54/2026 protocolado na Câmara | 09/10/2026 | não se aplica |
+| Lei Complementar 793/2026 (idade de 18 a 40 anos) | 08/12/2026 | não se aplica |
 | Publicação do edital | a definir | 14/10/2019 |
 | Inscrições | a definir | 15/10 a 13/11/2019 |
 | Prova objetiva | a definir | 15/12/2019 |
@@ -107,7 +108,7 @@ Prioridades para quem começa agora:
 2. **História e Geografia de Joinville logo em seguida.** São 10 de 35 questões, 29% da prova, e o conteúdo é regional, sem atalho: cidade em dados, colonização, economia, cultura e turismo.
 3. **Português e Matemática com treino diário.** Valem menos pontos, mas a regra de ao menos 1 acerto por disciplina elimina quem zera qualquer uma delas. A Matemática do programa de 2019 vai bem além do básico.
 
-**Curso ESCUDO GM Joinville 2026 em PDF:** os quatro blocos do último edital em capítulos próprios, com a história e a geografia de Joinville, a LC 397 e a LC 266 escritas do zero, e 570 questões de cinco alternativas com gabarito comentado. [Ver o curso](/gm-joinville-2026/)
+**Curso ESCUDO GM Joinville 2026 em PDF:** os quatro blocos do último edital em capítulos próprios, com a história e a geografia de Joinville, a LC 397 e a LC 266 escritas do zero, e 585 questões de cinco alternativas com gabarito comentado. [Ver o curso](/gm-joinville-2026/)
 
 ## Quais são as outras etapas?
 
@@ -149,7 +150,7 @@ O Instituto AOCP, contratado por dispensa de licitação (Termo nº 559/2026, de
 Ainda não há vagas nem remuneração oficiais para o concurso novo. No edital de 2019 foram 5 vagas (4 de ampla concorrência e 1 para PcD) mais cadastro reserva, com vencimento base de R$ 3.255,59.
 
 ### Existe idade máxima para entrar na Guarda de Joinville?
-Pela lei vigente e pelo edital de 2019, só havia idade mínima de 18 anos. O PLC 54/2026 propõe máxima de 35 anos (a Emenda 1, 40 anos), mas em 07/11/2026 ainda não era lei.
+Sim. A Lei Complementar 793, de 8 de dezembro de 2026, fixou idade mínima de 18 e máxima de 40 anos na data da inscrição. No edital de 2019, só havia idade mínima de 18 anos.
 
 ### Como foi a prova de 2019?
 Foram 35 questões de cinco alternativas, 10 de História e Geografia de Joinville e atualidades, 5 de Português, 5 de Matemática e 15 de Específicos. A nota mínima era 40 pontos, com ao menos 1 acerto por disciplina.
