@@ -124,6 +124,10 @@ RECRUTAMENTO = {
     "professor-ciencias-seduc-sp-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/1992P108595324",
     "professor-ingles-seduc-sp-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/2429P108596024",
     "seedf-apoio-administrativo-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/8788S109254614",
+    "seedf-monitor-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/8800S109254650",
+    "seedf-gestor-parte-comum-2026": "https://affiliate.hotmart.com/affiliate-recruiting/view/8809S109254694",
+    "prf-agente-administrativo-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/9096P109256055",
+    "gm-toledo-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/9126G109256180",
 }
 
 
