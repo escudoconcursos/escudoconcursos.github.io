@@ -135,6 +135,11 @@
   {"item": "STF", "img": "assets/img/imperatriz/b-stf", "alt": "Sumário da disciplina Constituição e STF"},
   {"item": "705 questões comentadas e 2 simulados", "img": "assets/img/imperatriz/questoes", "alt": "Página de questões de A a E"}
  ],
+ "gcm-sao-roque-2027": [
+  {"item": "124 capítulos", "img": "assets/img/saoroque/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "leis da GCM", "img": "assets/img/saoroque/b-municipal", "alt": "Sumário com a legislação municipal"},
+  {"item": "610 questões comentadas e 2 simulados", "img": "assets/img/saoroque/questoes", "alt": "Página de questões de A a D"}
+ ],
  "gcm-monte-mor-2027": [
   {"item": "159 capítulos", "img": "assets/img/gcm-monte-mor/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "Português e Matemática em 75 capítulos", "img": "assets/img/gcm-monte-mor/b-matematica", "alt": "Sumário da disciplina Matemática e Raciocínio Lógico"},
