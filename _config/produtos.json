@@ -1050,6 +1050,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "seducam-professor-matematica-2027",
+      "atalho": "seducam-mat",
+      "carreira": "educacao",
+      "tema": "tema-mostarda",
+      "tag": "Professor SEDUC-AM 2027 · Cesgranrio",
+      "titulo": "SEDUC-AM: Professor de Matemática",
+      "itens": [
+        "184 capítulos, 905 questões comentadas e 2 simulados",
+        "Prova completa: a parte comum, a redação e os específicos de Matemática"
+      ],
+      "imagem": "assets/img/produto-seducam-professor-matematica-2027.webp",
+      "alt": "Curso em PDF ESCUDO: SEDUC-AM 2027, Professor de Matemática do Ensino Regular, 184 capítulos e 905 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "SEDUCAMMAT37",
+        "preco": 37,
+        "ate": "2027-01-25"
+      },
+      "inscricoes_ate": "2027-01-25",
+      "prova": "2027-03-21",
+      "link": "seducam-professor-matematica-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "seducam-professor-gerais-2027",
       "atalho": "seducam-comum",
       "carreira": "educacao",
