@@ -107,6 +107,9 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - 30/01: GCM Angra, gabarito preliminar em 01/02/2027 (a Retificação nº 01, de 01/12/2026, adiou a prova de 24/01 para 31/01/2027; reescrever gcm-angra-inscricoes-terminam-21-12).
 - 05/01: Banco Central Técnico, isenção até as 18h de 06/01/2027 (reescrever banco-central-tecnico-edital-publicado-50-vagas ou post novo); inscrições até 04/02/2027 (posts nos últimos 10 dias, prioridade de vendas).
 - 05/01: IFG Assistente, deferimento das inscrições em 06/01/2027 (reescrever ifg-assistente-inscricoes-terminam-23-12 em 06 ou 07/01).
+- 05/01: Policial Penal PE, conferência e reenvio da foto em 05 e 06/01/2027 e boleto até 06/01 (reescrever policial-penal-pe-isencao-ate-22-11).
+- 22/01: Aprendiz-Marinheiro (EAM), isenção de 25 a 29/01/2027 e abertura das inscrições em 25/01; resultado da isenção em 03/02.
+- 24/01: Policial Penal PE, relação provisória dos inscritos em 26/01/2027 e final em 19/02.
 - 20/01: IFG Assistente, edital de horário e local da prova em 22/01/2027.
 - 13/02: IFG Assistente, prova em 14/02 e gabarito preliminar em 15/02/2027.
 - 15/03: GCM Parnaíba, Cartão de Confirmação com o local de prova em 17/03/2027.
@@ -115,6 +118,7 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - 01/02: ANPD Especialista, resultado provisório da isenção de 03 a 05/02/2027 e final em 17/02 (reescrever anpd-especialista-inscricoes-abrem-28-12); inscrições até 25/01/2027 (post nos últimos 10 dias).
 - 10/02: CFO PMERJ, cartão com os locais de prova a partir de 12/02/2027.
 - 17/02: PC-AC, locais de prova em 19/02/2027 (prova adiada para 28/02/2027 pelo Edital nº 002 SEAD/PCAC).
+- 23/02: Aprendiz-Marinheiro (EAM), inscrições até 08/03/2027 pela retificação do DOU de 29/12/2026 (posts nos últimos 10 dias, prioridade de vendas; reescrever eam-aprendiz-marinheiro-inscricoes-ate-08-03).
 - 26/02: PC-AC, gabarito preliminar em 01/03/2027.
 - 31/03: ANPD Especialista, edital com a consulta aos locais de prova em 02/04/2027.
 - 02/04: Banco Central Técnico, locais de prova a partir de 05/04/2027.
