@@ -5,12 +5,14 @@ titulo_seo: "Idade máxima para PM e Bombeiros: nova lei fixa 35 anos"
 descricao: "A Lei 15.598/2026 fixou 35 anos como idade máxima para PM e bombeiros militares, contados na publicação do edital. Veja o que muda no seu estado e o que é incerto."
 h1: "Idade máxima para PM e Bombeiros: nova lei fixa 35 anos na data do edital"
 publicado: 2026-12-24
-atualizado_em: 2026-12-24
+atualizado_em: 2026-12-29
 capa_titulo: "PM e Bombeiros: idade máxima de 35 anos"
 capa_destaque: "35 anos"
 resumo: [["Lei", "nº 15.598, de 23/12/2026, que muda o art. 13 da Lei nº 14.751/2023"], ["Praças e oficiais", "no máximo 35 anos"], ["Oficiais médicos, de saúde e de outras especializações", "no máximo 40 anos"], ["Quando a idade conta", "na data da publicação do edital"], ["Em vigor", "desde a publicação, em 23/12/2026"], ["Edital já publicado", "a lei não traz regra de transição; siga o limite do seu edital"]]
 fontes: [{"nome": "Lei nº 15.598, de 23/12/2026 (Diário Oficial da União)", "url": "https://www.in.gov.br/web/dou/-/lei-n-15.598-de-23-de-dezembro-de-2026-752399761"}, {"nome": "Lei nº 14.751/2023, Lei Orgânica Nacional das PMs e dos Corpos de Bombeiros Militares (texto atualizado)", "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/L14751.htm"}, {"nome": "Mensagem de veto nº 8, de 06/01/2026", "url": "https://www.planalto.gov.br/ccivil_03/_Ato2023-2026/2026/Msg/Vet/VET-008-26.htm"}, {"nome": "Congresso Nacional: Veto nº 1/2026, rejeitado em 17/12/2026", "url": "https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/17929"}]
 ---
+
+**Atualização em 29/12/2026:** o CFO da PMERJ foi retificado e passou de 32 para 35 anos. [Veja quem agora pode se inscrever](/noticias/cfo-pmerj-idade-maxima-35-anos/).
 
 **A idade máxima para entrar na Polícia Militar e no Corpo de Bombeiros Militar passou a ter um limite nacional: 35 anos, contados na data da publicação do edital.** Para oficiais médicos, de saúde e de outras especializações, são 40 anos. A regra está na Lei nº 15.598, de 23/12/2026, já em vigor.
 
@@ -28,7 +30,7 @@ O projeto tinha sido vetado por inteiro em janeiro. O Congresso derrubou o veto 
 
 Na publicação do edital. Quem está dentro do limite nesse dia não perde a vaga por fazer aniversário durante as inscrições, as provas ou a espera pela convocação. Muitos editais usavam outra data, como o primeiro ou o último dia de inscrição.
 
-Falta saber como cada edital vai ler o "no máximo 35 anos" para quem já fez 35 e ainda não fez 36. Os editais costumam explicar isso por extenso: o da PM-PR de 2025, por exemplo, dizia que o limite de 30 anos valia para quem não tivesse completado 31.
+Falta saber como cada edital vai ler o "no máximo 35 anos" para quem já fez 35 e ainda não fez 36. Os editais costumam explicar isso por extenso: o CFO da PMERJ, retificado em 29/12/2026, aceita quem não tinha feito 36 anos na publicação do edital. O da PM-PR de 2025, por exemplo, dizia que o limite de 30 anos valia para quem não tivesse completado 31.
 
 ## O estado pode manter um limite menor, como 30 anos?
 
@@ -48,7 +50,7 @@ A lei entrou em vigor em 23/12/2026 e não traz regra para concurso em andamento
 | Concurso com edital publicado | Idade máxima no edital |
 |---|---|
 | [PM-SP Soldado](/concurso-pm-sp/), inscrições até 07/01/2027 | 30 anos |
-| [CFO da PMERJ](/concurso-cfo-pmerj/), inscrições até 12/01/2027 | 32 anos |
+| [CFO da PMERJ](/concurso-cfo-pmerj/), inscrições até 12/01/2027 | 35 anos, pela [retificação de 29/12/2026](/noticias/cfo-pmerj-idade-maxima-35-anos/) (antes, 32) |
 | [PM-PE Soldado](/concurso-pm-pe/) e [CBM-PE Soldado](/concurso-cbm-pe/) | 30 anos |
 | [PM-AL Soldado](/concurso-pm-al/) e [CBM-AL Soldado](/concurso-cbm-al/) | 30 anos |
 | [PM-SC Soldado](/concurso-pm-sc/) | não ter completado 30 anos |

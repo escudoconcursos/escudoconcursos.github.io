@@ -13,7 +13,7 @@ fontes: ["Edital de Abertura nº 001/2026 do CFO PMERJ, Secretaria de Estado de 
 
 A Polícia Militar do Estado do Rio de Janeiro publicou o edital do concurso do Curso de Formação de Oficiais, com 100 vagas para bacharéis em Direito. O Edital de Abertura nº 001/2026 é de 14/12/2026 e saiu no Diário Oficial do Estado em 15/12/2026. A banca é a Fundação Cesgranrio, as inscrições vão de 16/12/2026 a 12/01/2027 e a prova objetiva é em 20/02/2027.
 
-> **Resposta rápida:** edital publicado em 14/12/2026 (Edital nº 001/2026, Cesgranrio). São 100 vagas e cadastro de reserva (70 de ampla concorrência, 20 para negros e indígenas e 10 para hipossuficientes), para bacharéis em Direito de 18 a 32 anos, com altura mínima de 1,60 m (homens) e 1,55 m (mulheres). Taxa de R$ 173,89, inscrições de 16/12/2026 a 12/01/2027, prova objetiva em 20/02/2027 (80 questões de A a E) e discursiva em 21/02/2027.
+> **Resposta rápida:** edital publicado em 14/12/2026 (Edital nº 001/2026, Cesgranrio). São 100 vagas e cadastro de reserva (70 de ampla concorrência, 20 para negros e indígenas e 10 para hipossuficientes), para bacharéis em Direito de 18 a 35 anos, com altura mínima de 1,60 m (homens) e 1,55 m (mulheres). Taxa de R$ 173,89, inscrições de 16/12/2026 a 12/01/2027, prova objetiva em 20/02/2027 (80 questões de A a E) e discursiva em 21/02/2027.
 
 **Curso ESCUDO CFO PM/RJ 2027 em PDF:** 184 capítulos e 900 questões comentadas, prova discursiva e 2 simulados de 80 questões, feitos sobre o programa do Edital 001/2026. De R$ 97 por R$ 79,90 com o cupom CFORJ79 até 12/01/2027. [Ver o curso](/pmerj-cfo-2027/)
 
@@ -48,7 +48,7 @@ A remuneração informada no edital é esta:
 | Requisito | O que o edital exige |
 |---|---|
 | Escolaridade | Bacharelado em Direito |
-| Idade | De 18 a 32 anos (não ter completado 33 anos no primeiro dia de inscrição); sem limite para policial militar da PMERJ |
+| Idade | De 18 a 35 anos (não ter completado 36 anos em 15/12/2026, data da publicação do edital, pela retificação de 29/12/2026); sem limite para policial militar da PMERJ |
 | Altura | Mínima de 1,60 m para homens e 1,55 m para mulheres |
 | Exames | Aprovação nas etapas de saúde, aptidão física, psicológica, social e toxicológica |
 
@@ -140,7 +140,7 @@ Sim. O Edital de Abertura nº 001/2026 é de 14/12/2026 e foi publicado no Diár
 São 100 vagas e cadastro de reserva: 70 de ampla concorrência, 20 para negros e indígenas e 10 para hipossuficientes econômicos. Não há reserva para pessoas com deficiência.
 
 ### Quem pode se inscrever?
-Quem for bacharel em Direito, tiver de 18 a 32 anos (sem limite para policial militar da PMERJ) e altura mínima de 1,60 m (homens) ou 1,55 m (mulheres), além dos demais requisitos do edital.
+Quem for bacharel em Direito, tiver de 18 a 35 anos (sem limite para policial militar da PMERJ) e altura mínima de 1,60 m (homens) ou 1,55 m (mulheres), além dos demais requisitos do edital.
 
 ### Como é a prova do CFO PMERJ?
 A objetiva tem 80 questões de A a E (1 ponto cada) de seis disciplinas jurídicas, em 4 horas, e a discursiva tem 4 questões de até 30 linhas, com 5 pontos cada.
