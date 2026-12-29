@@ -880,6 +880,38 @@
    "alt": "Sumário geral clicável da apostila"
   }
  ],
+ "seducam-professor-gerais-2027": [
+  {
+   "item": "153 capítulos",
+   "img": "assets/img/seducam-comum/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "Língua Portuguesa em 22 capítulos",
+   "img": "assets/img/seducam-comum/b-portugues",
+   "alt": "Sumário da disciplina Língua Portuguesa"
+  },
+  {
+   "item": "Conhecimentos Pedagógicos em 38 capítulos",
+   "img": "assets/img/seducam-comum/b-pedagogicos",
+   "alt": "Sumário da disciplina Conhecimentos Pedagógicos"
+  },
+  {
+   "item": "Geo-história do Amazonas em 16 capítulos",
+   "img": "assets/img/seducam-comum/b-amazonas",
+   "alt": "Primeira página do capítulo 48, sobre a ocupação da Amazônia"
+  },
+  {
+   "item": "Redação em 2 capítulos",
+   "img": "assets/img/seducam-comum/b-redacao",
+   "alt": "Primeira página do capítulo sobre a redação da SEDUC-AM"
+  },
+  {
+   "item": "2 simulados da parte comum",
+   "img": "assets/img/seducam-comum/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
  "simpiaui-professor-2027": [
   {
    "item": "Língua Portuguesa em 24 capítulos:",

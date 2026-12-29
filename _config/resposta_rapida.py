@@ -89,6 +89,13 @@ RAPIDAS = {
         "prova": "São 50 questões de 2 pontos, em 4 horas: 15 de Língua Portuguesa, 15 de Matemática, 15 de Ciências (Física e Química) e 5 de Inglês. Fica eliminado quem tirar menos de 40 de 100 pontos ou zero em qualquer disciplina. O curso em PDF da ESCUDO cobre as 5 disciplinas, com 93 capítulos e 543 questões comentadas, e tem 7 dias de garantia pela Hotmart.",
         "curso": "93 capítulos e 543 questões comentadas",
     },
+    "seducam-professor-gerais-2027": {
+        "nome": "SEDUC-AM 2027 Professor (Conhecimentos Gerais e Redação)",
+        "quando": "A prova objetiva e a redação do concurso de Professor da SEDUC-AM estão previstas para 21/03/2027, das 8h às 12h, horário de Manaus, aplicadas pela Cesgranrio (Edital nº 01/2026, de 28/12/2026). As inscrições vão até 25/01/2027.",
+        "vagas": "O Edital nº 01/2026 tem 5.274 vagas de Professor, com remuneração inicial de R$ 2.932,18 (20 horas) ou R$ 5.864,31 (40 horas).",
+        "prova": "São 50 questões de A a E e 80 pontos; a parte comum responde por 30 questões e 40 pontos. A redação exige 50 de 100. O curso em PDF da ESCUDO cobre só a parte comum e a redação, sem os específicos da disciplina: 153 capítulos, 750 questões comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
+        "curso": "153 capítulos, 750 questões comentadas e 2 simulados (só a parte comum)",
+    },
     "simpiaui-professor-2027": {
         "nome": "SimPIAUÍ 2027 Professor (Educação Infantil, Anos Iniciais e EJA)",
         "quando": "A prova do SimPIAUÍ 2027 para Professor da Educação Infantil, Anos Iniciais e EJA está prevista para 25/04/2027, das 13h às 17h, pela COPESE/UFPI. As inscrições vão das 14h de 06/01 às 23h59 de 30/01/2027, e a isenção, de 06 a 15/01/2027.",
