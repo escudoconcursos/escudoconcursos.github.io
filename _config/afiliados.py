@@ -107,6 +107,7 @@ RECRUTAMENTO = {
     "detranma-analista-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/6803D108776176",
     "gcm-parnaiba-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/4040G108769764",
     "gm-sapucaia-do-sul-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/4595G108876130",
+    "gm-itaitinga-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/2100G109267086",
     "gm-imperatriz-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/0552G109261937",
     "gcm-monte-mor-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/7353G108841703",
     "aged-ma-auxiliar-fiscalizacao-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/9297A108778458",
