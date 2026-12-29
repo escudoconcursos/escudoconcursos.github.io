@@ -21,6 +21,7 @@ GUIAS = _HUBS.guias()  # {curso: {slug do guia}}: os textos levam o link do guia
 RECRUTAMENTO = {
     "seducam-apoio-escolar-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/7028S109282053",
     "seducam-assistente-tecnico-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/7414S109283752",
+    "seducam-professor-matematica-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/7805S109285510",
     "seducam-professor-gerais-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/6382S109279008",
     "simpiaui-professor-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/8006P109160740",
     "anpd-especialista-direito-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/4357A109150212",
