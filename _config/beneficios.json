@@ -917,6 +917,38 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "seducam-assistente-tecnico-2027": [
+  {
+   "item": "121 capítulos",
+   "img": "assets/img/seducam-asstec/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "Conhecimentos Específicos em 22 capítulos",
+   "img": "assets/img/seducam-asstec/b-especificos",
+   "alt": "Sumário dos Conhecimentos Específicos do Assistente Técnico"
+  },
+  {
+   "item": "Língua Portuguesa em 21 capítulos",
+   "img": "assets/img/seducam-asstec/b-portugues",
+   "alt": "Sumário da disciplina Língua Portuguesa"
+  },
+  {
+   "item": "Redação oficial pelo Manual da Presidência",
+   "img": "assets/img/seducam-asstec/b-redacao",
+   "alt": "Primeira página do capítulo sobre redação oficial"
+  },
+  {
+   "item": "Geo-história do Amazonas em 16 capítulos",
+   "img": "assets/img/seducam-asstec/b-amazonas",
+   "alt": "Primeira página do capítulo sobre o ciclo da borracha"
+  },
+  {
+   "item": "2 simulados completos",
+   "img": "assets/img/seducam-asstec/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
  "seducam-professor-gerais-2027": [
   {
    "item": "153 capítulos",

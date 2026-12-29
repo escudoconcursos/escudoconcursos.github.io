@@ -96,6 +96,13 @@ RAPIDAS = {
         "prova": "São 50 questões de A a E e 80 pontos: gerais (20), pedagógicos (20) e específicos (40). A redação exige 50 de 100. O curso em PDF da ESCUDO cobre a prova completa do cargo: 176 capítulos, 865 questões comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
         "curso": "176 capítulos, 865 questões comentadas e 2 simulados (prova completa)",
     },
+    "seducam-assistente-tecnico-2027": {
+        "nome": "SEDUC-AM 2027 Assistente Técnico",
+        "quando": "A prova objetiva do concurso da SEDUC-AM para Assistente Técnico está prevista para 21/03/2027, das 13h às 16h30, horário de Manaus, aplicada pela Cesgranrio (Edital nº 01/2026, de 28/12/2026). As inscrições vão até 25/01/2027.",
+        "vagas": "São 482 vagas de Assistente Técnico (nível médio, 30 horas), com remuneração inicial de R$ 2.512,38.",
+        "prova": "São 40 questões de A a E e 60 pontos: gerais (20) e específicos (40), com mínimo de 30 e sem zerar bloco. O curso em PDF da ESCUDO cobre a prova completa do cargo: 121 capítulos, 680 questões comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
+        "curso": "121 capítulos, 680 questões comentadas e 2 simulados (prova completa)",
+    },
     "seducam-professor-gerais-2027": {
         "nome": "SEDUC-AM 2027 Professor (Conhecimentos Gerais e Redação)",
         "quando": "A prova objetiva e a redação do concurso de Professor da SEDUC-AM estão previstas para 21/03/2027, das 8h às 12h, horário de Manaus, aplicadas pela Cesgranrio (Edital nº 01/2026, de 28/12/2026). As inscrições vão até 25/01/2027.",
