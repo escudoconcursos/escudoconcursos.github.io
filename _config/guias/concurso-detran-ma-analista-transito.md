@@ -46,7 +46,7 @@ O requisito é curso de graduação em qualquer área, além das condições ger
 | Publicação do edital | 01/12/2026 |
 | Pedido de isenção | 05 a 07/01/2027 |
 | Inscrições | 05/01 a 04/02/2027 (suspensas desde 14/12/2026) |
-| Provas objetivas e Redação | 11/04/2027, à tarde |
+| Provas objetivas e Redação | Suspensas, sem data nova (eram 11/04/2027, à tarde) |
 | Gabarito | 12/04/2027 |
 | Resultado preliminar das objetivas e da Redação | 14/06/2027 |
 | Resultado definitivo | 20/07/2027 |

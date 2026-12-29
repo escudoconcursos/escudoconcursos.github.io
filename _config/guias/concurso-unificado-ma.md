@@ -65,7 +65,7 @@ As datas abaixo são as do cronograma original (Anexo VII). Com a suspensão de 
 | Resultado dos pedidos de isenção | 18/01/2027 |
 | Último dia para pagar o DARE | 01/02/2027 |
 | Edital de convocação para as provas | 04/03/2027 |
-| **Provas objetivas e redação** | **04/04/2027 (domingo)** |
+| **Provas objetivas e redação** | **Suspensa, sem data nova (era 04/04/2027, domingo)** |
 | Gabarito e questões da objetiva (a partir das 17h) | 05/04/2027 |
 | Recursos contra gabarito e questões | 06/04 a 07/04/2027 |
 | Resultado preliminar das provas objetivas e redação | 04/06/2027 |

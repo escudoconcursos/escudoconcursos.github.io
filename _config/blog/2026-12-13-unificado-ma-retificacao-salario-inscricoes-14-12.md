@@ -12,7 +12,7 @@ capa_titulo: "Unificado MA: Professor a R$ 4.219,88"
 capa_destaque: "R$ 4.219,88"
 valido_ate: 2026-12-16
 calculado: ["R$ 383,63", "R$ 2.301,76", "120,32%", "R$ 5.077,36", "R$ 9.297,24"]
-resumo: [["Órgão", "Governo do Maranhão (SEAD), vagas da SEDUC, IMESC, SEPLAN, STC e SEAD"], ["Banca", "Fundação Carlos Chagas (FCC)"], ["Professor e Supervisão Escolar", "R$ 4.219,88 de vencimento inicial, 40h (Edital nº 03/2026)"], ["Situação", "suspenso em 14/12/2026 por decisão do TCE-MA; isenção e inscrições não abriram"], ["Prova", "04/04/2027"]]
+resumo: [["Órgão", "Governo do Maranhão (SEAD), vagas da SEDUC, IMESC, SEPLAN, STC e SEAD"], ["Banca", "Fundação Carlos Chagas (FCC)"], ["Professor e Supervisão Escolar", "R$ 4.219,88 de vencimento inicial, 40h (Edital nº 03/2026)"], ["Situação", "suspenso em 14/12/2026 por decisão do TCE-MA; isenção e inscrições não abriram"], ["Prova", "suspensa, sem data nova (era 04/04/2027)"]]
 fontes: [{"nome": "Edital nº 03/2026 de Retificação (SEAD/MA), de 11/12/2026, publicado no Diário Oficial do Estado em 11/12/2026", "url": "https://www.concursosfcc.com.br/concursos/seadm226/retificacao_-_concurso_1_assinado.pdf"}, {"nome": "Página do concurso na FCC (períodos de isenção e inscrição e valores da taxa)", "url": "https://www.concursosfcc.com.br/concursos/seadm226/index.html"}]
 ---
 

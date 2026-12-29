@@ -52,7 +52,7 @@ O pedido de isenção é feito só pela internet, das 10h de 05/01 às 23h59 de 
 | Inscrições | 05/01 a 04/02/2027 (suspensas desde 14/12/2026) |
 | Último dia para pagar a inscrição | 05/02/2027 |
 | Convocação para as provas | 23/03/2027 |
-| Prova objetiva (de manhã, nível médio) | 11/04/2027 |
+| Prova objetiva (de manhã, nível médio) | Suspensa, sem data nova (era 11/04/2027) |
 | Gabarito preliminar | 12/04/2027 |
 | Resultado definitivo das provas objetivas | 20/07/2027 |
 | Heteroidentificação | 24/09 a 27/09/2027 |

@@ -53,7 +53,7 @@ Datas prováveis do Anexo VII do edital:
 | Resultado final da isenção | 01/02/2027 |
 | Inscrições | 05/01 a 04/02/2027 (suspensas desde 14/12/2026) |
 | Edital de convocação para a prova | 23/03/2027 |
-| **Prova objetiva** | **11/04/2027** |
+| **Prova objetiva** | **Suspensa, sem data nova (era 11/04/2027)** |
 | Gabarito e questões (a partir das 17h) | 12/04/2027 |
 | Recursos do gabarito | 13 e 14/04/2027 |
 | Resultado preliminar | 14/06/2027 |
