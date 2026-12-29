@@ -90,7 +90,9 @@ def eventos(p):
         ev.append({"tipo": "cupom", "data": c["ate"]})
     if p.get("inscricoes_ate"):
         ev.append({"tipo": "inscricoes", "data": p["inscricoes_ate"]})
-    if p.get("prova"):
+    if p.get("suspenso"):  # não mostra a data antiga da prova e o cartão não some quando ela passa
+        ev.append({"tipo": "suspenso", "data": SEM_DATA})
+    elif p.get("prova"):
         ev.append({"tipo": "prova", "data": p["prova"]})
     else:  # sem edital novo (ex.: Polícia Penal/PR): o cartão não some e o selo diz "Edital previsto"
         ev.append({"tipo": "previsto", "data": SEM_DATA})
@@ -105,12 +107,12 @@ def selo(p):
     x = ev[0]
     juntos = x["tipo"] == "cupom" and any(y["tipo"] == "inscricoes" and y["data"] == x["data"] for y in ev)
     txt = {"cupom": "Cupom e inscrições até %s" if juntos else "Cupom até %s",
-           "inscricoes": "Inscrições até %s", "prova": "Prova em %s", "previsto": "Edital previsto",
+           "inscricoes": "Inscrições até %s", "prova": "Prova em %s", "previsto": "Edital previsto", "suspenso": "Concurso suspenso",
            "prevenda": "Pré-venda até sair o edital"}[x["tipo"]]
-    if x["tipo"] not in ("previsto", "prevenda"):
+    if x["tipo"] not in ("previsto", "prevenda", "suspenso"):
         txt = txt % ddmm(x["data"])
     faltam = (d(x["data"]) - HOJE).days
-    if faltam <= 7 and x["tipo"] not in ("previsto", "prevenda"):
+    if faltam <= 7 and x["tipo"] not in ("previsto", "prevenda", "suspenso"):
         txt += " · último dia" if faltam == 0 else " · faltam %d dia%s" % (faltam, "s" if faltam > 1 else "")
     return x["data"], txt, faltam <= 7
 

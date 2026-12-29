@@ -36,7 +36,7 @@ SIMULADO2 = {
     "seedf-monitor-2026": "em 30/05/2027, 7 dias antes da prova, para o último teste.",
     "seedf-gestor-parte-comum-2026": "em 30/05/2027, 7 dias antes da prova, para o último teste.",
     "pmpe-soldado-2026": "em 14/02/2027, 7 dias antes da prova, para o último teste.",
-    "gm-sao-goncalo-2026": "em 17/01/2027, 7 dias antes da prova, para o último teste.",
+    "gm-sao-goncalo-2026": "em 17/01/2027. A prova está suspensa, sem data nova: guarde-o para a reta final.",
     "pmal-soldado-2026": "em 10/01/2027, 7 dias antes da prova, para o último teste.",
     "cbmpe-soldado-2026": "em 21/02/2027, 7 dias antes da prova, para o último teste.",
     "pcpe-agente-2026": "em 28/02/2027, 7 dias antes da prova, para o último teste.",

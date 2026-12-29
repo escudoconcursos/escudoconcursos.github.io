@@ -159,14 +159,16 @@ def main():
             "cupom_preco": ("%.2f" % cup["preco"]).replace(".", ",").replace(",00", "") if cup.get("preco") else "37",
             "prevenda": "1" if p.get("prevenda") else "",
             "inscricoes": br(p["inscricoes_ate"]) if p.get("inscricoes_ate") else "",
-            "prova": br(p["prova"]) if p.get("prova") else "",
+            "prova": "" if p.get("suspenso") else br(p["prova"]) if p.get("prova") else "",
+            "suspenso": "1" if p.get("suspenso") else "",
             "recrutar": RECRUTAMENTO[p["id"]],
             # textos prontos: pré-edital (sem inscrição e prova 2099-12-31) não mostra data
-            "datas": ("Inscrições até %s, prova em %s." % (br(p["inscricoes_ate"]), br(p["prova"]))
+            "datas": ("Prova suspensa, sem data nova." if p.get("suspenso") else
+                      "Inscrições até %s, prova em %s." % (br(p["inscricoes_ate"]), br(p["prova"]))
                       if p.get("inscricoes_ate") and p.get("prova", "2099") < "2099"
                       else "Prova em %s." % br(p["prova"]) if p.get("prova", "2099") < "2099"
                       else "Pré-edital: o edital novo ainda não foi publicado."),
-            "prova_txt": "Prova em %s. " % br(p["prova"]) if p.get("prova", "2099") < "2099" else "",
+            "prova_txt": "" if p.get("suspenso") else "Prova em %s. " % br(p["prova"]) if p.get("prova", "2099") < "2099" else "",
             "pagina": p["link"] if p["link"].startswith("http") else "../" + p["link"],
             "og": f"../assets/img/og-{p['id']}.jpg" if (RAIZ / f"assets/img/og-{p['id']}.jpg").exists() else "",
             "quadrada": "../" + p["imagem"],
@@ -193,7 +195,7 @@ def main():
             datas.append(f'Inscrições até {e["inscricoes"]}')
         if c["prova"] and not c["prova"].endswith("/2099"):
             datas.append(f'prova em {e["prova"]}')
-        datas = " · ".join(datas) or "Pré-edital: o edital novo ainda não foi publicado"
+        datas = "prova suspensa, sem data nova" if c["suspenso"] else " · ".join(datas) or "Pré-edital: o edital novo ainda não foi publicado"
         cards.append(f"""      <li class="af-card">
         <p class="af-tag">{e["concurso"]} · {e["banca"]}</p>
         <h3>{e["titulo"]}</h3>

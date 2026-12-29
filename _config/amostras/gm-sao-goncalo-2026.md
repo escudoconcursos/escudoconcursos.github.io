@@ -18,7 +18,7 @@ Esta apostila prepara você para o concurso de **Guarda Municipal Nível II** da
     - 18 a 35 anos; altura mínima
 - Prova objetiva
     - 80 questões, quatro alternativas
-    - 24/01/2027, manhã, 4 horas
+    - prova suspensa pela Justiça, sem data nova; manhã, 4 horas
     - Específicos: 20 questões valendo 40 pontos
 - O que elimina
     - menos de 50 dos 100 pontos
@@ -52,7 +52,7 @@ A idade merece leitura atenta. A Retificação 02 (16/10/2026) mudou a regra: o 
 
 #### A prova objetiva
 
-A prova será aplicada na **manhã de 24 de janeiro de 2027**, em São Gonçalo, Niterói ou Rio de Janeiro, conforme a cidade escolhida na inscrição. São **80 questões de múltipla escolha com quatro alternativas (A, B, C e D)**, uma só correta, e **4 horas** de prova, já incluído o preenchimento do cartão de respostas. Isso dá exatamente três minutos por questão. Como não há redação, o tempo é todo das questões, mas a passagem para o cartão consome uns quinze minutos: planeje terminar a resolução com folga.
+A prova estava marcada para a manhã de 24 de janeiro de 2027 e está **suspensa pela Justiça, sem data nova** (Retificação 04, de dezembro de 2026). Ela será aplicada em São Gonçalo, Niterói ou Rio de Janeiro, conforme a cidade escolhida na inscrição. São **80 questões de múltipla escolha com quatro alternativas (A, B, C e D)**, uma só correta, e **4 horas** de prova, já incluído o preenchimento do cartão de respostas. Isso dá exatamente três minutos por questão. Como não há redação, o tempo é todo das questões, mas a passagem para o cartão consome uns quinze minutos: planeje terminar a resolução com folga.
 
 | Disciplina | Questões | Valor de cada | Pontos |
 |---|---|---|---|
@@ -86,12 +86,12 @@ Em caso de empate na objetiva, o item 17.1 desempata, nesta ordem, pela maior po
 
 O concurso tem seis etapas. A objetiva elimina e classifica; da segunda à quinta, as etapas só eliminam; o Curso de Formação elimina e classifica.
 
-1. 1ª etapa: prova objetiva em 24/01/2027; gabarito preliminar em 25/01
-2. 2ª etapa: capacidade física e exame antropométrico em 27 e 28/02/2027
-3. 3ª etapa: avaliação médica em 10 e 11/04/2027
-4. 4ª etapa: avaliação psicológica em 02/05/2027
+1. 1ª etapa: prova objetiva (era 24/01/2027; suspensa)
+2. 2ª etapa: capacidade física e exame antropométrico (era 27 e 28/02/2027; suspensa)
+3. 3ª etapa: avaliação médica (era 10 e 11/04/2027; suspensa)
+4. 4ª etapa: avaliação psicológica (era 02/05/2027; suspensa)
 5. 5ª etapa: pesquisa social, com o Questionário de Informações Confidenciais
-6. 6ª etapa: Curso de Formação, a partir de junho de 2027; ele define a classificação final
+6. 6ª etapa: Curso de Formação, com data a definir; ele define a classificação final
 
 Repare no último passo. **A classificação final do concurso vem da nota do Curso de Formação**, e não da prova objetiva (item 16.2). A objetiva decide quem é convocado para cada etapa e a ordem de chamada para o curso; depois, quem ordena os aprovados para a nomeação é o desempenho no curso. E o curso exige aprovação em todas as matérias: quem reprova em uma ou não conclui é eliminado. Sua conclusão é requisito para o ingresso no quadro da Guarda, nos termos do art. 29 da Lei 1.625/2026.
 

@@ -111,10 +111,10 @@
       var x = prox[0], selo = li.querySelector("[data-selo]");
       var juntos = x.tipo === "cupom" && prox.some(function (y) { return y.tipo === "inscricoes" && y.data === x.data; });
       // "previsto" = curso sem edital novo (data 2099-12-31 no vitrine.py): selo sem data e o cartão nunca some
-      var txt = x.tipo === "previsto" ? "Edital previsto" : x.tipo === "prevenda" ? "Pré-venda até sair o edital" :
+      var txt = x.tipo === "previsto" ? "Edital previsto" : x.tipo === "suspenso" ? "Concurso suspenso" : x.tipo === "prevenda" ? "Pré-venda até sair o edital" :
         { cupom: juntos ? "Cupom e inscrições até " : "Cupom até ", inscricoes: "Inscrições até ", prova: "Prova em " }[x.tipo] + ddmm(x.data);
       var faltam = Math.round((data(x.data) - hoje) / DIA);
-      if (faltam <= 7 && x.tipo !== "previsto" && x.tipo !== "prevenda") txt += faltam === 0 ? " · último dia" : " · faltam " + faltam + " dia" + (faltam > 1 ? "s" : "");
+      if (faltam <= 7 && x.tipo !== "previsto" && x.tipo !== "prevenda" && x.tipo !== "suspenso") txt += faltam === 0 ? " · último dia" : " · faltam " + faltam + " dia" + (faltam > 1 ? "s" : "");
       if (selo) { selo.textContent = txt; selo.classList.toggle("urgente", faltam <= 7); }
       li.setAttribute("data-chave", x.data);
     });

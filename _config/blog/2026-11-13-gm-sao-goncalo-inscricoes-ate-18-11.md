@@ -5,7 +5,7 @@ titulo_seo: "GM São Gonçalo: prova suspensa e inscrições até 23/12"
 descricao: "Justiça suspendeu as datas do concurso da Guarda Municipal de São Gonçalo e reabriu as inscrições até 23/12/2026. A prova de 24/01/2027 está sem data nova."
 h1: "GM São Gonçalo: prova de 24/01 suspensa pela Justiça e inscrições até 23/12"
 publicado: 2026-11-13
-atualizado_em: 2026-12-22
+atualizado_em: 2026-12-29
 curso_id: gm-sao-goncalo-2026
 guia: concurso-gm-sao-goncalo
 ficha: 34-GM-Sao-Goncalo-RJ
@@ -16,11 +16,11 @@ resumo: [["Órgão", "Prefeitura de São Gonçalo/RJ, Guarda Municipal Nível II
 fontes: [{"nome": "PCI Concursos: inscrições para Guarda Nível II até 23/12 e cronograma suspenso", "url": "https://www.pciconcursos.com.br/noticias/sao-goncalo-recebe-inscricoes-para-guarda-nivel-ii-ate-23-12"}, {"nome": "Edital nº 001/PMSG/2026, Prefeitura de São Gonçalo (Instituto SELECON), consolidado com as Retificações 01 e 02", "url": "https://selecon.selecao.net.br/informacoes/73/"}]
 ---
 
-**Atualização em 22/12/2026:** A Justiça suspendeu o cronograma do concurso (Ação Civil Pública nº 3040954-15.2026.8.19.0004) e as inscrições foram prorrogadas até **23/12/2026, às 23h59**, com pagamento até 28/12. A prova de 24/01/2027 está **sem data nova**, e as datas citadas abaixo são as do cronograma original. O concurso não foi cancelado e as inscrições já feitas continuam valendo.
+**Atualização em 29/12/2026:** A Justiça suspendeu o cronograma do concurso (Ação Civil Pública nº 3040954-15.2026.8.19.0004) e as inscrições, prorrogadas até **23/12/2026, às 23h59**, com pagamento até 28/12, estão encerradas. A Retificação 04, de dezembro, manteve a prova suspensa até nova decisão judicial. A prova de 24/01/2027 está **sem data nova**, e as datas citadas abaixo são as do cronograma original. O concurso não foi cancelado e as inscrições já feitas continuam valendo.
 
-**Cronograma original (sem efeito):** A **prova objetiva é em 24/01/2027, domingo de manhã, com 4 horas de duração**, e o **gabarito preliminar sai em 25/01**, com recurso em 26 e 27/01. Até lá são cerca de nove semanas, e o [cronograma de 10 semanas](../gm-sao-goncalo-cronograma-10-semanas/) já está ajustado a essa data.
+**Cronograma original, hoje sem efeito:** A **prova objetiva estava marcada para 24/01/2027, domingo de manhã, com 4 horas de duração**, e o **gabarito preliminar sairia em 25/01**, com recurso em 26 e 27/01. Até lá são cerca de nove semanas, e o [cronograma de 10 semanas](../gm-sao-goncalo-cronograma-10-semanas/) já está ajustado a essa data.
 
-Quem quer vestir o uniforme da **Guarda Municipal de São Gonçalo** como **Guarda Municipal Nível II** tem até **quarta-feira, 18/11/2026**, para se inscrever no concurso do Instituto SELECON. O boleto da taxa de **R$ 95,18** pode ser pago até **quinta-feira, 19/11**. São **100 vagas imediatas**, mais 500 no cadastro de reserva, e vencimento de **R$ 3.172,96**. A prova objetiva é em 24/01/2027.
+Quem quer vestir o uniforme da **Guarda Municipal de São Gonçalo** como **Guarda Municipal Nível II** tem até **quarta-feira, 18/11/2026**, para se inscrever no concurso do Instituto SELECON. O boleto da taxa de **R$ 95,18** pode ser pago até **quinta-feira, 19/11**. São **100 vagas imediatas**, mais 500 no cadastro de reserva, e vencimento de **R$ 3.172,96**. A prova objetiva era em 24/01/2027 e está suspensa.
 
 ## O que conferir antes de pagar o boleto?
 
@@ -45,9 +45,9 @@ A cidade de prova é escolhida na inscrição, entre **São Gonçalo, Niterói e
 |---|---|
 | Fim das inscrições | 18/11/2026 |
 | Último dia para pagar o boleto | 19/11 |
-| Prova objetiva | 24/01/2027, de manhã |
-| Gabarito preliminar | 25/01/2027 |
-| Prova de Capacidade Física e Exame Antropométrico | 27 e 28/02/2027 |
+| Prova objetiva | suspensa (era 24/01/2027, de manhã) |
+| Gabarito preliminar | suspenso (era 25/01/2027) |
+| Prova de Capacidade Física e Exame Antropométrico | suspensas (eram 27 e 28/02/2027) |
 
 Entre o fim das inscrições e a prova são pouco mais de nove semanas. A objetiva tem 80 questões de quatro alternativas, e os Conhecimentos Específicos, com a Lei 13.022/2014, o SUSP e as leis municipais 1.416/2022 e 1.625/2026 (o novo Estatuto da Guarda de São Gonçalo), valem 40 dos 100 pontos. Zerar qualquer disciplina elimina. Peso de cada matéria, testes físicos e demais etapas estão no [guia do concurso GM São Gonçalo](../../concurso-gm-sao-goncalo/).
 
@@ -60,7 +60,7 @@ Confirme sempre o prazo no site do Instituto SELECON antes de pagar: esta notíc
 ## Perguntas frequentes
 
 ### Até quando vão as inscrições da GM São Gonçalo?
-Até 18/11/2026, no site do Instituto SELECON. O boleto da taxa de R$ 95,18 pode ser pago até 19/11.
+Terminaram em 23/12/2026, depois da prorrogação determinada pela Justiça. A taxa de R$ 95,18 pôde ser paga até 28/12.
 
 ### Precisa ter CNH para se inscrever na GM São Gonçalo?
 Precisa ter CNH categoria AB ou superior, mas ela só é comprovada na posse. Não é exigida no ato da inscrição.

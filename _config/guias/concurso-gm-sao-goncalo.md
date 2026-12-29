@@ -12,11 +12,11 @@ atualizado_em: 2026-12-22
 fontes: ["Edital nº 001/PMSG/2026 (publicado em 23/09/2026), consolidado com a Retificação 01 (25/09/2026) e a Retificação 02 (Diário Oficial de 16/10/2026)", "Comunicado da Prefeitura e do SELECON de 23/11/2026 (Diário Oficial do Município, edição extra nº 1.814): cronograma suspenso e inscrições prorrogadas por decisão judicial"]
 ---
 
-O concurso da Guarda Municipal de São Gonçalo/RJ abriu 100 vagas imediatas e um cadastro de reserva de 500 para Guarda Municipal Nível II, com vencimento de R$ 3.172,96. A banca é o Instituto SELECON e as inscrições foram reabertas até 23 de dezembro de 2026. A prova objetiva, marcada para 24 de janeiro de 2027, está suspensa por decisão judicial e ainda não tem data nova. Um detalhe a conhecer desde já: Conhecimentos Específicos, que são leis da própria Guarda, valem 40% da nota.
+O concurso da Guarda Municipal de São Gonçalo/RJ abriu 100 vagas imediatas e um cadastro de reserva de 500 para Guarda Municipal Nível II, com vencimento de R$ 3.172,96. A banca é o Instituto SELECON e as inscrições terminaram em 23 de dezembro de 2026. A prova objetiva, marcada para 24 de janeiro de 2027, está suspensa por decisão judicial e ainda não tem data nova. Um detalhe a conhecer desde já: Conhecimentos Específicos, que são leis da própria Guarda, valem 40% da nota.
 
 > **Cronograma suspenso.** A Justiça, na Ação Civil Pública nº 3040954-15.2026.8.19.0004, mandou prorrogar as inscrições por 30 dias e suspendeu as datas das etapas. O comunicado da Prefeitura e do SELECON é de 23/11/2026. O concurso não foi cancelado e as inscrições já feitas continuam valendo.
 
-> **Resposta rápida:** 100 vagas imediatas (95 de ampla concorrência e 5 para pessoas com deficiência) mais 500 no cadastro de reserva, vencimento de R$ 3.172,96, ensino médio e CNH categoria AB ou superior. Banca SELECON, Edital nº 001/PMSG/2026. Inscrições até 23/12/2026, com pagamento até 28/12, taxa de R$ 95,18. A prova de 24/01/2027 está suspensa, sem data nova; ela terá 80 questões de quatro alternativas e mínimo de 50 pontos de 100.
+> **Resposta rápida:** 100 vagas imediatas (95 de ampla concorrência e 5 para pessoas com deficiência) mais 500 no cadastro de reserva, vencimento de R$ 3.172,96, ensino médio e CNH categoria AB ou superior. Banca SELECON, Edital nº 001/PMSG/2026. Inscrições encerradas em 23/12/2026, com pagamento até 28/12, taxa de R$ 95,18. A prova de 24/01/2027 está suspensa, sem data nova; ela terá 80 questões de quatro alternativas e mínimo de 50 pontos de 100.
 
 **Curso ESCUDO GM São Gonçalo 2026 em PDF:** 131 capítulos e 650 questões comentadas, de acordo com o Edital nº 001/PMSG/2026. R$ 47, com acesso imediato. [Ver o curso](/gm-sao-goncalo-2026/)
 
@@ -54,7 +54,7 @@ A idade merece atenção. A Retificação 02 mudou a regra: a idade máxima pass
 
 ## Qual é o cronograma?
 
-As inscrições vão até 23 de dezembro de 2026, às 23h59, com pagamento até 28 de dezembro. As datas das etapas abaixo são as do cronograma original e estão suspensas até sair um cronograma novo.
+As inscrições terminaram em 23 de dezembro de 2026, com pagamento até 28 de dezembro. As datas das etapas abaixo são as do cronograma original e estão suspensas até sair um cronograma novo.
 
 | Etapa | Data |
 |---|---|
@@ -144,7 +144,7 @@ Quanto à banca, o SELECON usa quatro alternativas por questão. Como as retific
 ## Perguntas frequentes
 
 ### Até quando posso me inscrever no concurso da GM de São Gonçalo?
-Até 23 de dezembro de 2026, às 23h59, com pagamento até 28 de dezembro. O prazo foi prorrogado por decisão judicial.
+Terminaram em 23 de dezembro de 2026, com pagamento até 28 de dezembro. O prazo foi prorrogado por decisão judicial.
 
 ### Quando é a prova da GM São Gonçalo?
 Ainda não há data. A prova estava marcada para 24 de janeiro de 2027, mas o cronograma foi suspenso pela Justiça. Ela terá 4 horas, em São Gonçalo, Niterói ou Rio de Janeiro.
