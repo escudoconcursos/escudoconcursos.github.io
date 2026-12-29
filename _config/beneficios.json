@@ -123,6 +123,12 @@
   {"item": "LC 27/2025 e Código de Conduta da Guarda", "img": "assets/img/sapucaia/b-lc27", "alt": "Sumário da disciplina LC 27/2025 e Código de Conduta da Guarda Municipal"},
   {"item": "760 questões de A a E com gabarito comentado", "img": "assets/img/sapucaia/questoes", "alt": "Página de questões de A a E"}
  ],
+ "gm-imperatriz-2027": [
+  {"item": "142 capítulos", "img": "assets/img/imperatriz/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "Lei Orgânica, Lei da Guarda", "img": "assets/img/imperatriz/b-municipal", "alt": "Sumário da disciplina Legislação municipal"},
+  {"item": "STF", "img": "assets/img/imperatriz/b-stf", "alt": "Sumário da disciplina Constituição e STF"},
+  {"item": "705 questões comentadas e 2 simulados", "img": "assets/img/imperatriz/questoes", "alt": "Página de questões de A a E"}
+ ],
  "gcm-monte-mor-2027": [
   {"item": "159 capítulos", "img": "assets/img/gcm-monte-mor/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "Português e Matemática em 75 capítulos", "img": "assets/img/gcm-monte-mor/b-matematica", "alt": "Sumário da disciplina Matemática e Raciocínio Lógico"},
