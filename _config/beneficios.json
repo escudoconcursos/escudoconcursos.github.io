@@ -1023,6 +1023,43 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "seducam-professor-anos-iniciais-2027": [
+  {
+   "item": "242 capítulos",
+   "img": "assets/img/seducam-ciclo/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "Específicos dos anos iniciais em 89 capítulos",
+   "img": "assets/img/seducam-ciclo/b-especificos",
+   "alt": "Sumário dos Conhecimentos Específicos dos anos iniciais"
+  },
+  {
+   "item": "Língua Portuguesa em 22 capítulos",
+   "img": "assets/img/seducam-ciclo/b-portugues",
+   "alt": "Sumário da disciplina Língua Portuguesa"
+  },
+  {
+   "item": "Conhecimentos Pedagógicos em 38 capítulos",
+   "img": "assets/img/seducam-ciclo/b-pedagogicos",
+   "alt": "Sumário da disciplina Conhecimentos Pedagógicos"
+  },
+  {
+   "item": "Geo-história do Amazonas em 16 capítulos",
+   "img": "assets/img/seducam-ciclo/b-amazonas",
+   "alt": "Primeira página do capítulo 48, sobre a ocupação da Amazônia"
+  },
+  {
+   "item": "Redação em 2 capítulos",
+   "img": "assets/img/seducam-ciclo/b-redacao",
+   "alt": "Primeira página do capítulo sobre a redação da SEDUC-AM"
+  },
+  {
+   "item": "2 simulados completos",
+   "img": "assets/img/seducam-ciclo/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
  "seducam-professor-gerais-2027": [
   {
    "item": "153 capítulos",

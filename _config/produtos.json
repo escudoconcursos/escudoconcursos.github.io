@@ -1098,6 +1098,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "seducam-professor-anos-iniciais-2027",
+      "atalho": "seducam-ciclo",
+      "carreira": "educacao",
+      "tema": "tema-coral",
+      "tag": "Professor SEDUC-AM 2027 · Cesgranrio",
+      "titulo": "SEDUC-AM: Professor dos Anos Iniciais",
+      "itens": [
+        "242 capítulos, 1.295 questões comentadas e 2 simulados",
+        "Prova completa: a parte comum, a redação e os específicos dos anos iniciais"
+      ],
+      "imagem": "assets/img/produto-seducam-professor-anos-iniciais-2027.webp",
+      "alt": "Curso em PDF ESCUDO: SEDUC-AM 2027, Professor dos Anos Iniciais do Ensino Regular, 242 capítulos e 1.295 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "SEDUCAMCICLO37",
+        "preco": 37,
+        "ate": "2027-01-25"
+      },
+      "inscricoes_ate": "2027-01-25",
+      "prova": "2027-03-21",
+      "link": "seducam-professor-anos-iniciais-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "seducam-professor-gerais-2027",
       "atalho": "seducam-comum",
       "carreira": "educacao",

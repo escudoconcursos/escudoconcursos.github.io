@@ -117,6 +117,13 @@ RAPIDAS = {
         "prova": "São 50 questões de A a E e 80 pontos: gerais (20), pedagógicos (20) e específicos (40). A redação exige 50 de 100. O curso em PDF da ESCUDO cobre a prova completa do Ensino Regular: 207 capítulos, 1.020 questões comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
         "curso": "207 capítulos, 1.020 questões comentadas e 2 simulados (prova completa)",
     },
+    "seducam-professor-anos-iniciais-2027": {
+        "nome": "SEDUC-AM 2027 Professor dos Anos Iniciais",
+        "quando": "A prova objetiva e a redação do concurso da SEDUC-AM estão previstas para 21/03/2027, das 8h às 12h, horário de Manaus, aplicadas pela Cesgranrio (Edital nº 01/2026, de 28/12/2026). As inscrições vão até 25/01/2027.",
+        "vagas": "São 360 vagas de Professor dos anos iniciais (Ciclo) no Ensino Regular, de 20 horas: 150 em Manaus e 210 no interior, com remuneração inicial de R$ 2.932,18.",
+        "prova": "São 50 questões de A a E e 80 pontos: gerais (20), pedagógicos (20) e específicos (40). A redação exige 50 de 100. O curso em PDF da ESCUDO cobre a prova completa do Ensino Regular: 242 capítulos, 1.295 questões comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
+        "curso": "242 capítulos, 1.295 questões comentadas e 2 simulados (prova completa)",
+    },
     "seducam-professor-gerais-2027": {
         "nome": "SEDUC-AM 2027 Professor (Conhecimentos Gerais e Redação)",
         "quando": "A prova objetiva e a redação do concurso de Professor da SEDUC-AM estão previstas para 21/03/2027, das 8h às 12h, horário de Manaus, aplicadas pela Cesgranrio (Edital nº 01/2026, de 28/12/2026). As inscrições vão até 25/01/2027.",
