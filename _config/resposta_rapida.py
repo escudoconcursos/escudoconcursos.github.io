@@ -89,6 +89,13 @@ RAPIDAS = {
         "prova": "São 50 questões de 2 pontos, em 4 horas: 15 de Língua Portuguesa, 15 de Matemática, 15 de Ciências (Física e Química) e 5 de Inglês. Fica eliminado quem tirar menos de 40 de 100 pontos ou zero em qualquer disciplina. O curso em PDF da ESCUDO cobre as 5 disciplinas, com 93 capítulos e 543 questões comentadas, e tem 7 dias de garantia pela Hotmart.",
         "curso": "93 capítulos e 543 questões comentadas",
     },
+    "seducam-apoio-escolar-2027": {
+        "nome": "SEDUC-AM 2027 Apoio ao Escolar",
+        "quando": "A prova objetiva e a redação do concurso da SEDUC-AM estão previstas para 21/03/2027, das 8h às 12h, horário de Manaus, aplicadas pela Cesgranrio (Edital nº 01/2026, de 28/12/2026). As inscrições vão até 25/01/2027.",
+        "vagas": "São 1.157 vagas para Professor de Educação Especial, Profissional de Apoio ao Escolar (20 horas), com remuneração inicial de R$ 2.932,18.",
+        "prova": "São 50 questões de A a E e 80 pontos: gerais (20), pedagógicos (20) e específicos (40). A redação exige 50 de 100. O curso em PDF da ESCUDO cobre a prova completa do cargo: 176 capítulos, 865 questões comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
+        "curso": "176 capítulos, 865 questões comentadas e 2 simulados (prova completa)",
+    },
     "seducam-professor-gerais-2027": {
         "nome": "SEDUC-AM 2027 Professor (Conhecimentos Gerais e Redação)",
         "quando": "A prova objetiva e a redação do concurso de Professor da SEDUC-AM estão previstas para 21/03/2027, das 8h às 12h, horário de Manaus, aplicadas pela Cesgranrio (Edital nº 01/2026, de 28/12/2026). As inscrições vão até 25/01/2027.",
