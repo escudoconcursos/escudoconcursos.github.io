@@ -19,6 +19,7 @@ _spec.loader.exec_module(_HUBS)
 GUIAS = _HUBS.guias()  # {curso: {slug do guia}}: os textos levam o link do guia e da amostra (links de fora para o site)
 
 RECRUTAMENTO = {
+    "seducam-apoio-escolar-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/7028S109282053",
     "seducam-professor-gerais-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/6382S109279008",
     "simpiaui-professor-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/8006P109160740",
     "anpd-especialista-direito-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/4357A109150212",
