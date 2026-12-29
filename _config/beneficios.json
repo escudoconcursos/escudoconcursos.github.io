@@ -123,6 +123,12 @@
   {"item": "LC 27/2025 e Código de Conduta da Guarda", "img": "assets/img/sapucaia/b-lc27", "alt": "Sumário da disciplina LC 27/2025 e Código de Conduta da Guarda Municipal"},
   {"item": "760 questões de A a E com gabarito comentado", "img": "assets/img/sapucaia/questoes", "alt": "Página de questões de A a E"}
  ],
+ "gm-itaitinga-2027": [
+  {"item": "153 capítulos", "img": "assets/img/itaitinga/b-sumario", "alt": "Sumário geral clicável da apostila"},
+  {"item": "legislação do próprio Município", "img": "assets/img/itaitinga/b-municipal", "alt": "Sumário da disciplina Conhecimentos Gerais do Município"},
+  {"item": "EC 142/2026", "img": "assets/img/itaitinga/b-constituicao", "alt": "Sumário da disciplina Direito Constitucional e Direitos Humanos"},
+  {"item": "760 questões inéditas", "img": "assets/img/itaitinga/questoes", "alt": "Página de questões de A a E"}
+ ],
  "gm-imperatriz-2027": [
   {"item": "142 capítulos", "img": "assets/img/imperatriz/b-sumario", "alt": "Sumário geral clicável da apostila"},
   {"item": "Lei Orgânica, Lei da Guarda", "img": "assets/img/imperatriz/b-municipal", "alt": "Sumário da disciplina Legislação municipal"},

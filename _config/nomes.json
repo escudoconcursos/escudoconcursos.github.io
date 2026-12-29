@@ -18,6 +18,7 @@
     "detranma-analista-2027": {"sigla": "DETRAN/MA", "cargo": "Analista de Trânsito", "uf": "MA", "ano": "2027"},
     "gcm-parnaiba-2027": {"sigla": "GCM Parnaíba", "cargo": "Guarda Civil Municipal", "uf": "PI", "ano": "2027"},
     "gm-sapucaia-do-sul-2027": {"sigla": "GM Sapucaia do Sul", "cargo": "Guarda Municipal", "uf": "RS", "ano": "2027"},
+    "gm-itaitinga-2027": {"sigla": "GM Itaitinga", "cargo": "Guarda Municipal", "uf": "CE", "ano": "2027"},
     "gm-imperatriz-2027": {"sigla": "GM Imperatriz", "cargo": "Guarda Municipal", "uf": "MA", "ano": "2027"},
     "gcm-monte-mor-2027": {"sigla": "GCM Monte Mor", "cargo": "Guarda Civil Municipal", "uf": "SP", "ano": "2027"},
     "aged-ma-auxiliar-fiscalizacao-2027": {"sigla": "AGED-MA", "cargo": "Auxiliar de Fiscalização Agropecuária", "uf": "MA", "ano": "2027"},
