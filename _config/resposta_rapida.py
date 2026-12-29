@@ -110,6 +110,13 @@ RAPIDAS = {
         "prova": "São 50 questões de A a E e 80 pontos: gerais (20), pedagógicos (20) e específicos (40). A redação exige 50 de 100. O curso em PDF da ESCUDO cobre a prova completa do Ensino Regular: 184 capítulos, 905 questões comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
         "curso": "184 capítulos, 905 questões comentadas e 2 simulados (prova completa)",
     },
+    "seducam-professor-portugues-2027": {
+        "nome": "SEDUC-AM 2027 Professor de Língua Portuguesa",
+        "quando": "A prova objetiva e a redação do concurso da SEDUC-AM estão previstas para 21/03/2027, das 8h às 12h, horário de Manaus, aplicadas pela Cesgranrio (Edital nº 01/2026, de 28/12/2026). As inscrições vão até 25/01/2027.",
+        "vagas": "São 468 vagas de Professor de Língua Portuguesa no Ensino Regular: 436 de 20 horas (R$ 2.932,18) e 32 de 40 horas (R$ 5.864,31).",
+        "prova": "São 50 questões de A a E e 80 pontos: gerais (20), pedagógicos (20) e específicos (40). A redação exige 50 de 100. O curso em PDF da ESCUDO cobre a prova completa do Ensino Regular: 207 capítulos, 1.020 questões comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
+        "curso": "207 capítulos, 1.020 questões comentadas e 2 simulados (prova completa)",
+    },
     "seducam-professor-gerais-2027": {
         "nome": "SEDUC-AM 2027 Professor (Conhecimentos Gerais e Redação)",
         "quando": "A prova objetiva e a redação do concurso de Professor da SEDUC-AM estão previstas para 21/03/2027, das 8h às 12h, horário de Manaus, aplicadas pela Cesgranrio (Edital nº 01/2026, de 28/12/2026). As inscrições vão até 25/01/2027.",

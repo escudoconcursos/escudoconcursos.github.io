@@ -986,6 +986,43 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "seducam-professor-portugues-2027": [
+  {
+   "item": "207 capítulos",
+   "img": "assets/img/seducam-lp/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "Específicos de Língua Portuguesa em 54 capítulos",
+   "img": "assets/img/seducam-lp/b-especificos",
+   "alt": "Sumário dos Conhecimentos Específicos de Língua Portuguesa"
+  },
+  {
+   "item": "Língua Portuguesa em 22 capítulos",
+   "img": "assets/img/seducam-lp/b-portugues",
+   "alt": "Sumário da disciplina Língua Portuguesa"
+  },
+  {
+   "item": "Conhecimentos Pedagógicos em 38 capítulos",
+   "img": "assets/img/seducam-lp/b-pedagogicos",
+   "alt": "Sumário da disciplina Conhecimentos Pedagógicos"
+  },
+  {
+   "item": "Geo-história do Amazonas em 16 capítulos",
+   "img": "assets/img/seducam-lp/b-amazonas",
+   "alt": "Primeira página do capítulo 48, sobre a ocupação da Amazônia"
+  },
+  {
+   "item": "Redação em 2 capítulos",
+   "img": "assets/img/seducam-lp/b-redacao",
+   "alt": "Primeira página do capítulo sobre a redação da SEDUC-AM"
+  },
+  {
+   "item": "2 simulados completos",
+   "img": "assets/img/seducam-lp/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
  "seducam-professor-gerais-2027": [
   {
    "item": "153 capítulos",
