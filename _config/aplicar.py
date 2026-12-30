@@ -29,6 +29,8 @@ if (RAIZ / "guarda-municipal" / "index.html").exists():
     _extra.append("guarda-municipal/")
 if (RAIZ / "recenseador-ibge-2026" / "index.html").exists():
     _extra.append("recenseador-ibge-2026/")
+if (RAIZ / "arsenal-escudo" / "index.html").exists():  # assinatura do banco de questões (12/12/2026)
+    _extra.append("arsenal-escudo/")
 # 06/12/2026 (SEO): simulados grátis e as páginas de OAB e CFC estavam fora do sitemap; /contabilidade-cfc/
 # aparecia no Search Console como "rastreada, mas não indexada"
 _extra += sorted(d.parent.name + "/" for d in RAIZ.glob("simulado-*/index.html"))
