@@ -24,6 +24,7 @@ RECRUTAMENTO = {
     "seducam-professor-matematica-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/7805S109285510",
     "seducam-professor-portugues-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/8105S109286741",
     "seducam-professor-anos-iniciais-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/8542S109288370",
+    "seducam-pedagogo-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/8996S109290101",
     "seducam-professor-gerais-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/6382S109279008",
     "simpiaui-professor-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/8006P109160740",
     "anpd-especialista-direito-2027": "https://affiliate.hotmart.com/affiliate-recruiting/view/4357A109150212",
