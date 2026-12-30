@@ -1060,6 +1060,43 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "der-mg-fiscal-assistente-2027": [
+  {
+   "item": "107 capítulos",
+   "img": "assets/img/der-mg/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "Língua Portuguesa em 25 capítulos",
+   "img": "assets/img/der-mg/b-portugues",
+   "alt": "Sumário da disciplina Língua Portuguesa"
+  },
+  {
+   "item": "Raciocínio Lógico em 22 capítulos",
+   "img": "assets/img/der-mg/b-raciocinio",
+   "alt": "Sumário da disciplina Raciocínio Lógico"
+  },
+  {
+   "item": "Noções de Informática em 19 capítulos",
+   "img": "assets/img/der-mg/b-informatica",
+   "alt": "Sumário da disciplina Noções de Informática"
+  },
+  {
+   "item": "Gestão Pública e Noções de Direito em 37 capítulos",
+   "img": "assets/img/der-mg/b-gestao",
+   "alt": "Sumário de Gestão Pública e Noções de Direito"
+  },
+  {
+   "item": "Redação em 3 capítulos",
+   "img": "assets/img/der-mg/b-redacao",
+   "alt": "Primeira página do capítulo sobre a redação do DER-MG"
+  },
+  {
+   "item": "2 simulados completos",
+   "img": "assets/img/der-mg/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
  "seducam-pedagogo-2027": [
   {
    "item": "169 capítulos",

@@ -124,6 +124,13 @@ RAPIDAS = {
         "prova": "São 50 questões de A a E e 80 pontos: gerais (20), pedagógicos (20) e específicos (40). A redação exige 50 de 100. O curso em PDF da ESCUDO cobre a prova completa do Ensino Regular: 242 capítulos, 1.295 questões comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
         "curso": "242 capítulos, 1.295 questões comentadas e 2 simulados (prova completa)",
     },
+    "der-mg-fiscal-assistente-2027": {
+        "nome": "DER-MG 2027 Fiscal Assistente",
+        "quando": "A prova objetiva e a redação do concurso de Fiscal Assistente de Transportes e Obras Rodoviários do DER-MG estão previstas para 02/05/2027, às 13h30, aplicadas pelo IBGP (Edital DER-MG nº 01/2026, de 30/12/2026). As inscrições vão de 01 a 30/03/2027.",
+        "vagas": "São 40 vagas, em 8 grupos de municípios, para nível médio com CNH categoria B. O vencimento é de R$ 1.337,10, com complemento até o salário mínimo e ajuda de custo.",
+        "prova": "São 60 questões de A a E e 100 pontos: Língua Portuguesa (20), Raciocínio Lógico (15), Informática (15) e Gestão Pública e Noções de Direito (10), além da redação. O curso em PDF da ESCUDO cobre a prova completa: 107 capítulos, 515 questões comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
+        "curso": "107 capítulos, 515 questões comentadas e 2 simulados (prova completa)",
+    },
     "seducam-pedagogo-2027": {
         "nome": "SEDUC-AM 2027 Pedagogo",
         "quando": "A prova objetiva e a redação do concurso da SEDUC-AM estão previstas para 21/03/2027, das 8h às 12h, horário de Manaus, aplicadas pela Cesgranrio (Edital nº 01/2026, de 28/12/2026). As inscrições vão até 25/01/2027.",
