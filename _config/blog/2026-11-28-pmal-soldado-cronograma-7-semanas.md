@@ -5,7 +5,7 @@ titulo_seo: "Cronograma PM-AL Soldado: 7 semanas até a prova de 17/01"
 descricao: "Plano de 7 semanas para a prova do Cebraspe de 17/01/2027 para Soldado da PM-AL: 15 horas por semana, legislação de Alagoas primeiro, discursiva semanal e treino de certo ou errado."
 h1: "Cronograma de estudos PM-AL Soldado: 7 semanas até a prova do Cebraspe de 17/01/2027"
 publicado: 2026-11-28
-atualizado_em: 2026-11-28
+atualizado_em: 2026-12-30
 curso_id: pmal-soldado-2026
 guia: concurso-pm-al
 ficha: 35-PMAL-Soldado
@@ -13,15 +13,17 @@ capa_titulo: "PM-AL Soldado: cronograma de 7 semanas"
 capa_destaque: "7 semanas"
 valido_ate: 2027-01-17
 resumo: [["Cargo", "Soldado do Quadro de Praças da Polícia Militar de Alagoas, 1.000 vagas (500 imediatas)"], ["Prova", "17/01/2027 (domingo), à tarde, objetivas e discursiva no mesmo turno, 4 horas e 30 minutos"], ["Tempo até a prova", "7 semanas, de 30/11/2026 a 17/01/2027, mais a largada de 28/11 a 29/11"], ["Carga sugerida", "15 horas por semana"], ["Itens", "50 de conhecimentos básicos (P1) e 70 de específicos (P2), certo ou errado, mais 1 texto de Atualidades"], ["Mínimos", "10 pontos na P1, 21 na P2 e 36 no total, já descontados os erros"]]
-calculado: ["28/11", "29/11", "30/11", "06/12", "07/12", "13/12", "14/12", "20/12", "21/12", "27/12", "28/12", "03/01", "04/01", "10/01", "11/01", "16/01", "30/11/2026"]
+calculado: ["29/12/2026", "08/01/2027", "08/01", "28/11", "29/11", "30/11", "06/12", "07/12", "13/12", "14/12", "20/12", "21/12", "27/12", "28/12", "03/01", "04/01", "10/01", "11/01", "16/01", "30/11/2026"]
 fontes: [{"nome": "Edital nº 1 PMAL, de 19/03/2026, versão atualizada do Cebraspe (itens 7, 8, 9 e 10 e conteúdos do Cargo 2)", "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/E688593023689F1D37AA63ABA2D913FC7B9BA86134008EF9170ECEC2A937871F.pdf"}, {"nome": "Edital nº 11 PMAL, de 04/09/2026 (cortes, vagas e cronograma do Anexo I)", "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/0C936C22C10E1FFA24889E80DBEDC85FB06BA86F3DD3B645A767CB80D9E17A7F.pdf"}, {"nome": "Edital nº 17 PMAL, de 03/11/2026 (convocações da avaliação psicológica e da investigação social)", "url": "https://cdn.cebraspe.org.br/concursos/PM_AL_26/arquivos/085CBFEDEBF0E8EB831F02C7AAFC6F9E35D271F035C26D22590FB67558487F68.pdf"}, {"nome": "Página do concurso PM-AL no Cebraspe", "url": "https://www.cebraspe.org.br/concursos/pm_al_26"}]
 ---
+
+**Atualização em 30/12/2026:** O Edital nº 19 PMAL, de 29/12/2026, marcou a consulta aos locais de prova para **08/01/2027**. Veja [os horários da prova](../pmal-soldado-locais-de-prova-08-01/).
 
 Quem vai disputar uma das **1.000 vagas de Soldado da Polícia Militar de Alagoas** e quer entrar no CFAP como Soldado-Aluno tem **7 semanas cheias**, de segunda, 30/11, até o domingo da prova, **17/01/2027**, quando o Cebraspe aplica à tarde, no mesmo turno, as objetivas e a discursiva. Este plano reparte 15 horas por semana, começa pela legislação do policial militar de Alagoas, que pesa na P2 e quase ninguém traz de outro concurso, põe um texto de Atualidades por semana e guarda a última semana só para revisão. Sábado e domingo, 28/11 e 29/11, servem de largada.
 
 ## Largada: o que fazer até domingo, 29/11?
 
-- **Confira a situação da inscrição.** A relação final de quem concorre às vagas de pessoas com deficiência e das lactantes com atendimento especializado saiu em 24/11/2026 na página do concurso no Cebraspe. Não há outra publicação prevista até o edital dos locais de prova, em 30/12/2026.
+- **Confira a situação da inscrição.** A relação final de quem concorre às vagas de pessoas com deficiência e das lactantes com atendimento especializado saiu em 24/11/2026 na página do concurso no Cebraspe. A consulta aos locais de prova abre em 08/01/2027.
 - **Separe o texto das leis de Alagoas.** O Estatuto dos Policiais Militares (Lei Estadual 5.346/1992) e o Regulamento Disciplinar (Decreto Estadual 37.042/1996), na redação de março de 2026, porque o edital considera a legislação vigente na data da primeira publicação.
 - **Monte a agenda.** Duas horas nos dias úteis e cinco no fim de semana fecham as 15 horas. Reserve o domingo à tarde para o bloco mais pesado, que é o horário da prova.
 
@@ -61,7 +63,7 @@ A primeira coluna é o que só o policial militar de Alagoas estuda. A segunda a
 | 2 | 07/12 a 13/12 | Regulamento Disciplinar: transgressões, punições e recursos | Constitucional: direitos e garantias fundamentais | Português: coesão e pontuação. Matemática: proporção e regra de três. Texto 2 |
 | 3 | 14/12 a 20/12 | Lei Orgânica Nacional das PMs (Lei 14.751/2023) e revisão do Estatuto | Leis especiais: drogas, Estatuto do Desarmamento, Maria da Penha e abuso de autoridade | Informática: Windows, Office e segurança. Alagoas: geografia e economia. Texto 3 |
 | 4 | 21/12 a 27/12 | Revisão do Regulamento Disciplinar só por itens. Semana do Natal: manter ao menos os itens | Administrativo: princípios, poderes, atos e responsabilidade do Estado | Matemática: porcentagem e juros. Texto 4 |
-| 5 | 28/12 a 03/01 | Penal Militar e Processo Penal Militar: crimes militares, IPM, flagrante e deserção | Leis especiais: hediondos, tortura, organização criminosa, racismo, ECA e Código de Trânsito. Processo Penal: inquérito e ação | Português: concordância, regência e crase. Alagoas: organização político-administrativa e cultura. Conferir o edital dos locais (30/12). Texto 5 |
+| 5 | 28/12 a 03/01 | Penal Militar e Processo Penal Militar: crimes militares, IPM, flagrante e deserção | Leis especiais: hediondos, tortura, organização criminosa, racismo, ECA e Código de Trânsito. Processo Penal: inquérito e ação | Português: concordância, regência e crase. Alagoas: organização político-administrativa e cultura. Texto 5 |
 | 6 | 04/01 a 10/01 | Simulado completo no domingo, 10/01, à tarde, com 4 horas e 30 minutos | Direitos Humanos e Pacto de São José. Constitucional: defesa do Estado e das instituições | Revisão dos erros do simulado. Texto 6, dentro do tempo do simulado |
 | 7 | 11/01 a 17/01 | Revisão leve da legislação de Alagoas | Revisão só por itens | Descanso no sábado, 16/01; prova no domingo, 17/01, à tarde |
 
@@ -84,7 +86,7 @@ Quem quer os 180 capítulos na ordem do programa e os itens de certo ou errado c
 ## Perguntas frequentes
 
 ### Quando é a prova da PM-AL para Soldado?
-Em 17/01/2027, um domingo, à tarde, com objetivas e discursiva no mesmo turno e 4 horas e 30 minutos no total. O edital com a consulta aos locais de prova está previsto para 30/12/2026.
+Em 17/01/2027, um domingo, à tarde, com objetivas e discursiva no mesmo turno e 4 horas e 30 minutos no total. A consulta aos locais de prova abre em 08/01/2027.
 
 ### Vale a pena deixar item em branco na prova do Cebraspe?
 Vale quando você não tem certeza, porque cada erro anula um acerto e o branco vale zero. Os mínimos de 10 na P1, 21 na P2 e 36 no total são contados depois do desconto dos erros.

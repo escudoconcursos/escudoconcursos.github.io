@@ -62,7 +62,7 @@ Os requisitos são cumulativos:
 | Relação provisória de PcD e lactantes | 06/11/2026 |
 | Recurso contra indeferimento de PcD e atendimento | 09 e 10/11/2026 |
 | Relação final de PcD e lactantes | 24/11/2026 |
-| Edital de consulta aos locais de prova | 30/12/2026 |
+| Consulta aos locais de prova (Edital nº 19) | a partir de 08/01/2027 |
 | **Provas objetivas e discursiva** | **domingo, 17/01/2027, à tarde** |
 | Padrão preliminar da discursiva | 19/01/2027 |
 | Recursos contra itens, gabaritos e padrão | 20 a 26/01/2027 |

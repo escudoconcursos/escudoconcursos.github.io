@@ -95,11 +95,12 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - ~~12/12: PM-SC Soldado, gabarito preliminar em 14/12; Curitiba Agente Administrativo, gabarito preliminar em 14/12~~ (feito 12/12: reescrever os dois posts em 14/12 com o gabarito).
 - 17/12: Unificado MA, isenção de 14 a 16/12 e resultado em 18/01/2027.
 - 19/12: UFBA Assistente, gabarito preliminar e caderno de questões em 21/12.
-- 28/12: PM-AL Soldado, locais de prova em 30/12.
+- ~~28/12: PM-AL Soldado, locais de prova em 30/12~~ (feito 30/12: o Edital nº 19, de 29/12, abre a consulta só em 08/01/2027; reescrever pmal-soldado-locais-de-prova-08-01 em 08 ou 09/01).
 - 02/01: CFO PMMG, locais de prova em 04/01/2027.
 - 04/01: GCM Santana/AP, locais de prova em 06/01/2027.
 - 04/01: Banestes Técnico Bancário, convocação com os locais em 06/01/2027 (corrigido em 12/12: o guia já trazia 06/01/2027, não 17/12).
 - 20/01: GCM Angra dos Reis, locais de prova em 22/01/2027 (Retificação nº 02, de 22/12/2026).
+- 08/01: PM-AL Soldado, consulta aos locais aberta (reescrever pmal-soldado-locais-de-prova-08-01); padrão da discursiva em 19/01 e gabarito em 27/01/2027.
 - 16/01: GCM Salvador e GCM Santana, gabarito preliminar em 18/01/2027; GM Marabá e GM Pedra Branca, cartão com o local de prova em 18/01/2027.
 - 05/01: GM Marabá, resultado preliminar das inscrições homologadas em 06/01/2027 e definitivo em 13/01 (só linha no guia).
 - 03/02: DPE-AM Assistente, edital de convocação com os locais de prova em 05/02/2027.
