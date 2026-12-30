@@ -8,13 +8,13 @@ orgao: Polícia Militar da Bahia
 banca: a definir (o último edital, de 2022, foi da FCC)
 situacao: pré-edital
 data_prova: "a definir"
-atualizado_em: 2026-12-24
+atualizado_em: 2026-12-30
 fontes: ["Levantamento de 05/11/2026 sobre o concurso autorizado (sem edital novo)", "Último edital de Soldado: Edital SAEB nº 05/2022, FCC, DOE/BA de 28/09/2022"]
 ---
 
 O concurso da Polícia Militar da Bahia para Soldado foi autorizado, com 2.500 vagas de Soldado, mas o edital ainda não foi publicado e a banca não está definida. Em 22/12/2026 não existe data de inscrição nem de prova. Este guia mostra o que se sabe do concurso novo e o que o último edital (2022, FCC) pediu, para quem quer estudar desde já.
 
-> **Resposta rápida:** pré-edital. Concurso autorizado com 2.700 vagas, sendo 2.500 de Soldado e 200 de Oficial. Banca em contratação, sem edital, sem período de inscrição e sem data de prova. Previsão do governador, dada em entrevista em 22/10/2026 e noticiada por portais de concurso: edital até fevereiro de 2027. Referência de estudo: Edital SAEB nº 05/2022 (FCC), com 80 questões e redação.
+> **Resposta rápida:** pré-edital. Concurso autorizado com 2.700 vagas, sendo 2.500 de Soldado e 200 de Oficial. Banca em contratação, sem edital, sem período de inscrição e sem data de prova. Previsão do comandante-geral, dada em entrevista em 30/12/2026 e noticiada pelo JC Concursos: edital e provas até março de 2027. É uma declaração, não um calendário oficial, e a banca ainda não foi definida. Referência de estudo: Edital SAEB nº 05/2022 (FCC), com 80 questões e redação.
 
 **Curso ESCUDO PM/BA Soldado 2026 em PDF:** 166 capítulos e 795 questões comentadas, feitos sobre o programa do último edital do cargo. De R$ 47 por R$ 37 com o cupom PMBA37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. [Ver o curso](/pmba-soldado-2026/)
 
@@ -22,7 +22,7 @@ O concurso da Polícia Militar da Bahia para Soldado foi autorizado, com 2.500 v
 
 É a seleção para o Curso de Formação de Soldados da Polícia Militar da Bahia, porta de entrada da carreira de praça. O Governo da Bahia autorizou o concurso com 2.700 vagas, das quais 2.500 de Soldado e 200 de Oficial.
 
-O que ainda **não** existe: edital, banca confirmada, calendário. Comandante-geral e governador deram previsões diferentes (edital em dezembro de 2026 com prova no fim de janeiro ou em fevereiro de 2027, e "até fevereiro de 2027"), e nenhuma delas é calendário oficial. Um portal chegou a citar outra banca e 1.500 vagas, mas nenhuma outra fonte confirma, então trate como boato.
+O que ainda **não** existe: edital, banca confirmada, calendário. A previsão mais recente é do comandante-geral, em entrevista de 30/12/2026: edital e provas até março de 2027, com a banca ainda em fase de escolha. As previsões anteriores (edital em dezembro de 2026 ou até fevereiro de 2027) ficaram para trás, e nenhuma delas é calendário oficial. Um portal chegou a citar outra banca e 1.500 vagas, mas nenhuma outra fonte confirma, então trate como boato.
 
 Por isso este guia usa como referência o **último edital de Soldado**, o Edital SAEB nº 05/2022, executado pela Fundação Carlos Chagas (FCC) e publicado no DOE/BA de 28/09/2022. Todo número abaixo marcado como "2022" é desse edital e **pode mudar** no edital novo.
 
@@ -52,7 +52,7 @@ No edital de 2022 os requisitos eram ensino médio completo, idade de 18 a 30 an
 
 | Etapa | Concurso novo | Edital de 2022 (referência) |
 |---|---|---|
-| Publicação do edital | a definir (previsão não oficial: até fevereiro de 2027) | 28/09/2022 |
+| Publicação do edital | a definir (previsão não oficial do comandante-geral: até março de 2027) | 28/09/2022 |
 | Inscrições | a definir | 13/10 a 11/11/2022 |
 | Prova objetiva e redação | a definir | 22/01/2023, manhã, 4h30 de duração |
 
@@ -115,7 +115,7 @@ Foram autorizadas 2.500 vagas de Soldado (2.700 no total, contando 200 de Oficia
 O edital de 2022 pedia de 18 a 30 anos. Desde 23/12/2026, a Lei nº 15.598/2026 fixa no máximo 35 anos na publicação do edital, sem dizer se o estado pode manter limite menor. O edital novo vai definir.
 
 ### Quando será a prova?
-Não há data. O comandante-geral chegou a falar em prova no início de 2027, mas o governador depois previu o edital até fevereiro de 2027. Nada disso é calendário oficial.
+Não há data. Em entrevista de 30/12/2026, o comandante-geral previu edital e provas até março de 2027, mas a banca ainda não foi definida. Isso não é calendário oficial.
 
 ### Qual banca vai organizar o concurso?
 Ainda não está definida. O último edital, de 2022, foi organizado pela Fundação Carlos Chagas (FCC).
@@ -126,4 +126,4 @@ O programa de 2022 é a melhor referência disponível, e a maior parte do conte
 ### Como foi a prova de 2022?
 Foram 80 questões de cinco alternativas, 50 de Conhecimentos Gerais e 30 de Específicos, com 1,25 ponto cada e mínimo de 60 pontos, mais uma redação de 20 a 30 linhas com mínimo de 60 de 100.
 
-*Material independente, sem vínculo com a Polícia Militar da Bahia nem com a banca. Atualizado em 22/12/2026 com base no levantamento de 05/11/2026, em notícias sobre a previsão do edital e no Edital SAEB nº 05/2022.*
+*Material independente, sem vínculo com a Polícia Militar da Bahia nem com a banca. Atualizado em 30/12/2026 com base no levantamento de 05/11/2026, em notícias sobre a previsão do edital e no Edital SAEB nº 05/2022.*

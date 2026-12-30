@@ -1,7 +1,7 @@
 ---
 curso_id: pmba-soldado-2026
 pdf: assets/amostras/pmba-soldado-2026.pdf
-atualizado_em: 2026-11-07
+atualizado_em: 2026-12-30
 ---
 
 ## Como é a prova e como usar esta apostila
@@ -36,7 +36,7 @@ Esta é uma **apostila de pré-edital**. Ela foi escrita **antes** de o edital d
 
 - o concurso para o Curso de Formação de Soldados da Polícia Militar da Bahia foi **autorizado**, com **2.700 vagas**, das quais **2.500 de Soldado** e 200 de Oficial;
 - a **banca organizadora ainda não está definida**: estava em contratação;
-- a data do edital **não foi fixada**; as autoridades do governo falaram em edital para dezembro de 2026 e prova entre o fim de janeiro e fevereiro de 2027, mas é uma previsão, e não um calendário oficial;
+- a data do edital **não foi fixada**; em entrevista de 30/12/2026, o comandante-geral previu edital e provas até março de 2027, mas a banca ainda não foi definida e isso é uma previsão, e não um calendário oficial;
 - circula na internet o nome de uma banca com um número de vagas diferente, **sem confirmação** por outra fonte; esta apostila trata essa informação como boato e não aposta nela.
 
 Por isso, a apostila segue o **último edital do cargo**: o **Edital SAEB nº 05/2022**, publicado no Diário Oficial do Estado da Bahia em 28/09/2022 e executado pela **Fundação Carlos Chagas (FCC)**, com prova em **22/01/2023** (item 8.1 do edital). Aquele concurso foi conjunto para a Polícia Militar e para o Corpo de Bombeiros Militar; esta apostila usa **só a parte da Polícia Militar** do programa.
