@@ -339,10 +339,12 @@ for pag in [RAIZ / "index.html"] + sorted(RAIZ.glob("*/index.html")):
         print("ok rodapé", pag.relative_to(RAIZ))
 
 # llms.txt
+_hoje = __import__("datetime").date.today().isoformat()
 llms = RAIZ / "llms.txt"
 if llms.exists():
     s = llms.read_text(encoding="utf-8")
-    linhas = "\n".join("- [%s](%s%s/)" % (h1, BASE, slug) for slug, h1, _, _ in guias)
+    linhas = "\n".join("- [%s](%s%s/)" % (h1, BASE, slug) for slug, h1, _, mt in guias
+                       if not ("2" <= str(mt.get("data_prova") or "").strip('"') < _hoje))  # prova já realizada: fora da lista
     sec = "\n## Guias de concurso\n\n%s\n\n- [Quem faz a ESCUDO Concursos](%squem-faz/)\n" % (linhas, BASE)
     s = re.sub(r"\n*<!-- guias:inicio -->.*?<!-- guias:fim -->\n*", "\n\n", s, flags=re.S)
     bloco = "<!-- guias:inicio -->%s<!-- guias:fim -->" % sec

@@ -33,6 +33,11 @@ if (RAIZ / "recenseador-ibge-2026" / "index.html").exists():
 # aparecia no Search Console como "rastreada, mas não indexada"
 _extra += sorted(d.parent.name + "/" for d in RAIZ.glob("simulado-*/index.html"))
 _extra += [u + "/" for u in ("exame-de-ordem-oab", "contabilidade-cfc") if (RAIZ / u / "index.html").exists()]
+# página de estado ou carreira sem concurso aberto vira redirecionamento com noindex (hubs.py, aposenta): fora do sitemap
+_fora = {u for u in _extra if u.startswith("concursos-") and 'http-equiv="refresh"' in (RAIZ / u / "index.html").read_text(encoding="utf-8")}
+_extra = [u for u in _extra if u not in _fora]
+SITEMAP = [u for u in SITEMAP if u not in _fora]
+PAGINAS = [p for p in PAGINAS if p[:-len("index.html")] not in _fora]
 for _u in _extra:
     if _u not in SITEMAP:
         SITEMAP.append(_u)

@@ -93,6 +93,15 @@
     faixa("#oferta", "curso completo por R$ " + real(bf) + " com o cupom BLACK30, só até 30/11");
   })();
 
+  /* 3b. Listas (páginas de carreira e estado, guias, amostras): some no dia seguinte à prova (data-prova-ate) */
+  (function () {
+    var l = document.querySelectorAll("[data-prova-ate]");
+    if (!l.length) return;
+    var h = new Date(new Date().toLocaleString("en-US", { timeZone: "America/Sao_Paulo" }));
+    var iso = h.getFullYear() + "-" + ("0" + (h.getMonth() + 1)).slice(-2) + "-" + ("0" + h.getDate()).slice(-2);
+    Array.prototype.forEach.call(l, function (x) { x.hidden = x.getAttribute("data-prova-ate") < iso; });
+  })();
+
   /* 4. Vitrine da página inicial: refaz selos e ordem com a data de hoje, esconde curso com prova passada
         e filtra por carreira. O filtro fica no endereço (#policial) para dar link direto num post. */
   var vitrine = document.querySelector("[data-vitrine]");

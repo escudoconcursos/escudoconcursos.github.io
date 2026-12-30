@@ -150,8 +150,34 @@ def monta(arq):
     return h1, url
 
 
+def encerrados():
+    """Cursos cuja prova já foi: a amostra continua no ar, mas sai das listas (29/12/2026)."""
+    hoje = __import__("datetime").date.today().isoformat()
+    prods = json.loads((RAIZ / "_config" / "produtos.json").read_text(encoding="utf-8"))["produtos"]
+    return ({p["id"] for p in prods if (p.get("prova") or "9") < hoje and not p.get("suspenso")},
+            {p["id"]: p["prova"] for p in prods if p.get("prova") and p["prova"] < "2099" and not p.get("suspenso")})
+
+
+def marca_lista():
+    """Página /amostra/ (escrita à mão): põe a data da prova em cada linha; o site.js esconde a linha no dia seguinte à prova."""
+    arq = RAIZ / "amostra" / "index.html"
+    if not arq.exists():
+        return
+    fora, provas = encerrados()
+
+    def linha(m):
+        c = m.group(1)
+        ate = (' data-prova-ate="%s"' % provas[c]) if c in provas else ""
+        return "<tr%s%s>%s" % (ate, " hidden" if c in fora else "", m.group(0)[m.group(0).index("<td>"):])
+    s = arq.read_text(encoding="utf-8")
+    arq.write_text(re.sub(r'<tr[^>]*><td>[^<]*</td><td><a href="\.\./([a-z0-9-]+)/amostra/"', linha, s), encoding="utf-8")
+
+
 def main():
+    marca_lista()
     feitos = [monta(a) for a in sorted((RAIZ / "_config" / "amostras").glob("*.md"))]
+    fora = encerrados()[0]
+    feitos = [(h, u) for h, u in feitos if u.rstrip("/").split("/")[-2] not in fora]
     llms = RAIZ / "llms.txt"
     if llms.exists() and feitos:
         t = llms.read_text(encoding="utf-8")

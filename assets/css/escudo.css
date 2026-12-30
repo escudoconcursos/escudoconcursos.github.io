@@ -290,7 +290,7 @@ dialog.zoom button{position:absolute;top:-14px;right:-6px;width:44px;height:44px
 .chip:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .vitrine-info{margin:14px 0 0;color:var(--ink2);font-size:.92rem}
 .vitrine-vazia{margin:24px 0 0;padding:22px;border:2px dashed #D9CFB4;border-radius:14px;color:var(--ink2);text-align:center}
-.vitrine-vazia[hidden],.produto[hidden]{display:none}
+.vitrine-vazia[hidden],.produto[hidden],.chip[hidden],tr[hidden]{display:none}
 .produto .capa{display:block}
 .produto .selo{align-self:flex-start;font-family:var(--ff-t);font-weight:800;text-transform:uppercase;letter-spacing:.08em;font-size:.86rem;
   padding:5px 11px;border-radius:7px;background:var(--cream);color:var(--goldt);border:1px solid #E6DFCC}

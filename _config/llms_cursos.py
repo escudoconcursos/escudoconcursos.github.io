@@ -38,6 +38,8 @@ def main():
         link = p.get("link", "")
         if link.startswith("http") or not (RAIZ / link / "index.html").exists():
             continue
+        if p.get("prova") and p["prova"] < HOJE and not p.get("suspenso"):  # prova já realizada: sai da lista (29/12/2026)
+            continue
         pid = link.strip("/")
         partes = ["; ".join(p.get("itens", []))]
         preco = p.get("preco")

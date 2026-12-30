@@ -325,6 +325,18 @@ def item_lista(meta, pre):
         html.escape(meta.get("descricao", "")))
 
 
+def prova_passou(m):
+    """Post escrito para antes da prova (inscrição, local, cronograma) de concurso cuja prova já foi: sai das listas,
+    a página continua no ar (29/12/2026, Mateus). Post atualizado depois da prova (gabarito, resultado) continua na lista."""
+    arq = RAIZ / "_config" / "guias" / ("%s.md" % m.get("guia", ""))
+    if not m.get("guia") or not arq.exists():
+        return False
+    dp = str(le(arq)[0].get("data_prova") or "").strip('"')
+    if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", dp) or dp >= datetime.date.today().isoformat():
+        return False
+    return max(str(m.get("publicado", "")), str(m.get("atualizado_em", "")))[:10] <= dp
+
+
 def monta_lista(posts, pasta=None):
     """Índice geral (pasta=None) ou de uma categoria."""
     if pasta:
@@ -500,12 +512,13 @@ def main():
             except OSError:
                 pass
             print("removido noticias/%s/" % nome)
-    monta_lista(posts)
+    na_lista = [m for m in posts if not prova_passou(m)]
+    monta_lista(na_lista)
     for pasta, _, _ in CATEGORIAS.values():
-        monta_lista(posts, pasta)
+        monta_lista(na_lista, pasta)
     monta_feed(posts)
     liga_guias(posts)
-    liga_llms(posts)
+    liga_llms(na_lista)
     print("ok índice, categorias, feed.xml e llms.txt (%d posts)" % len(posts))
 
 

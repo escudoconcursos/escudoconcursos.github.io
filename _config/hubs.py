@@ -112,8 +112,10 @@ def tabela(prods, G, V):
         guia = '<a href="../%s/">Guia</a>' % e(g["slug"]) if g.get("slug") else ""
         banca = re.sub(r"\s*\(.*?\)", "", g.get("banca", "")) or NOMES.get(p["id"], {}).get("banca") or "a definir"
         situ = g.get("situacao") or NOMES.get(p["id"], {}).get("situacao") or ("pré-edital" if prova == "a definir" else "")
-        linhas.append("<tr><td><a href=\"%s\">%s</a></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>"
-                      % (e(href), e(nome_curso(p)), e(banca), e(situ), prova, guia))
+        # data-prova-ate: o site.js esconde a linha no dia seguinte à prova, mesmo sem rodar este script (29/12/2026)
+        ate = ' data-prova-ate="%s"' % e(p["prova"]) if re.fullmatch(r"\d{2}/\d{2}/\d{4}", prova) else ""
+        linhas.append("<tr%s><td><a href=\"%s\">%s</a></td><td>%s</td><td>%s</td><td>%s</td><td>%s</td></tr>"
+                      % (ate, e(href), e(nome_curso(p)), e(banca), e(situ), prova, guia))
     return ('<div class="guia-tabela"><table><thead><tr><th>Concurso</th><th>Banca</th><th>Situação</th><th>Prova</th>'
             '<th>Guia</th></tr></thead><tbody>\n%s\n</tbody></table></div>' % "\n".join(linhas))
 
@@ -169,11 +171,23 @@ def monta(h, prods, ativos_por_hub, G, V, modelo):
 
 
 
+def aposenta(h):
+    """29/12/2026: página cujos concursos já tiveram a prova (ex.: Rondônia) vira um redirecionamento para a home, com
+    noindex, para não quebrar link antigo. Volta sozinha quando entrar um curso novo. O aplicar.py a tira do sitemap."""
+    (RAIZ / h["slug"] / "index.html").write_text(f"""<!doctype html>
+<html lang="pt-BR"><head><meta charset="utf-8"><title>ESCUDO Concursos: cursos abertos</title>
+<meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=../#cursos">
+<link rel="canonical" href="{BASE}"></head>
+<body><p>Nenhum concurso aberto {e(h.get("em", "nesta página"))} no momento. <a href="../#cursos">Ver todos os cursos abertos</a></p></body></html>
+""", encoding="utf-8")
+
+
 def chips_guias():
     """Link da home para cada guia /concurso-*/ (20/11/2026: 28 páginas do site estavam 'detectadas, mas não indexadas'
     no Search Console e a home não apontava para nenhum guia). Nome curto = h1 até a primeira vírgula, dois-pontos ou parêntese."""
     linhas = []
     hoje = _vitrine()["HOJE"].isoformat()
+    suspensos = {p["id"] for p in DADOS["produtos"] if p.get("suspenso")}
     for arq in sorted((RAIZ / "_config" / "guias").glob("concurso-*.md")):
         m = re.match(r"^---\n(.*?)\n---\n", arq.read_text(encoding="utf-8"), re.S)
         if not m:
@@ -186,7 +200,9 @@ def chips_guias():
         if meta.get("data_prova") and meta["data_prova"] < hoje:
             continue
         nome = re.split(r"[,:(]| para | com ", meta.get("h1", arq.stem))[0].strip()
-        linhas.append('        <a class="chip" href="%s/">%s</a>' % (meta.get("slug", arq.stem), e(nome)))
+        dp = meta.get("data_prova", "")
+        ate = ' data-prova-ate="%s"' % dp if re.fullmatch(r"\d{4}-\d{2}-\d{2}", dp) and dp < "2099" and not any(i in meta.get("curso_id", "") for i in suspensos) else ""
+        linhas.append('        <a class="chip" href="%s/"%s>%s</a>' % (meta.get("slug", arq.stem), ate, e(nome)))
     return "\n".join(linhas)
 
 
@@ -200,6 +216,8 @@ def main():
     for h in HUBS:
         prods = sorted(por_hub[h["slug"]], key=lambda p: p.get("prova") or "2099-12-31")
         if not prods:
+            if (RAIZ / h["slug"] / "index.html").exists():
+                aposenta(h)
             print("pulado (sem curso aberto):", h["slug"])
             continue
         monta(h, prods, por_hub, G, V, modelo)
