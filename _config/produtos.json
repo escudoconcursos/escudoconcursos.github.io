@@ -1122,6 +1122,30 @@
       "botao": "Ver o curso"
     },
     {
+      "id": "seducam-pedagogo-2027",
+      "atalho": "seducam-pedagogo",
+      "carreira": "educacao",
+      "tema": "tema-lavanda",
+      "tag": "Pedagogo SEDUC-AM 2027 · Cesgranrio",
+      "titulo": "SEDUC-AM: Pedagogo",
+      "itens": [
+        "169 capítulos, 930 questões comentadas e 2 simulados",
+        "Prova completa: os gerais, a redação e os específicos de Pedagogo"
+      ],
+      "imagem": "assets/img/produto-seducam-pedagogo-2027.webp",
+      "alt": "Curso em PDF ESCUDO: SEDUC-AM 2027, Pedagogo, 169 capítulos e 930 questões comentadas",
+      "preco": 47,
+      "cupom": {
+        "codigo": "SEDUCAMPED37",
+        "preco": 37,
+        "ate": "2027-01-25"
+      },
+      "inscricoes_ate": "2027-01-25",
+      "prova": "2027-03-21",
+      "link": "seducam-pedagogo-2027/",
+      "botao": "Ver o curso"
+    },
+    {
       "id": "seducam-professor-gerais-2027",
       "atalho": "seducam-comum",
       "carreira": "educacao",
