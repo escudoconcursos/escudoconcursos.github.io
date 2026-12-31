@@ -5,6 +5,8 @@ Quem cria página nova no site (guia, curso, post importante) acrescenta o ender
 
 ## Reindexar (título novo)
 
+- https://escudoconcursos.com.br/concurso-semusa-porto-velho/
+
 <!-- 23/11/2026: páginas JÁ indexadas cujo título e descrição foram reescritos para subir o CTR (estavam com prazo vencido ou sem a data da prova). Pedir MESMO estando no Google, até 3 por dia, antes da fila; depois do pedido, tirar daqui. -->
 
 <!-- 28/11/2026: guias com muita impressão e CTR baixo (Search Console 19 a 25/11) ganharam título com "Guarda Municipal" e outras palavras da busca. Com "Na fila" vazia, pode usar até 7 pedidos do dia aqui. -->
@@ -16,6 +18,12 @@ Quem cria página nova no site (guia, curso, post importante) acrescenta o ender
 - https://escudoconcursos.com.br/concurso-ufba-assistente-administracao/
 
 ## Na fila
+
+- https://escudoconcursos.com.br/concurso-anpd-especialista/
+- https://escudoconcursos.com.br/concurso-gcm-monte-mor/
+- https://escudoconcursos.com.br/concurso-gm-itaitinga/
+- https://escudoconcursos.com.br/concurso-seec-df-planejamento-urbano/
+- https://escudoconcursos.com.br/concurso-simpiaui-professor/
 
 <!-- 31/12/2026: guias novos com inscrição fechando em janeiro. -->
 - https://escudoconcursos.com.br/concurso-seduc-am/

@@ -1,20 +1,20 @@
 ---
 slug: concurso-semusa-porto-velho
-titulo_seo: "Concurso SEMUSA Porto Velho 2026: vagas, salário e prova"
-descricao: "Concurso SEMUSA Porto Velho 2026: 243 vagas de Assistente Administrativo e 209 de Técnico em Enfermagem, banca IBGP e prova em 13/12/2026. Veja a prova."
-h1: "Concurso SEMUSA Porto Velho 2026: Assistente Administrativo e Técnico em Enfermagem, vagas, salários e prova em 13 de dezembro"
+titulo_seo: "Concurso SEMUSA Porto Velho: gabarito, resultado e vagas"
+descricao: "SEMUSA Porto Velho: prova em 13/12, gabarito após recursos previsto para 18/01/2027 e resultado para 25/01. Veja datas e vagas de Assistente e Técnico."
+h1: "Concurso SEMUSA Porto Velho 2026: gabarito, resultado e vagas de Assistente Administrativo e Técnico em Enfermagem"
 curso_id: ["assistente-semusa-porto-velho-2026", "tecnico-enfermagem-porto-velho-2026"]
 orgao: Secretaria Municipal de Saúde de Porto Velho (SEMUSA)
 banca: IBGP
-situacao: edital aberto
+situacao: inscrições encerradas
 data_prova: 2026-12-13
-atualizado_em: 2026-11-07
+atualizado_em: 2026-12-31
 fontes: ["Edital nº 25/2026 (publicado em 30/09/2026)", "Retificação nº 01, Edital nº 28/2026 (09/10/2026), republicada no AROM em 21/10/2026"]
 ---
 
-O Concurso Público da Saúde do Município de Porto Velho/RO tem 243 vagas para Assistente Administrativo e 209 para Técnico em Enfermagem, com prova do IBGP em 13 de dezembro de 2026, à tarde. As inscrições terminaram em 16 de novembro, às 16h (horário de Rondônia), depois da prorrogação da Retificação nº 02. Este guia cobre os dois cargos, que fazem a mesma prova, com 35 das 50 questões iguais.
+A prova da SEMUSA de Porto Velho/RO para Assistente Administrativo e Técnico em Enfermagem foi aplicada pelo IBGP em 13 de dezembro de 2026, com gabarito preliminar no mesmo dia. O **gabarito após os recursos está previsto para 18 de janeiro de 2027**, e o resultado preliminar, para o dia 25. São 243 vagas para Assistente e 209 para Técnico, somando imediatas e cadastro de reserva.
 
-> **Resposta rápida:** Assistente Administrativo: 243 vagas (38 imediatas e 205 de cadastro), R$ 1.831,91, ensino médio e informática básica. Técnico em Enfermagem: 209 vagas (43 imediatas e 166 de cadastro), R$ 1.397,16, curso técnico e registro no Coren. Jornada de 40 horas, banca IBGP, taxa de R$ 105,00, inscrições encerradas em 16/11/2026. Prova objetiva em 13/12/2026, das 14h45 às 17h45, com 50 questões de A a E.
+> **Resposta rápida:** Assistente Administrativo: 243 vagas (38 imediatas e 205 de cadastro), R$ 1.831,91, ensino médio e informática básica. Técnico em Enfermagem: 209 vagas (43 imediatas e 166 de cadastro), R$ 1.397,16, curso técnico e registro no Coren. Jornada de 40 horas, banca IBGP, taxa de R$ 105,00, inscrições encerradas em 16/11/2026. A prova objetiva foi em 13/12/2026, com 50 questões de A a E. Resultado preliminar previsto para 25/01/2027.
 
 **Cursos ESCUDO para o concurso da SEMUSA em PDF:** [Assistente Administrativo](/assistente-semusa-porto-velho-2026/) (138 capítulos e 685 questões comentadas) e [Técnico em Enfermagem](/tecnico-enfermagem-porto-velho-2026/) (125 capítulos e 620 questões comentadas). Cada um custa R$ 47.
 
@@ -51,7 +51,7 @@ As listas de reserva, somadas as 19 lotações, ficaram assim:
 
 A reserva para pessoas negras, de 20%, vem da Lei Complementar Municipal nº 993/2024, e a de 5% para pessoas idosas, da Lei Municipal nº 3.066/2023.
 
-**O piso do Técnico em Enfermagem.** No Anexo I consolidado, o vencimento do Técnico ganhou uma nota: aos profissionais da enfermagem é garantido o piso da categoria, conforme a Lei Federal nº 14.434/2022. O edital não informa o valor desse piso nem como a Prefeitura vai aplicá-lo ao servidor municipal. Por isso, trate R$ 1.397,16 como o vencimento do edital e confirme com a SEMUSA, na nomeação, o valor que vale para você..
+**O piso do Técnico em Enfermagem.** No Anexo I consolidado, o vencimento do Técnico ganhou uma nota: aos profissionais da enfermagem é garantido o piso da categoria, conforme a Lei Federal nº 14.434/2022. O edital não informa o valor desse piso nem como a Prefeitura vai aplicá-lo ao servidor municipal. Por isso, trate R$ 1.397,16 como o vencimento do edital e confirme com a SEMUSA, na nomeação, o valor que vale para você.
 
 ## Quem pode se inscrever?
 
@@ -62,11 +62,11 @@ Os requisitos são diferentes em cada cargo:
 
 A taxa é de R$ 105,00 para os dois cargos. O pedido de isenção já passou: foi de 13/10 a 15/10/2026.
 
-Pelo item 4.1.12.1 do edital, é possível se inscrever em mais de uma lotação do mesmo cargo, por exemplo na urbana e em um distrito. Cada lotação é uma inscrição separada, com a taxa paga em cada uma, e a prova é a mesma, no mesmo dia e horário.
+Pelo item 4.1.12.1 do edital, era possível se inscrever em mais de uma lotação do mesmo cargo, por exemplo na urbana e em um distrito. Cada lotação é uma inscrição separada, com a taxa paga em cada uma, e a prova é a mesma, no mesmo dia e horário.
 
 ## Qual é o cronograma?
 
-O próprio edital avisa que o cronograma é preliminar e que as datas podem mudar. A Retificação nº 02 (Edital nº 39/2026, de 11/11/2026) prorrogou as inscrições e o pagamento do boleto até 16/11/2026.
+O IBGP avisa que o cronograma é preliminar e que as datas podem mudar. A Retificação nº 02 (Edital nº 39/2026, de 11/11/2026) prorrogou as inscrições e o pagamento do boleto até 16/11/2026.
 
 | Etapa | Data |
 |---|---|
@@ -77,11 +77,21 @@ O próprio edital avisa que o cronograma é preliminar e que as datas podem muda
 | Último dia para pagar o boleto | 16/11/2026 |
 | Prova objetiva e gabarito preliminar | 13/12/2026 |
 | Recurso contra as questões | 14/12 a 16/12/2026 |
+| **Gabarito após os recursos** | **18/01/2027** |
+| Recurso contra o gabarito alterado ou anulado | 19/01 a 21/01/2027 |
+| Resultado preliminar e espelho da Folha de Respostas | 25/01/2027 |
+| Classificação final | 06/04/2027 |
 | Homologação do resultado final | Depois de 07/04/2027 |
+
+## Onde ver o gabarito da SEMUSA Porto Velho?
+
+O gabarito preliminar está no site do IBGP, na página do concurso, aba Gabaritos. Assistente Administrativo e Técnico em Enfermagem tiveram três tipos de prova, A, B e C, com as questões em ordem diferente, então confira pelo tipo do seu caderno. Explicamos a conferência na notícia sobre o [gabarito da SEMUSA Porto Velho](/noticias/semusa-porto-velho-prova-13-12-o-que-levar/).
+
+Cada acerto vale 2 pontos, e são necessários 25 acertos para chegar aos 50 pontos. O prazo de recurso contra as questões terminou em 16 de dezembro.
 
 ## Como é a prova?
 
-A prova é no domingo, 13 de dezembro de 2026, à tarde, das 14h45 às 17h45, no horário de Rondônia. Os portões abrem às 13h30 e fecham às 14h30, e quem chega depois é eliminado. São 50 questões de múltipla escolha com cinco alternativas (A a E), uma só correta, todas com peso 2. A prova é igual para os dois cargos, exceto nos 15 específicos.
+A prova foi no domingo, 13 de dezembro de 2026, à tarde, das 14h45 às 17h45, no horário de Rondônia. Foram 50 questões de múltipla escolha com cinco alternativas (A a E), uma só correta, todas com peso 2. A prova foi igual para os dois cargos, exceto nos 15 específicos.
 
 | Disciplina | Questões | Peso | Pontos |
 |---|---|---|---|
@@ -92,7 +102,7 @@ A prova é no domingo, 13 de dezembro de 2026, à tarde, das 14h45 às 17h45, no
 | Conhecimentos Específicos | 15 | 2 | 30 |
 | **Total** | **50** | | **100** |
 
-É aprovado quem fizer no mínimo 50% dos pontos, ou seja, 50 pontos, o equivalente a 25 acertos (item 10.1). Não há nota mínima por disciplina, e para estes dois cargos não há prova de títulos, discursiva nem prática: a classificação final é a soma dos pontos da objetiva. A Folha de Respostas só aceita caneta esferográfica azul ou preta, de estrutura transparente. Não há desconto por erro, então nenhuma questão deve ficar em branco.
+É aprovado quem fizer no mínimo 50% dos pontos, ou seja, 50 pontos, o equivalente a 25 acertos (item 10.1). Não há nota mínima por disciplina, e para estes dois cargos não há prova de títulos, discursiva nem prática: a classificação final é a soma dos pontos da objetiva. Não há desconto por erro.
 
 No empate, vence quem tem 60 anos ou mais; depois, quem fez mais pontos em Específicos, Português, Legislação, Raciocínio Lógico e Conhecimentos Gerais, nessa ordem. O concurso vale por 2 anos, prorrogáveis por mais 2.
 
@@ -120,7 +130,7 @@ Para o Assistente Administrativo e o Técnico em Enfermagem, a prova objetiva é
 
 ## Como estudar para a prova do IBGP?
 
-Como toda questão vale 2 pontos, a prioridade é o retorno por hora e o risco de ficar abaixo dos 50 pontos.
+A prova deste edital já passou, e a ordem abaixo serve para quem vai estudar o mesmo programa em outra seleção. Como toda questão vale 2 pontos, a prioridade é o retorno por hora e o risco de ficar abaixo dos 50 pontos.
 
 1. **Comece pelos específicos e pela Legislação.** Juntos, são 25 questões e 50 pontos. No Assistente, a Constituição e a Lei 14.133 servem às duas partes. No Técnico, comece pela legislação do SUS: é letra de lei, e quem só tem prática perde ponto.
 2. **Leia as leis de Porto Velho com atenção aos números.** O concorrente de outra cidade não estudou isso.
@@ -142,13 +152,13 @@ O Assistente recebe R$ 1.831,91 e o Técnico em Enfermagem, R$ 1.397,16, com not
 ### Ainda dá tempo de se inscrever?
 Não. As inscrições, prorrogadas pela Retificação nº 02, terminaram às 16h (horário de Rondônia) de 16/11/2026, com boleto pago até 16/11. A taxa era de R$ 105,00.
 
-### Posso me inscrever em mais de uma lotação?
-Sim, no mesmo cargo, pagando a taxa de cada inscrição. A prova é a mesma.
+### Quando sai o resultado da SEMUSA Porto Velho?
+O gabarito após os recursos está previsto para 18/01/2027 e o resultado preliminar, para 25/01/2027. A classificação final está prevista para 06/04/2027.
 
-### Quando é a prova e quanto preciso tirar?
-Em 13/12/2026, das 14h45 às 17h45. É preciso fazer no mínimo 50 dos 100 pontos, 25 acertos, sem mínimo por disciplina.
+### Quantos pontos eram necessários?
+É preciso fazer no mínimo 50 dos 100 pontos, 25 acertos, sem mínimo por disciplina.
 
 ### O programa mudou com a retificação?
 Não. A Retificação nº 01 mudou os códigos, a divisão por lotação e as listas de reserva, mas não o conteúdo programático, a prova nem o calendário.
 
-*Material independente, sem vínculo com a Prefeitura de Porto Velho, com a SEMUSA nem com o IBGP. Atualizado em 07/11/2026 com base no Edital nº 25/2026 e na Retificação nº 01 (Edital nº 28/2026). Confirme sempre as datas no site do IBGP.*
+*Material independente, sem vínculo com a Prefeitura de Porto Velho, com a SEMUSA nem com o IBGP. Atualizado em 31/12/2026 com base no Edital nº 25/2026, nas retificações e no cronograma do IBGP. Confirme sempre as datas no site do IBGP.*
