@@ -131,6 +131,13 @@ RAPIDAS = {
         "prova": "São 60 questões de A a E e 100 pontos: Língua Portuguesa (20), Raciocínio Lógico (15), Informática (15) e Gestão Pública e Noções de Direito (10), além da redação. O curso em PDF da ESCUDO cobre a prova completa: 107 capítulos, 515 questões comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
         "curso": "107 capítulos, 515 questões comentadas e 2 simulados (prova completa)",
     },
+    "unificado-mg-tecnico-ambiental-2027": {
+        "nome": "Unificado MG 2027 Técnico Ambiental",
+        "quando": "A prova objetiva e a redação de Técnico Ambiental do Concurso Unificado de Minas Gerais estão previstas para 16/05/2027, às 13h30, aplicadas pelo IBGP (Edital nº 01/2026, de 31/12/2026). As inscrições vão de 01 a 30/03/2027.",
+        "vagas": "São 86 vagas de Técnico Ambiental (IEF 61, Semad 18, Igam 4 e Feam 3), de nível médio. O vencimento é de R$ 1.602,84, mais ajuda de custo e gratificação.",
+        "prova": "São 60 questões de A a E e 100 pontos: Língua Portuguesa (10), Raciocínio Lógico (5), Informática (5), Gestão Pública e Noções de Direito (20) e Conhecimentos Específicos (20), além da redação. O curso em PDF da ESCUDO cobre a prova completa: 177 capítulos, 865 questões comentadas e 2 simulados, com 7 dias de garantia pela Hotmart.",
+        "curso": "177 capítulos, 865 questões comentadas e 2 simulados (prova completa)",
+    },
     "seducam-pedagogo-2027": {
         "nome": "SEDUC-AM 2027 Pedagogo",
         "quando": "A prova objetiva e a redação do concurso da SEDUC-AM estão previstas para 21/03/2027, das 8h às 12h, horário de Manaus, aplicadas pela Cesgranrio (Edital nº 01/2026, de 28/12/2026). As inscrições vão até 25/01/2027.",

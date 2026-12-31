@@ -1097,6 +1097,48 @@
    "alt": "Primeira página do Simulado 1"
   }
  ],
+ "unificado-mg-tecnico-ambiental-2027": [
+  {
+   "item": "177 capítulos",
+   "img": "assets/img/unificado-mg/b-sumario",
+   "alt": "Sumário geral clicável da apostila"
+  },
+  {
+   "item": "Língua Portuguesa em 25 capítulos",
+   "img": "assets/img/unificado-mg/b-portugues",
+   "alt": "Sumário da disciplina Língua Portuguesa"
+  },
+  {
+   "item": "Raciocínio Lógico em 22 capítulos",
+   "img": "assets/img/unificado-mg/b-raciocinio",
+   "alt": "Sumário da disciplina Raciocínio Lógico"
+  },
+  {
+   "item": "Noções de Informática em 19 capítulos",
+   "img": "assets/img/unificado-mg/b-informatica",
+   "alt": "Sumário da disciplina Noções de Informática"
+  },
+  {
+   "item": "Gestão Pública e Noções de Direito em 38 capítulos",
+   "img": "assets/img/unificado-mg/b-gestao",
+   "alt": "Sumário de Gestão Pública e Noções de Direito"
+  },
+  {
+   "item": "Conhecimentos Específicos em 69 capítulos",
+   "img": "assets/img/unificado-mg/b-meio",
+   "alt": "Sumário de Conhecimentos Específicos"
+  },
+  {
+   "item": "Redação em 3 capítulos",
+   "img": "assets/img/unificado-mg/b-redacao",
+   "alt": "Primeira página do capítulo sobre a redação"
+  },
+  {
+   "item": "2 simulados completos",
+   "img": "assets/img/unificado-mg/b-simulado",
+   "alt": "Primeira página do Simulado 1"
+  }
+ ],
  "seducam-pedagogo-2027": [
   {
    "item": "169 capítulos",
