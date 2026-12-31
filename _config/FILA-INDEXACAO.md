@@ -9,7 +9,18 @@ Quem cria página nova no site (guia, curso, post importante) acrescenta o ender
 
 <!-- 28/11/2026: guias com muita impressão e CTR baixo (Search Console 19 a 25/11) ganharam título com "Guarda Municipal" e outras palavras da busca. Com "Na fila" vazia, pode usar até 7 pedidos do dia aqui. -->
 
+<!-- 31/12/2026: guias com prova já aplicada, reescritos com gabarito e resultado. -->
+- https://escudoconcursos.com.br/concurso-pm-sc/
+- https://escudoconcursos.com.br/concurso-curitiba-agente-administrativo/
+- https://escudoconcursos.com.br/concurso-semed-porto-velho/
+- https://escudoconcursos.com.br/concurso-ufba-assistente-administracao/
+
 ## Na fila
+
+<!-- 31/12/2026: guias novos com inscrição fechando em janeiro. -->
+- https://escudoconcursos.com.br/concurso-seduc-am/
+- https://escudoconcursos.com.br/concurso-gm-sapucaia-do-sul/
+- https://escudoconcursos.com.br/concurso-gcm-sao-roque/
 
 ## Pedidos feitos
 

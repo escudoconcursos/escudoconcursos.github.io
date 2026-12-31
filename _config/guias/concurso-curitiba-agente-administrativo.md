@@ -1,18 +1,18 @@
 ---
 slug: concurso-curitiba-agente-administrativo
-titulo_seo: "Concurso Prefeitura de Curitiba 2026: vagas, salário e o que cai"
-descricao: "Prefeitura de Curitiba: 250 vagas para Agente Administrativo, R$ 3.027,73, banca FAFIPA e prova em 13/12/2026. Veja a prova, as matérias e o que cai."
-h1: "Concurso Prefeitura de Curitiba 2026 para Agente Administrativo: 250 vagas, salário de R$ 3.027,73 e prova em 13/12"
+titulo_seo: "Concurso Curitiba 2026: gabarito, resultado e vagas"
+descricao: "Agente Administrativo de Curitiba: prova em 13/12, gabarito em 14/12 e resultado preliminar previsto para 06/01/2027. Veja as datas, a nota mínima e as vagas."
+h1: "Concurso Prefeitura de Curitiba 2026 para Agente Administrativo: gabarito, resultado e 250 vagas"
 curso_id: agente-administrativo-curitiba-2026
 orgao: Prefeitura Municipal de Curitiba/PR
 banca: Fundação FAFIPA
 situacao: inscrições encerradas
 data_prova: 2026-12-13
-atualizado_em: 2026-11-07
+atualizado_em: 2026-12-31
 fontes: ["Edital Normativo nº 4/2026 (publicado em 21/09/2026), ficha do edital e Anexo II", "Edital republicado com as Retificações nº 1 (07/10/2026) e nº 4 (15/10/2026), incluindo o Anexo III (cronograma)"]
 ---
 
-A Prefeitura de Curitiba abriu 250 vagas para Agente Administrativo, cargo de ensino médio, pelo Edital Normativo nº 4/2026, com prova da Fundação FAFIPA marcada para 13 de dezembro de 2026. As inscrições terminaram em 5 de novembro, então este guia é para quem já se inscreveu e agora precisa estudar pelo que realmente pesa na prova.
+A prova de Agente Administrativo da Prefeitura de Curitiba foi aplicada em 13 de dezembro de 2026, e o gabarito preliminar da Fundação FAFIPA saiu no dia 14. O próximo passo é o **resultado preliminar da objetiva, previsto para 6 de janeiro de 2027**. São 250 vagas para o cargo, de ensino médio, pelo Edital Normativo nº 4/2026.
 
 > **Resposta rápida:** 250 vagas mais cadastro de reserva, vencimento de R$ 3.027,73 por 40 horas semanais, exigência de ensino médio. Banca: Fundação FAFIPA. Inscrições de 07/10 a 05/11/2026 (encerradas), taxa de R$ 100,00. Prova objetiva em fase única no dia 13/12/2026, com 40 questões e 4 horas. Passa quem fizer 60 dos 100 pontos (24 acertos).
 
@@ -45,7 +45,7 @@ A taxa de inscrição do nível médio foi de R$ 100,00.
 
 ## Quem pode se inscrever?
 
-O requisito de escolaridade do Agente Administrativo é o **ensino médio completo**. As inscrições já se encerraram em 5 de novembro de 2026, então a pergunta agora é outra: se você já se inscreveu, confirme no site da FAFIPA se a sua inscrição foi homologada e guarde o comprovante.
+O requisito de escolaridade do Agente Administrativo é o **ensino médio completo**. As inscrições se encerraram em 5 de novembro de 2026, e a prova já foi aplicada.
 
 Pelo item 4.1, na posse também se exige nacionalidade brasileira (ou portuguesa em igualdade de direitos), idade de 18 a 74 anos, direitos políticos, serviço militar em dia (homens), boa conduta, saúde e aptidão para o cargo. O item 17.9.1 pede ainda conhecimentos de editor de texto, planilhas e apresentações e disponibilidade para plantões.
 
@@ -62,10 +62,18 @@ Datas do Anexo III do edital republicado em 15/10/2026, uma projeção:
 | Prova objetiva, fase única | 13/12/2026 |
 | Gabarito preliminar | 14/12/2026 |
 | Recursos contra o gabarito | 15 e 16/12/2026 |
+| **Resultado preliminar da objetiva** | **06/01/2027** |
+| Recursos contra o resultado | 07 e 08/01/2027 |
 | Resultado definitivo da objetiva | 14/01/2027 |
 | Resultado final e classificação | 17 e 18/02/2027 |
 
-O Edital 05/2026 (nível superior) tem prova em 06/12/2026. Para o Agente Administrativo, vale 13 de dezembro. Como as datas podem mudar, acompanhe o site da banca.
+As datas de janeiro em diante são previsões do edital e podem mudar. Acompanhe o site da banca.
+
+## Onde ver o gabarito e o resultado?
+
+O gabarito preliminar e o caderno de questões saíram em 14/12/2026, na Área do Candidato do site da FAFIPA. Segundo a Prefeitura, mais de 36 mil candidatos fizeram as provas daquele domingo, 72% dos 50 mil inscritos. O resultado preliminar sai no mesmo site, com recurso em 7 e 8 de janeiro, e o definitivo está previsto para 14 de janeiro.
+
+Para ser aprovado são necessários 60 dos 100 pontos, o que dá 24 acertos em 40 questões, sem nota mínima por área. Veja como fazer a conta na notícia sobre o [gabarito de Agente Administrativo de Curitiba](/noticias/curitiba-agente-prova-13-12-o-que-levar/).
 
 ## Como é a prova?
 
@@ -110,11 +118,11 @@ O programa está no Anexo II do edital. Resumo por área, na ordem de importânc
 
 ## Quais são as outras etapas?
 
-Para o Agente Administrativo não há outras etapas de concurso: a fase única é a prova objetiva do dia 13 de dezembro, sem teste físico nem investigação social. Só na convocação para a posse vêm o exame médico ocupacional e a avaliação psicológica admissional (itens 17.15 e 17.16.7). Como a classificação depende só da objetiva, cada ponto conta, e o desempate pelos Específicos favorece quem foi bem na matéria mais pesada.
+Para o Agente Administrativo não há outras etapas de concurso: a fase única foi a prova objetiva do dia 13 de dezembro, sem teste físico nem investigação social. Só na convocação para a posse vêm o exame médico ocupacional e a avaliação psicológica admissional (itens 17.15 e 17.16.7). Como a classificação depende só da objetiva, cada ponto conta, e o desempate pelos Específicos favorece quem foi bem na matéria mais pesada.
 
 ## Como estudar para a prova da FAFIPA?
 
-Com a prova em 13 de dezembro e a data de hoje em 7 de novembro, restam pouco mais de cinco semanas. Duas condições do edital definem o plano: o corte de 60 pontos sem nota mínima por área e o peso de 62,5% na matéria jurídica e administrativa. Uma ordem de estudo possível:
+A prova deste edital já passou, e o plano abaixo fica como referência para quem vai estudar o mesmo programa em outra seleção. Duas condições do edital definem o plano: o corte de 60 pontos sem nota mínima por área e o peso de 62,5% na matéria jurídica e administrativa. Uma ordem de estudo possível, em cinco semanas:
 
 1. **Semanas 1 e 2: Conhecimentos Específicos e Legislação municipal.** Comece pelo Estatuto dos Funcionários (Lei 1.656/1958), pela Lei 7.671/1991, pela Lei Orgânica e pela Lei 16.466/2024. São leis locais, que quase nenhum material genérico cobre, e a leitura é longa. Leia cada uma pensando em prazos, competências e quem decide o quê.
 2. **Semana 3: Direito Administrativo e Constitucional federal.** Lei 14.133/2021, improbidade, LAI e os artigos da Constituição listados no edital. Estude os artigos que o edital cita e deixe o resto da Constituição de lado.
@@ -123,15 +131,15 @@ Com a prova em 13 de dezembro e a data de hoje em 7 de novembro, restam pouco ma
 
 Um aviso sobre atualização: o edital manda considerar a redação vigente das normas à época de cada fase do certame (item 20.19). Estude as leis na versão atual, não em apostilas antigas.
 
-**Curso ESCUDO Agente Administrativo Curitiba 2026 em PDF:** 930 questões com cinco alternativas e gabarito comentado, e 2 simulados no formato da prova: o Simulado 1 é liberado na compra e o Simulado 2 em 06/12/2026, uma semana antes da prova. R$ 47. Garantia de 7 dias. [Ver o curso](/agente-administrativo-curitiba-2026/)
+**Curso ESCUDO Agente Administrativo Curitiba 2026 em PDF:** 930 questões com cinco alternativas e gabarito comentado, e 2 simulados no formato da prova. R$ 47. Garantia de 7 dias. [Ver o curso](/agente-administrativo-curitiba-2026/)
 
 ## Perguntas frequentes
 
-### Quando é a prova do concurso da Prefeitura de Curitiba para Agente Administrativo?
-A prova objetiva é no dia 13 de dezembro de 2026, em fase única, aplicada pela Fundação FAFIPA. A prova dos cargos de nível superior, do Edital 05/2026, é uma semana antes, em 6 de dezembro.
+### Quando sai o resultado do concurso da Prefeitura de Curitiba para Agente Administrativo?
+O resultado preliminar da objetiva está previsto para 6 de janeiro de 2027 e o definitivo para 14 de janeiro. A classificação final está prevista para 17 e 18 de fevereiro. A prova foi em 13 de dezembro de 2026, e o gabarito preliminar saiu no dia 14.
 
 ### Ainda dá para me inscrever?
-Não. As inscrições foram de 7 de outubro a 5 de novembro de 2026 e já se encerraram. Quem se inscreveu deve conferir a homologação da inscrição no site da banca.
+Não. As inscrições foram de 7 de outubro a 5 de novembro de 2026 e já se encerraram.
 
 ### Quantas questões preciso acertar?
 Você precisa de 60 dos 100 pontos, o que dá 24 acertos em 40 questões. Não há nota mínima por área, então é possível compensar uma área mais fraca com outra mais forte.
@@ -148,4 +156,4 @@ Os Conhecimentos Específicos, com 20 questões e 50 pontos, metade da prova. So
 ### Posso estudar por este material para Fiscal ou Fiscal de Obras e Posturas?
 Só em parte. Os conhecimentos básicos são os mesmos, mas os Específicos desses dois cargos seguem outro programa, quase todo de legislação municipal. Confira o programa do seu cargo no edital.
 
-*Material independente, sem vínculo com a Prefeitura de Curitiba nem com a Fundação FAFIPA. Atualizado em 07/11/2026 com base no Edital Normativo nº 4/2026. Considera as retificações de 07/10 e 15/10/2026.*
+*Material independente, sem vínculo com a Prefeitura de Curitiba nem com a Fundação FAFIPA. Atualizado em 31/12/2026 com base no Edital Normativo nº 4/2026. Considera as retificações de 07/10 e 15/10/2026.*

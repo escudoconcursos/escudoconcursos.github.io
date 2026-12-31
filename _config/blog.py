@@ -163,8 +163,14 @@ def caixa_curso(p, slug):
     if "edital" not in itens:
         itens += ", de acordo com o edital"
     return ('<p class="guia-curso"><strong>Curso ESCUDO %s em PDF:</strong> %s.%s<br>'
-            '<a href="../../%s?src=blog-%s">Ver o curso</a></p>') % (
-        html.escape(p.get("titulo", "")), html.escape(itens), html.escape(oferta), p.get("link", p["id"] + "/"), slug)
+            '<a href="%s?src=blog-%s">Ver o curso</a></p>') % (
+        html.escape(p.get("titulo", "")), html.escape(itens), html.escape(oferta), link_curso(p), slug)
+
+
+def link_curso(p):
+    """31/12/2026: curso sem página no site (UFBA) tem link completo da Hotmart; com "../../" na frente ele quebrava."""
+    link = p.get("link", p["id"] + "/")
+    return link if link.startswith("http") else "../../" + link
 
 
 def credito_html(f, adaptada):
@@ -304,7 +310,7 @@ def monta_post(meta, corpo):
         "{{slug}}": "noticias/" + slug, "{{url}}": url, "{{og_tipo}}": "article",
         "{{css_extra}}": ('<link rel="stylesheet" href="../../assets/css/%s.css?v=8">' % carreira) if carreira else "",
         "{{ld}}": "\n".join(blocos), "{{tema}}": " ".join(c for c in [tema, "tema-" + carreira if carreira else ""] if c),
-        "{{topo_link}}": ('<a class="topo-link" href="../../%s?src=blog-%s">Ver o curso</a>' % (p.get("link", p["id"] + "/"), slug)) if p
+        "{{topo_link}}": ('<a class="topo-link" href="%s?src=blog-%s">Ver o curso</a>' % (link_curso(p), slug)) if p
         else '<a class="topo-link" href="../../">Ver os cursos</a>',
         "{{trilha}}": trilha, "{{h1}}": html.escape(h1), "{{selo}}": '<span class="blog-selo">%s</span>' % html.escape(selo),
         "{{atualizado}}": datas, "{{artigo}}": artigo, "{{faq}}": faq_html,

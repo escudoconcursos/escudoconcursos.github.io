@@ -1,20 +1,20 @@
 ---
 slug: concurso-semed-porto-velho
-titulo_seo: "Concurso SEMED Porto Velho 2026: vagas, salário e prova"
-descricao: "Concurso SEMED Porto Velho 2026 para Professor Séries Iniciais: 330 vagas, R$ 3.847,97, banca IBGP e prova em 06/12/2026. Veja a prova e as matérias."
-h1: "Concurso SEMED Porto Velho 2026: 330 vagas para Professor, salário de R$ 3.847,97 e prova em 6 de dezembro"
+titulo_seo: "Concurso SEMED Porto Velho 2026: gabarito, resultado e vagas"
+descricao: "SEMED Porto Velho, Professor Séries Iniciais: prova em 06/12, gabarito após recursos previsto para 11/01/2027 e resultado para 18/01. Veja as próximas datas."
+h1: "Concurso SEMED Porto Velho 2026 para Professor: gabarito, resultado e 330 vagas"
 curso_id: professor-semed-porto-velho-2026
 orgao: Secretaria Municipal de Educação de Porto Velho (SEMED)
 banca: IBGP
-situacao: edital aberto
+situacao: inscrições encerradas
 data_prova: 2026-12-06
-atualizado_em: 2026-11-07
+atualizado_em: 2026-12-31
 fontes: ["Edital nº 24/2026 (publicado em 29/09/2026)", "Retificação nº 01, Edital nº 27/2026 (09/10/2026), republicada no AROM em 21/10/2026"]
 ---
 
-O Concurso Público da Educação do Município de Porto Velho/RO tem 330 vagas para Professor Nível II, Séries Iniciais, com vencimento de R$ 3.847,97 e prova do IBGP marcada para 6 de dezembro de 2026. As inscrições terminaram às 16h (horário de Rondônia) de 16 de novembro, prorrogadas pela Retificação nº 02, e este guia reúne o que o edital diz sobre vagas, requisitos, prova e matérias.
+A prova da SEMED de Porto Velho/RO para Professor Nível II, Séries Iniciais, foi aplicada pelo IBGP em 6 de dezembro de 2026, com gabarito preliminar na mesma noite. O **gabarito após os recursos está previsto para 11 de janeiro de 2027**, e o resultado preliminar da objetiva, para o dia 18. São 330 vagas, com vencimento de R$ 3.847,97.
 
-> **Resposta rápida:** 330 vagas para Professor Séries Iniciais (165 imediatas e 165 de cadastro de reserva), exigindo licenciatura plena em Pedagogia. Vencimento de R$ 3.847,97 por 30 horas semanais. Banca IBGP, taxa de R$ 130,00, inscrições encerradas em 16/11/2026. Prova objetiva em 06/12/2026, domingo, às 9h15, com 50 questões de A a E e sem redação.
+> **Resposta rápida:** 330 vagas para Professor Séries Iniciais (165 imediatas e 165 de cadastro de reserva), exigindo licenciatura plena em Pedagogia. Vencimento de R$ 3.847,97 por 30 horas semanais. Banca IBGP, taxa de R$ 130,00, inscrições encerradas em 16/11/2026. A prova objetiva foi em 06/12/2026, com 50 questões de A a E. Resultado preliminar previsto para 18/01/2027 e envio de títulos de 26 a 28/01/2027.
 
 **Curso ESCUDO Professor Séries Iniciais SEMED Porto Velho 2026 em PDF:** 141 capítulos e 700 questões comentadas, de acordo com o edital. R$ 47. Garantia de 7 dias. [Ver o curso](/professor-semed-porto-velho-2026/)
 
@@ -63,7 +63,7 @@ Duas regras da inscrição merecem atenção:
 
 ## Qual é o cronograma?
 
-As inscrições são feitas pela internet, no site do IBGP. A Retificação nº 02 (Edital nº 38/2026, de 11/11/2026) prorrogou as inscrições e o pagamento do boleto até 16/11/2026.
+A Retificação nº 02 (Edital nº 38/2026, de 11/11/2026) prorrogou as inscrições e o pagamento do boleto até 16/11/2026.
 
 | Etapa | Data |
 |---|---|
@@ -73,13 +73,20 @@ As inscrições são feitas pela internet, no site do IBGP. A Retificação nº 
 | Inscrições | 13/10 a 16/11/2026, até as 16h |
 | Último dia para pagar o boleto | 16/11/2026 |
 | Prova objetiva | 06/12/2026, domingo, às 9h15 |
-| Prova de títulos (nível superior) | Depois do resultado da objetiva, com 3 dias para o envio |
+| Gabarito preliminar | 06/12/2026, à noite |
+| Recurso contra as questões | 07/12 a 09/12/2026 |
+| **Gabarito após os recursos** | **11/01/2027** |
+| Recurso contra o gabarito alterado ou anulado | 12/01 a 14/01/2027 |
+| Resultado preliminar da objetiva | 18/01/2027 |
+| Convocação para a prova de títulos | 25/01/2027 |
+| Envio dos títulos | 26/01 a 28/01/2027 |
+| Classificação final | 12/03/2027 |
 
-O edital trata a data da prova como provável e não traz cronograma completo em anexo. Gabarito, prazos de recurso e convocação para os títulos saem em comunicados no site do IBGP. Todo recurso tem prazo de 3 dias úteis. Quem ainda não se inscreveu deve fazer isso logo, pois o prazo termina em poucos dias.
+As datas de janeiro em diante são do cronograma divulgado pelo IBGP e podem mudar. O gabarito preliminar está na página do concurso, no site da banca, e as respostas de cada tipo de caderno estão na nossa notícia sobre o [gabarito da SEMED Porto Velho](/noticias/semed-porto-velho-prova-06-12-o-que-levar/). Deixe os diplomas de pós-graduação separados: o prazo de envio dos títulos é de 3 dias.
 
 ## Como é a prova?
 
-A prova objetiva é no domingo, 6 de dezembro de 2026, em turno único, com início às 9h15 e duração de 3 horas, no horário de Rondônia. Os portões fecham às 9h00, e quem chega depois não entra. São 50 questões de múltipla escolha com cinco alternativas (A a E), uma só correta, e todas têm peso 2.
+A prova objetiva foi no domingo, 6 de dezembro de 2026, em turno único, com início às 9h15 e duração de 3 horas, no horário de Rondônia. Foram 50 questões de múltipla escolha com cinco alternativas (A a E), uma só correta, e todas têm peso 2.
 
 | Disciplina | Questões | Peso | Pontos |
 |---|---|---|---|
@@ -146,7 +153,7 @@ Como todas as questões valem 2 pontos, a prioridade é o retorno por hora e o r
 4. **Português e Raciocínio Lógico um pouco por dia.** São 40 pontos e dependem de treino, não de véspera.
 5. **Refaça as questões erradas** depois de alguns dias, lendo o comentário inteiro.
 
-**Curso ESCUDO Professor Séries Iniciais SEMED Porto Velho 2026 em PDF:** 141 capítulos, 700 questões comentadas e 2 simulados, com o Simulado 2 liberado em 29/11/2026, uma semana antes da prova. R$ 47. Garantia de 7 dias. [Ver o curso](/professor-semed-porto-velho-2026/)
+**Curso ESCUDO Professor Séries Iniciais SEMED Porto Velho 2026 em PDF:** 141 capítulos, 700 questões comentadas e 2 simulados. R$ 47. Garantia de 7 dias. [Ver o curso](/professor-semed-porto-velho-2026/)
 
 ## Perguntas frequentes
 
@@ -154,12 +161,15 @@ Como todas as questões valem 2 pontos, a prioridade é o retorno por hora e o r
 São 330 vagas: 165 imediatas e 165 de cadastro de reserva. Elas estão divididas em 34 lotações, uma na área urbana (228 vagas) e 33 em escolas rurais (102 vagas).
 
 ### Ainda dá tempo de se inscrever?
-Não. As inscrições terminaram às 16h (horário de Rondônia) de 16/11/2026, depois da prorrogação da Retificação nº 02, e a prova objetiva é em 06/12/2026.
+Não. As inscrições terminaram às 16h (horário de Rondônia) de 16/11/2026, depois da prorrogação da Retificação nº 02, e a prova objetiva foi em 06/12/2026.
 
-### Quando é a prova e quantos pontos precisa tirar?
-A prova objetiva é em 06/12/2026, domingo, às 9h15. É preciso fazer no mínimo 50 dos 100 pontos, o que equivale a 25 acertos, sem nota mínima por disciplina.
+### Quando sai o resultado da prova da SEMED Porto Velho?
+O gabarito após os recursos está previsto para 11/01/2027, e o resultado preliminar da objetiva, para 18/01/2027. A classificação final está prevista para 12/03/2027.
+
+### Quantos pontos eram necessários?
+É preciso fazer no mínimo 50 dos 100 pontos, o que equivale a 25 acertos, sem nota mínima por disciplina.
 
 ### O que mais cai na prova de Professor?
 Os Conhecimentos Específicos (15 questões) e a Legislação Educação (10 questões) somam 50 dos 100 pontos. Na legislação, entram o Estatuto do Magistério de Porto Velho (Lei 643/1986) e o Plano Municipal de Educação.
 
-*Material independente, sem vínculo com a Prefeitura de Porto Velho, com a SEMED nem com o IBGP. Atualizado em 07/11/2026 com base no Edital nº 24/2026 e na Retificação nº 01 (Edital nº 27/2026). Confirme sempre as datas no site do IBGP.*
+*Material independente, sem vínculo com a Prefeitura de Porto Velho, com a SEMED nem com o IBGP. Atualizado em 31/12/2026 com base no Edital nº 24/2026, nas retificações e no cronograma do IBGP. Confirme sempre as datas no site do IBGP.*

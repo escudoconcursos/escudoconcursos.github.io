@@ -1,18 +1,18 @@
 ---
 slug: concurso-ufba-assistente-administracao
-titulo_seo: "Concurso UFBA 2026 Assistente em Administração: vagas e prova"
-descricao: "UFBA abriu 94 vagas para Assistente em Administração, salário de R$ 3.181,39, banca Avalia e prova com redação em 20/12/2026. Veja a prova e o que cai."
-h1: "Concurso UFBA 2026 para Assistente em Administração: 94 vagas, R$ 3.181,39 e prova com redação em 20/12"
+titulo_seo: "Concurso UFBA 2026 Assistente: gabarito e resultado"
+descricao: "UFBA, Assistente em Administração: prova em 20/12, gabarito preliminar no site da Avalia e resultado da objetiva previsto para 12/01/2027. Veja o cronograma novo."
+h1: "Concurso UFBA 2026 para Assistente em Administração: gabarito, resultado e cronograma atualizado"
 curso_id: ufba-assistente-2026
 orgao: Universidade Federal da Bahia (UFBA)
 banca: Instituto Avalia
 situacao: inscrições encerradas
 data_prova: 2026-12-20
-atualizado_em: 2026-11-07
-fontes: ["Edital de Abertura nº 007/2026 (publicado em 28/09/2026) e Anexos I, II e III", "Cronograma do Anexo III; acompanhe retificações no site do Instituto Avalia"]
+atualizado_em: 2026-12-31
+fontes: ["Edital de Abertura nº 007/2026 (publicado em 28/09/2026) e Anexos I, II e III", "6º Termo de Retificação, de 23/12/2026 (cronograma novo da redação e do resultado final)", "Página do concurso no Instituto Avalia"]
 ---
 
-A Universidade Federal da Bahia abriu 94 vagas para Assistente em Administração, cargo de nível médio, pelo Edital nº 007/2026, com prova objetiva e redação do Instituto Avalia no dia 20 de dezembro de 2026. As inscrições terminaram em 29 de outubro, então o foco agora é a prova, onde a redação e os Conhecimentos Específicos decidem quem passa.
+A prova objetiva e a redação da UFBA para Assistente em Administração foram aplicadas em 20 de dezembro de 2026, e o caderno de questões e o gabarito preliminar estão no site do Instituto Avalia. O **resultado preliminar da objetiva está previsto para 12 de janeiro de 2027**. Em 23 de dezembro, o 6º Termo de Retificação mudou as datas da redação e do resultado final. São 94 vagas de nível médio.
 
 > **Resposta rápida:** 94 vagas, vencimento inicial de R$ 3.181,39 (Classe D, 40 horas), exigência de ensino médio, banca Instituto Avalia. Inscrições de 28/09 a 29/10/2026 (encerradas), taxa de R$ 100,00. Prova objetiva de 60 questões mais redação em 20/12/2026, de manhã. Mínimo de 45 dos 90 pontos da objetiva, sem zerar nenhuma área.
 
@@ -47,28 +47,36 @@ O Anexo I lista o cargo 201 entre os de Salvador, e o campus de Vitória da Conq
 
 O Anexo I pede **ensino médio profissionalizante ou médio completo**, sem registro em conselho e sem experiência exigida. A taxa foi de R$ 100,00. Quem concorre em mais de uma reserva de vagas fica classificado só na de maior percentual.
 
-As inscrições foram de 28 de setembro a 29 de outubro de 2026 e já se encerraram. O deferimento das inscrições estava previsto para 6 de novembro, com recurso em 9 e 10 de novembro. Confira no site do Instituto Avalia se a sua foi deferida.
+As inscrições foram de 28 de setembro a 29 de outubro de 2026 e já se encerraram.
 
 ## Qual é o cronograma?
 
-Datas do Anexo III e do corpo do edital:
+Datas do Anexo III do edital, já com as mudanças do 6º Termo de Retificação, de 23/12/2026:
 
 | Etapa | Data |
 |---|---|
 | Publicação do edital | 28/09/2026 |
 | Inscrições | 28/09 a 29/10/2026 |
-| Pagamento do boleto | até 30/10/2026 |
-| Deferimento das inscrições | 06/11/2026 |
-| Recurso do indeferimento | 09 e 10/11/2026 |
-| Deferimento pós-recurso | 17/11/2026 |
-| Local e horário da prova | a partir de 11/12/2026 |
 | **Prova objetiva e redação** | **20/12/2026, domingo, manhã** |
 | Gabarito preliminar e caderno de questões | 21/12/2026 |
 | Recurso contra o gabarito | 22 e 23/12/2026 |
-| Resultado preliminar da objetiva | 12/01/2027 |
+| **Resultado preliminar da objetiva** | **12/01/2027** |
 | Gabarito definitivo | 20/01/2027 |
-| Resultado preliminar da redação | 10/03/2027 |
-| Resultado final e homologação | 03/05/2027 |
+| Heteroidentificação e avaliação multiprofissional (vagas reservadas) | 22 e 23/02/2027 |
+| Lista de quem terá a redação corrigida | 09/03/2027 |
+| Resultado preliminar da redação | 23/03/2027 |
+| Recurso contra a redação | 24 e 25/03/2027 |
+| Redação após recursos e resultado preliminar do concurso | 05/04/2027 |
+| Recurso contra a classificação | 06 e 07/04/2027 |
+| Resultado final e homologação | 13/04/2027 |
+
+As datas futuras são previsões e podem mudar de novo.
+
+## Onde ver o gabarito da UFBA?
+
+Na [página do concurso no Instituto Avalia](https://www.avalia.org.br/concursos/638), em "Visualizar Caderno de Questões e Gabarito Preliminar". A prova teve versões embaralhadas, então confira pelo tipo do seu caderno. O prazo de recurso contra o gabarito foi em 22 e 23 de dezembro.
+
+Para estimar a sua nota, some 1 ponto por acerto em Português, Informática e Administração Pública e 2 pontos por acerto em Conhecimentos Específicos. O mínimo são 45 dos 90 pontos, sem zerar nenhuma área. Questões anuladas ou alteradas nos recursos podem mudar essa conta.
 
 ## Como é a prova?
 
@@ -125,14 +133,14 @@ Para o Assistente em Administração não há prova de títulos, prova prática 
 
 O peso do edital sugere a divisão do tempo. Os Conhecimentos Específicos valem 60 dos 90 pontos da objetiva e são o primeiro desempate, então ficam com a maior fatia. A redação vale 60 pontos e tem corte, então pede treino semanal de escrita, não só leitura. Português e Administração Pública valem 12 pontos cada, e Informática, 6 pontos, mas precisa de nota acima de zero.
 
-Um plano em quatro passos para as semanas que restam:
+A prova deste edital já passou. O plano abaixo serve para quem vai estudar o mesmo cargo em outra universidade federal:
 
 1. **Específicos primeiro.** Direito Administrativo, Administração Geral, Gestão de Pessoas, Recursos Materiais, Arquivologia e Atendimento. Vários assuntos se repetem entre os blocos (Lei 8.112, licitações, arquivologia, atendimento, redação oficial), então estudar uma vez rende nos dois.
 2. **Uma redação por semana.** Escreva com cronômetro, 20 a 30 linhas, e confira pela grade dos quatro critérios de 15 pontos.
 3. **Legislação de Administração Pública na versão atual.** Improbidade pós-2021, LAI e LGPD, Lei 14.133 no lugar da 8.666.
 4. **Informática no básico, para não zerar.** Pelo menos uma questão de seis.
 
-A banca tem perfil de enunciados curtos e de questões de definição, com distrator no termo vizinho (por exemplo, enriquecimento ilícito, prejuízo ao erário e violação a princípios). Prepare-se também para uma prova com versões embaralhadas: as questões mudam de ordem e as alternativas de posição, e cada tipo de caderno tem o seu gabarito. Quem for recorrer deve fazer recurso individual e fundamentado, com bibliografia, em 22 e 23 de dezembro.
+A banca tem perfil de enunciados curtos e de questões de definição, com distrator no termo vizinho (por exemplo, enriquecimento ilícito, prejuízo ao erário e violação a princípios).
 
 Na hora da prova, as 4 horas valem para objetiva e redação juntas. Reserve cerca de 1h30 para a redação e só saia da sala depois de 60 minutos do início.
 
@@ -140,8 +148,8 @@ Na hora da prova, as 4 horas valem para objetiva e redação juntas. Reserve cer
 
 ## Perguntas frequentes
 
-### Quando é a prova da UFBA para Assistente em Administração?
-A prova objetiva e a redação são no dia 20 de dezembro de 2026, domingo, de manhã. O local e o horário saem a partir de 11 de dezembro.
+### Quando sai o resultado da UFBA para Assistente em Administração?
+O resultado preliminar da objetiva está previsto para 12 de janeiro de 2027. O da redação está previsto para 23 de março, e o resultado final com homologação, para 13 de abril, conforme o 6º Termo de Retificação. A prova foi em 20 de dezembro de 2026.
 
 ### Ainda posso me inscrever?
 Não. As inscrições foram de 28 de setembro a 29 de outubro de 2026, e o boleto podia ser pago até 30 de outubro.
@@ -161,4 +169,4 @@ Sim. Cada questão vale 2 pontos, o dobro das demais, e os 30 itens somam 60 dos
 ### Informática é eliminatória?
 Só se você zerar. A área tem 6 questões, mas nenhuma das quatro áreas da objetiva pode ficar sem acerto.
 
-*Material independente, sem vínculo com a Universidade Federal da Bahia nem com o Instituto Avalia. Atualizado em 07/11/2026 com base no Edital de Abertura nº 007/2026. Acompanhe as retificações no site do Instituto Avalia.*
+*Material independente, sem vínculo com a Universidade Federal da Bahia nem com o Instituto Avalia. Atualizado em 31/12/2026 com base no Edital de Abertura nº 007/2026 e no 6º Termo de Retificação, de 23/12/2026. Acompanhe as retificações no site do Instituto Avalia.*
