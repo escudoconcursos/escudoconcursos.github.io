@@ -19,6 +19,12 @@ Quem cria página nova no site (guia, curso, post importante) acrescenta o ender
 
 ## Na fila
 
+- https://escudoconcursos.com.br/concurso-gm-imperatriz/
+- https://escudoconcursos.com.br/concurso-pge-ba/
+- https://escudoconcursos.com.br/concurso-sao-jose-dos-pinhais-agente-administrativo/
+- https://escudoconcursos.com.br/concurso-seduc-sp-professor/
+- https://escudoconcursos.com.br/concurso-trt23-tecnico/
+
 - https://escudoconcursos.com.br/concurso-anpd-especialista/
 - https://escudoconcursos.com.br/concurso-gcm-monte-mor/
 - https://escudoconcursos.com.br/concurso-gm-itaitinga/
