@@ -101,7 +101,7 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - 04/01: Banestes Técnico Bancário, convocação com os locais em 06/01/2027 (corrigido em 12/12: o guia já trazia 06/01/2027, não 17/12).
 - 20/01: GCM Angra dos Reis, locais de prova em 22/01/2027 (Retificação nº 02, de 22/12/2026).
 - 08/01: PM-AL Soldado, consulta aos locais aberta (reescrever pmal-soldado-locais-de-prova-08-01); padrão da discursiva em 19/01 e gabarito em 27/01/2027.
-- 16/01: GCM Salvador e GCM Santana, gabarito preliminar em 18/01/2027; GM Marabá e GM Pedra Branca, cartão com o local de prova em 18/01/2027.
+- 16/01: GCM Salvador e GCM Santana, gabarito preliminar em 18/01/2027; GM Marabá, cartão com o local de prova em 18/01/2027 (post gm-maraba-inscricoes-terminam-28-12 já reescrito em 31/12: atualizar em 18 ou 19/01).
 - 05/01: GM Marabá, resultado preliminar das inscrições homologadas em 06/01/2027 e definitivo em 13/01 (só linha no guia).
 - 03/02: DPE-AM Assistente, edital de convocação com os locais de prova em 05/02/2027.
 - 23/01: GM Marabá, gabarito preliminar em 25/01/2027 (GM São Gonçalo está com o cronograma suspenso).
@@ -115,7 +115,7 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - 13/02: IFG Assistente, prova em 14/02 e gabarito preliminar em 15/02/2027.
 - 15/03: GCM Parnaíba, Cartão de Confirmação com o local de prova em 17/03/2027.
 - ~~27/12: PC-AC, resultado preliminar da isenção reaberta em 29/12/2026~~ (feito 27/12: reescrever pcac-inscricoes-abrem-11-11 em 29 ou 30/12 com o resultado e em 13/01 com o definitivo).
-- 05/01: CFO PMERJ, resultado preliminar da isenção em 05/01/2027 e definitivo em 12/01 (reescrever cfo-pmerj-isencao-ate-29-12 em 30 ou 31/12 para o prazo de inscrição, até 12/01/2027).
+- 05/01: CFO PMERJ, resultado preliminar da isenção em 05/01/2027 e definitivo em 12/01 (cfo-pmerj-isencao-ate-29-12 já reescrito em 31/12 para o prazo de inscrição; atualizar com o resultado em 05 ou 06/01 e lembrar o fim das inscrições em 10/01).
 - 01/02: ANPD Especialista, resultado provisório da isenção de 03 a 05/02/2027 e final em 17/02 (reescrever anpd-especialista-inscricoes-abrem-28-12); inscrições até 25/01/2027 (post nos últimos 10 dias).
 - 10/02: CFO PMERJ, cartão com os locais de prova a partir de 12/02/2027.
 - 17/02: PC-AC, locais de prova em 19/02/2027 (prova adiada para 28/02/2027 pelo Edital nº 002 SEAD/PCAC).
