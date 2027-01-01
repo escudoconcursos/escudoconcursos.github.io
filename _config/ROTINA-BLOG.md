@@ -55,6 +55,7 @@ Responder e escrever sempre em português do Brasil, sem travessão. Horários s
 ## Fontes que abrem neste ambiente (28/12/2026)
 
 - Páginas de concurso do Cebraspe (`www.cebraspe.org.br/concursos/<sigla>`): só com navegador. Playwright + Chromium do ambiente mostram a lista de editais com data e hora.
+- IDCAP (GCM Santana): o curl não alcança; o WebFetch lê `https://idcap.selecao.net.br/informacoes/253/` e os PDFs de anexos-r2.selecao.net.br (01/01/2027).
 - Diário Oficial da União do dia: `https://www.in.gov.br/leiturajornal?data=DD-MM-AAAA&secao=do3` traz o JSON `params` com todos os atos; filtrar por órgão. O texto de cada ato está em `https://www.in.gov.br/web/dou/-/<urlTitle>`. Olhar todo dia: foi assim que o edital do Banco Central foi confirmado na manhã em que saiu.
 
 ## Quando um fato muda
@@ -97,7 +98,7 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - 19/12: UFBA Assistente, gabarito preliminar e caderno de questões em 21/12.
 - ~~28/12: PM-AL Soldado, locais de prova em 30/12~~ (feito 30/12: o Edital nº 19, de 29/12, abre a consulta só em 08/01/2027; reescrever pmal-soldado-locais-de-prova-08-01 em 08 ou 09/01).
 - 02/01: CFO PMMG, locais de prova em 04/01/2027.
-- 04/01: GCM Santana/AP, locais de prova em 06/01/2027.
+- 04/01: GCM Santana/AP, locais de prova em 06/01/2027 (reescrever gcm-santana-o-que-estudar-16-dias-prova-17-01 em 06 ou 07/01, confirmado no cronograma de 29/12).
 - 04/01: Banestes Técnico Bancário, convocação com os locais em 06/01/2027 (corrigido em 12/12: o guia já trazia 06/01/2027, não 17/12).
 - 20/01: GCM Angra dos Reis, locais de prova em 22/01/2027 (Retificação nº 02, de 22/12/2026).
 - 08/01: PM-AL Soldado, consulta aos locais aberta (reescrever pmal-soldado-locais-de-prova-08-01); padrão da discursiva em 19/01 e gabarito em 27/01/2027.

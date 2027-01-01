@@ -1,7 +1,7 @@
 ---
 slug: concurso-gcm-santana
 titulo_seo: "Concurso Guarda Municipal Santana/AP 2026: vagas e salário"
-descricao: "Prefeitura de Santana/AP: 50 vagas para Guarda Civil Municipal, R$ 2.100,00, banca IDCAP, inscrições até 09/11 e prova em 17/01/2027. Veja a prova."
+descricao: "Prefeitura de Santana/AP: 50 vagas para Guarda Civil Municipal, R$ 2.100,00, banca IDCAP, 15.563 inscritos e prova em 17/01/2027. Veja a prova."
 h1: "Concurso GCM Santana/AP 2026: 50 vagas, salário de R$ 2.100,00 e prova do IDCAP em 17/01/2027"
 curso_id: gcm-santana-2026
 orgao: Prefeitura Municipal de Santana/AP
@@ -12,9 +12,9 @@ atualizado_em: 2026-11-07
 fontes: ["Concurso Público nº 001/2026 da Prefeitura de Santana/AP (edital de 30/09/2026) e anexos", "Cronograma do Anexo I; acompanhe as retificações no site do IDCAP"]
 ---
 
-A Prefeitura de Santana, no Amapá, abriu 50 vagas imediatas para Guarda Civil Municipal, mais 50 de cadastro de reserva, em concurso do IDCAP com prova em 17 de janeiro de 2027. As inscrições vão até 9 de novembro de 2026, ou seja, restam poucos dias, e a prova tem uma disciplina que sozinha vale 20 dos 70 pontos: a Legislação da Guarda Civil Municipal.
+A Prefeitura de Santana, no Amapá, abriu 50 vagas imediatas para Guarda Civil Municipal, mais 50 de cadastro de reserva, em concurso do IDCAP com prova em 17 de janeiro de 2027. As inscrições foram prorrogadas até 3 de dezembro de 2026 e já terminaram, com 15.563 inscritos, e a prova tem uma disciplina que sozinha vale 20 dos 70 pontos: a Legislação da Guarda Civil Municipal.
 
-> **Resposta rápida:** 50 vagas imediatas (47 de ampla concorrência e 3 para PcD) mais 50 de cadastro de reserva, salário de R$ 2.100,00 por 40 horas, ensino médio, de 18 a 45 anos na inscrição. Banca: IDCAP. Inscrições de 14/10 a 09/11/2026, taxa de R$ 110,00, pagamento até 10/11. Prova objetiva em 17/01/2027, das 14h às 18h.
+> **Resposta rápida:** 50 vagas imediatas (47 de ampla concorrência e 3 para PcD) mais 50 de cadastro de reserva, salário de R$ 2.100,00 por 40 horas, ensino médio, de 18 a 45 anos na inscrição. Banca: IDCAP. Inscrições de 14/10 a 03/12/2026 (encerradas), taxa de R$ 110,00. Prova objetiva em 17/01/2027, das 14h às 18h.
 
 **Curso ESCUDO GCM Santana/AP 2026 em PDF:** 133 capítulos e 660 questões comentadas, de acordo com o Concurso Público nº 001/2026, mais 2 simulados de 60 questões. R$ 47, com acesso imediato. [Ver o curso](/gcm-santana-2026/)
 
@@ -36,15 +36,15 @@ O requisito de escolaridade é o **ensino médio completo**. A idade tem duas po
 
 Os demais requisitos são os de qualquer cargo público: nacionalidade, direitos políticos, quitação eleitoral e militar, aptidão física e mental e idoneidade moral, comprovada pela investigação social.
 
-As inscrições são feitas em www.idcap.org.br, de **14 de outubro a 9 de novembro de 2026**, com pagamento até 10 de novembro. O pedido de isenção da taxa só podia ser feito em 15 e 16 de outubro. Quem ainda não se inscreveu tem até 9 de novembro, e o boleto deve ser pago até o dia 10.
+As inscrições foram feitas em www.idcap.org.br, de **14 de outubro a 3 de dezembro de 2026**, com pagamento até 4 de dezembro, pela 2ª Retificação. O pedido de isenção da taxa só podia ser feito em 15 e 16 de outubro. O prazo terminou, e as inscrições foram homologadas em 29 de dezembro.
 
 ## Qual é o cronograma?
 
 | Etapa | Data |
 |---|---|
-| Inscrições | 14/10 a 09/11/2026 |
+| Inscrições | 14/10 a 03/12/2026 |
 | Pedido de isenção | 15 e 16/10/2026 |
-| Pagamento da taxa | até 10/11/2026 |
+| Pagamento da taxa | até 04/12/2026 |
 | Locais de prova | 06/01/2027 |
 | **Prova objetiva** | **17/01/2027, das 14h às 18h** |
 | Gabarito preliminar | 18/01/2027 |
@@ -137,7 +137,7 @@ Como o edital não desconta erros, não deixe questão em branco. Reserve os úl
 A prova objetiva é no dia 17 de janeiro de 2027, das 14h às 18h, no próprio município. Os locais saem em 6 de janeiro de 2027.
 
 ### Ainda dá para me inscrever?
-Sim, até 9 de novembro de 2026, no site do IDCAP (www.idcap.org.br), com pagamento do boleto até 10 de novembro. A isenção da taxa já passou.
+Não. As inscrições terminaram em 3 de dezembro de 2026, depois de prorrogadas pela 2ª Retificação. O concurso tem 15.563 inscritos.
 
 ### Qual a idade máxima?
 São 45 anos completos no ato da inscrição. A idade mínima é de 18 anos, exigida no ato da posse.
