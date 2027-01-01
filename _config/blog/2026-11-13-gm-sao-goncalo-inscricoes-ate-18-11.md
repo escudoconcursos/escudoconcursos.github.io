@@ -53,8 +53,6 @@ Entre o fim das inscrições e a prova são pouco mais de nove semanas. A objeti
 
 A prova física vem cinco semanas depois da objetiva: a corrida de 12 minutos pede 2.400 metros para homens e 2.000 metros para mulheres, em tentativa única. Quem começa a treinar só depois do gabarito chega atrasado.
 
-O cupom GMSG37 do curso ESCUDO para a GM São Gonçalo também vence em 18/11/2026: o PDF sai por R$ 37 em vez de R$ 47 até quarta-feira.
-
 Confirme sempre o prazo no site do Instituto SELECON antes de pagar: esta notícia segue o Edital nº 001/PMSG/2026 com as Retificações 01 e 02, e não conseguimos consultar hoje a página do concurso para ver se saiu comunicado novo.
 
 ## Perguntas frequentes

@@ -157,12 +157,16 @@ def main():
             continue
         concurso, _, banca = p["tag"].partition(" · ")
         cup = p.get("cupom") or {}
+        if cup.get("ate") and cup["ate"] < hoje:  # cupom vencido não vai para os textos prontos dos afiliados
+            cup = {}
+        cheio = ("%.2f" % p.get("preco", 47)).replace(".", ",").replace(",00", "")
         cursos.append({
             "id": p["id"],
             "titulo": p["titulo"],
             "concurso": concurso,
             "banca": banca,
             "itens": ", ".join(p.get("itens", [])).lower(),
+            "preco": cheio,
             "cupom": cup.get("codigo", ""),
             "cupom_ate": "" if p.get("prevenda") else (br(cup["ate"]) if cup.get("ate") else ""),
             "cupom_preco": ("%.2f" % cup["preco"]).replace(".", ",").replace(",00", "") if cup.get("preco") else "37",

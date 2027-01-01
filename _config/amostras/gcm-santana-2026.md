@@ -111,9 +111,9 @@ A **natação de 50 m** é a prova que mais elimina quem não tem o hábito da p
 
 | Evento | Data |
 |---|---|
-| Inscrições | 14/10 a 09/11/2026 |
+| Inscrições | 14/10 a 03/12/2026 (encerradas) |
 | Pedido de isenção | 15 e 16/10/2026 |
-| Pagamento da taxa | até 10/11/2026 |
+| Pagamento da taxa | até 04/12/2026 |
 | Locais de prova | 06/01/2027 |
 | Prova objetiva | 17/01/2027, das 14h às 18h |
 | Gabarito preliminar | 18/01/2027 |

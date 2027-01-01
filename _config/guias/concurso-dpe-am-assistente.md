@@ -16,7 +16,7 @@ A Defensoria Pública do Amazonas abriu o VI Concurso para o seu Quadro de Servi
 
 > **Resposta rápida:** Assistente Técnico Administrativo da DPE-AM, nível médio, R$ 4.713,02 e taxa de R$ 100,00. Banca: FCC, Edital nº 01/2026 (DOE da DPE-AM de 30/10/2026). Uma vaga imediata em Manacapuru e cadastro de reserva em 12 polos do interior; Manaus não tem vaga para este cargo. Inscrições das 10h de 30/11/2026 às 23h59 de 04/01/2027. Prova objetiva única em 07/03/2027, de manhã: 60 questões de A a E, 20 de Conhecimentos Gerais (peso 1) e 40 de Conhecimentos Específicos (peso 2). Habilita quem tiver nota final igual ou superior a 6,00.
 
-**Curso ESCUDO DPE-AM Assistente Técnico Administrativo 2026 em PDF:** 125 capítulos e 620 questões comentadas no estilo da FCC, de acordo com o Edital nº 01/2026, e 2 simulados de 60 questões. De R$ 47 por R$ 37 com o cupom DPEAM37 até 31/12/2026. [Ver o curso](/assistente-tecnico-dpe-am-2026/)
+**Curso ESCUDO DPE-AM Assistente Técnico Administrativo 2026 em PDF:** 125 capítulos e 620 questões comentadas no estilo da FCC, de acordo com o Edital nº 01/2026, e 2 simulados de 60 questões. R$ 47. [Ver o curso](/assistente-tecnico-dpe-am-2026/)
 
 ## O que é o concurso da DPE-AM para Assistente?
 

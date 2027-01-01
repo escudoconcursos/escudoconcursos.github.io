@@ -15,7 +15,7 @@ O concurso novo de Soldado da PM do Paraná já tem banca: a **FGV**, contratada
 
 > **Resposta rápida:** banca definida (FGV), edital previsto para janeiro de 2027. 1.000 vagas, curso superior em qualquer área, até 30 anos no primeiro dia de inscrição (anunciado antes da Lei 15.598/2026, que fixou 35; o edital dirá qual vale), CNH B, subsídio de R$ 6.856,06 depois da formação e auxílio-alimentação de R$ 876,47. Prova prevista no termo de contratação: 60 questões de 1 ponto (A a E) e redação de 20 pontos, em até 5 horas. O último edital, o nº 01 - Soldado PMPR-2025 (IBFC, 2.000 vagas), continua como referência para o que não foi anunciado.
 
-**Curso ESCUDO Soldado PM/PR 2026 em PDF:** 126 capítulos e 595 questões comentadas, com redação e 2 simulados no formato da prova, feitos sobre o programa do último edital. De R$ 47 por R$ 37 com o cupom PMPR37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. [Ver o curso](/soldado-pmpr-2026/)
+**Curso ESCUDO Soldado PM/PR 2026 em PDF:** 126 capítulos e 595 questões comentadas, com redação e 2 simulados no formato da prova, feitos sobre o programa do último edital. R$ 47. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. [Ver o curso](/soldado-pmpr-2026/)
 
 ## O que já se sabe do concurso novo?
 
@@ -167,7 +167,7 @@ A **Legislação Institucional** é a parte mais local: a Lei federal nº 14.751
 
 O item 15.15 do edital de 2025 só aceitava a legislação em vigor até a data de publicação do edital, 28/03/2025. O edital novo terá a sua própria data de corte, e só ela vale.
 
-**Curso ESCUDO Soldado PM/PR 2026 em PDF:** as disciplinas do último edital em 126 capítulos, 595 questões comentadas, redação e 2 simulados no formato da prova. Cupom PMPR37: R$ 37 até 31/12/2026 (preço cheio R$ 47). [Ver o curso](/soldado-pmpr-2026/)
+**Curso ESCUDO Soldado PM/PR 2026 em PDF:** as disciplinas do último edital em 126 capítulos, 595 questões comentadas, redação e 2 simulados no formato da prova. R$ 47. [Ver o curso](/soldado-pmpr-2026/)
 
 ## Quais são as outras etapas?
 
@@ -187,7 +187,7 @@ A banca do concurso novo é a FGV, e a prova prevista no termo dá 30 das 60 que
 4. **Resolva questões depois de ler a teoria** e use o comentário como aula, entendendo por que cada alternativa errada erra.
 5. **Quando o edital sair, compare.** Confira programa (o que entrou e o que saiu), recortes de lei, notas mínimas e data de corte da legislação.
 
-**Curso ESCUDO Soldado PM/PR 2026 em PDF:** 126 capítulos, 595 questões comentadas, 6 capítulos de redação e 2 simulados no formato da prova. De R$ 47 por R$ 37 com o cupom PMPR37 até 31/12/2026. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. Quando o edital novo sair, o programa será conferido item por item. [Ver o curso](/soldado-pmpr-2026/)
+**Curso ESCUDO Soldado PM/PR 2026 em PDF:** 126 capítulos, 595 questões comentadas, 6 capítulos de redação e 2 simulados no formato da prova. R$ 47. **Preço de pré-venda:** quando o edital sair, o curso vai subir de preço. Quando o edital novo sair, o programa será conferido item por item. [Ver o curso](/soldado-pmpr-2026/)
 
 ## Perguntas frequentes
 

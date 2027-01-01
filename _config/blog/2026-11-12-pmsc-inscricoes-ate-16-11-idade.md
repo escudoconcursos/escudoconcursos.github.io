@@ -56,8 +56,6 @@ O pedido de isenção da taxa já passou: a janela foi de 26/10 a 28/10/2026.
 
 Do fim das inscrições até a prova são quatro semanas. A objetiva tem 60 questões de cinco alternativas, e a Legislação Institucional, com o Estatuto dos Policiais Militares de Santa Catarina e as normas da própria PMSC, vale 10 delas. A redação, sobre Ordem Pública, vale 20 pontos e elimina quem faz menos de 10. Peso de cada matéria, notas mínimas e demais etapas estão no [guia do concurso PM-SC](../../concurso-pm-sc/).
 
-O cupom PMSC37 do curso ESCUDO para Soldado PM/SC também vence em 16/11/2026: o PDF sai por R$ 37 em vez de R$ 47 até segunda-feira.
-
 Confirme sempre o prazo no site do Instituto AOCP antes de pagar: esta notícia segue o Edital nº 002/CCP/2026 e não conseguimos consultar hoje se houve comunicado novo na página do concurso.
 
 ## Perguntas frequentes

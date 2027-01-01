@@ -49,7 +49,7 @@ Com a inscrição garantida, o caminho até março já está montado aqui no blo
 
 ## Por onde começar depois da inscrição?
 
-Pelos dois blocos que eliminam. Português e Direito somam 46 das 70 questões, e a Vunesp cobra lei recortada por artigo, com a pegadinha na exceção: o "salvo", o "exceto", o prazo e o órgão competente. O cupom TJSP37 do curso ESCUDO, que traz o recorte exato dos artigos do edital, vale só até 10/12/2026, o mesmo dia em que a inscrição fecha.
+Pelos dois blocos que eliminam. Português e Direito somam 46 das 70 questões, e a Vunesp cobra lei recortada por artigo, com a pegadinha na exceção: o "salvo", o "exceto", o prazo e o órgão competente. O curso ESCUDO traz o recorte exato dos artigos do edital.
 
 ## Perguntas frequentes
 

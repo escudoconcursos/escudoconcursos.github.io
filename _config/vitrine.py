@@ -92,7 +92,7 @@ def eventos(p):
         ev.append({"tipo": "inscricoes", "data": p["inscricoes_ate"]})
     if p.get("suspenso"):  # não mostra a data antiga da prova e o cartão não some quando ela passa
         ev.append({"tipo": "suspenso", "data": SEM_DATA})
-    elif p.get("prova"):
+    elif p.get("prova") and p["prova"] != SEM_DATA:
         ev.append({"tipo": "prova", "data": p["prova"]})
     else:  # sem edital novo (ex.: Polícia Penal/PR): o cartão não some e o selo diz "Edital previsto"
         ev.append({"tipo": "previsto", "data": SEM_DATA})

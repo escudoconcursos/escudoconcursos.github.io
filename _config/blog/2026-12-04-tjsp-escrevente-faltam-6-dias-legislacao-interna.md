@@ -59,7 +59,7 @@ O mesmo que troca no resto do Direito: o órgão competente, o número do prazo 
 
 ## O que conferir antes de 10/12?
 
-Inscrição feita no site da Vunesp, boleto de R$ 81,00 pago até 11/12/2026 e, para quem concorre às vagas de pessoa com deficiência, negro, indígena ou quilombola, os documentos enviados até 10/12/2026. O resultado dessa análise sai em 07/01/2027. O cupom TJSP37 do curso ESCUDO também vale só até 10/12/2026.
+Inscrição feita no site da Vunesp, boleto de R$ 81,00 pago até 11/12/2026 e, para quem concorre às vagas de pessoa com deficiência, negro, indígena ou quilombola, os documentos enviados até 10/12/2026. O resultado dessa análise sai em 07/01/2027.
 
 ## Perguntas frequentes
 

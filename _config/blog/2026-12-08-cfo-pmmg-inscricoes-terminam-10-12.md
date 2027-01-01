@@ -68,7 +68,7 @@ A prova tem 50 questões de A a D, 2 pontos cada, e a redação de 100 pontos s�
 
 Na última semana, confira o local de prova divulgado em 04/01/2027 e chegue à sala 30 minutos antes do início, como pede o edital.
 
-**Curso ESCUDO CFO PM/MG 2027 em PDF:** 191 capítulos e 920 questões nas nove disciplinas da prova, redação e 2 simulados de 50 questões. De R$ 59,90 por R$ 47 com o cupom CFO47, que vale até 10/12/2026. [Ver o curso](/pmmg-cfo-2027/)
+**Curso ESCUDO CFO PM/MG 2027 em PDF:** 191 capítulos e 920 questões nas nove disciplinas da prova, redação e 2 simulados de 50 questões. R$ 59,90. [Ver o curso](/pmmg-cfo-2027/)
 
 ## Perguntas frequentes
 

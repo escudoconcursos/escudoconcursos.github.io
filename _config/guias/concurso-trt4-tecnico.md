@@ -16,7 +16,7 @@ O Tribunal Regional do Trabalho da 4ª Região, que atende todo o Rio Grande do 
 
 > **Resposta rápida:** Técnico Judiciário, Área Administrativa (código de opção 19), nível superior completo em qualquer área, cadastro reserva, remuneração inicial de R$ 9.776,71 e taxa de R$ 90,00. Banca: FCC. Inscrições de 26/10 a 25/11/2026 (boleto até 26/11). Prova objetiva e redação em 31/01/2027, de manhã, com 4 horas de duração. Para ser habilitado, é preciso média ponderada de 6,00 nas objetivas e 6,00 na redação.
 
-**Curso ESCUDO TRT-4 Técnico Judiciário Administrativo 2026 em PDF:** 194 capítulos e 955 questões comentadas e 2 simulados de 60 questões com redação. De R$ 47 por R$ 37 com o cupom TRT437 até 31/12/2026. [Ver o curso](/trt4-tecnico-administrativo-2026/)
+**Curso ESCUDO TRT-4 Técnico Judiciário Administrativo 2026 em PDF:** 194 capítulos e 955 questões comentadas e 2 simulados de 60 questões com redação. R$ 47. [Ver o curso](/trt4-tecnico-administrativo-2026/)
 
 ## O que é o concurso do TRT-4 2026?
 
@@ -117,7 +117,7 @@ O programa está no Anexo II do edital. A legislação, as súmulas e a jurispru
 
 O Regimento Interno do TRT-4 cobrado é a versão atualizada até a RA nº 31, de 17/08/2026.
 
-**Curso ESCUDO TRT-4 Técnico Judiciário Administrativo 2026 em PDF:** 194 capítulos, 955 questões de A a E no padrão da FCC com gabarito comentado e 2 simulados de 60 questões com redação. De R$ 47 por R$ 37 com o cupom TRT437 até 31/12/2026. [Ver o curso](/trt4-tecnico-administrativo-2026/)
+**Curso ESCUDO TRT-4 Técnico Judiciário Administrativo 2026 em PDF:** 194 capítulos, 955 questões de A a E no padrão da FCC com gabarito comentado e 2 simulados de 60 questões com redação. R$ 47. [Ver o curso](/trt4-tecnico-administrativo-2026/)
 
 ## Como priorizar os estudos?
 

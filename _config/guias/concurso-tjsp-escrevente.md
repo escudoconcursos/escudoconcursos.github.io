@@ -16,7 +16,7 @@ O Tribunal de Justiça de São Paulo abriu concurso para Escrevente Técnico Jud
 
 > **Resposta rápida:** Escrevente Técnico Judiciário, nível médio, cadastro de reserva da 2ª à 10ª RAJ, remuneração de R$ 6.782,54 e taxa de R$ 81,00. Banca: Fundação Vunesp. Inscrições de 28/10 a 10/12/2026 (boleto até 11/12/2026). Prova em 14/03/2027, à tarde, com 5 horas para 70 questões objetivas e a redação. Quem não acerta metade de Português e metade de Direito é eliminado.
 
-**Curso ESCUDO TJSP Escrevente Técnico Judiciário 2026 em PDF:** 87 capítulos e 430 questões comentadas, de acordo com o Edital nº 02/2026. Preço: R$ 47, ou R$ 37 com o cupom TJSP37 até 10/12/2026. [Ver o curso](/escrevente-tjsp-2026/)
+**Curso ESCUDO TJSP Escrevente Técnico Judiciário 2026 em PDF:** 87 capítulos e 430 questões comentadas, de acordo com o Edital nº 02/2026. Preço: R$ 47. [Ver o curso](/escrevente-tjsp-2026/)
 
 ## O que é o concurso do TJSP 2026 para Escrevente?
 
@@ -90,7 +90,7 @@ O programa está no Anexo VIII do edital, e a legislação considerada é a vige
 - **Informática (9):** Windows 10 ou superior e aplicativos do Microsoft 365.
 - **Matemática (4)** e **Raciocínio Lógico (7)**.
 
-**Curso ESCUDO TJSP Escrevente Técnico Judiciário 2026 em PDF:** as onze disciplinas da objetiva, com 49 capítulos de Direito no recorte exato dos artigos do edital, 7 de legislação interna do TJSP e 25 de Conhecimentos Gerais. São 87 capítulos, 430 questões de A a E no padrão da Vunesp com gabarito comentado e 2 simulados com redação. É 100% em PDF, sem videoaulas, e tem 7 dias de garantia pela Hotmart. Preço: R$ 47, ou R$ 37 com o cupom TJSP37 até 10/12/2026. [Ver o curso](/escrevente-tjsp-2026/)
+**Curso ESCUDO TJSP Escrevente Técnico Judiciário 2026 em PDF:** as onze disciplinas da objetiva, com 49 capítulos de Direito no recorte exato dos artigos do edital, 7 de legislação interna do TJSP e 25 de Conhecimentos Gerais. São 87 capítulos, 430 questões de A a E no padrão da Vunesp com gabarito comentado e 2 simulados com redação. É 100% em PDF, sem videoaulas, e tem 7 dias de garantia pela Hotmart. Preço: R$ 47. [Ver o curso](/escrevente-tjsp-2026/)
 
 ## Quais são as outras etapas?
 
@@ -107,7 +107,7 @@ A Vunesp cobra o texto de lei recortado por artigo, e a pegadinha costuma estar 
 
 Refaça as questões erradas depois de alguns dias e descubra qual foi o troco da banca em cada uma.
 
-**Curso ESCUDO TJSP Escrevente Técnico Judiciário 2026 em PDF:** 87 capítulos, 430 questões comentadas e 2 simulados no formato da prova, com 70 questões e proposta de redação. O Simulado 2 é liberado em 07/03/2027, uma semana antes da prova. Preço: R$ 47, ou R$ 37 com o cupom TJSP37 até 10/12/2026. [Ver o curso](/escrevente-tjsp-2026/)
+**Curso ESCUDO TJSP Escrevente Técnico Judiciário 2026 em PDF:** 87 capítulos, 430 questões comentadas e 2 simulados no formato da prova, com 70 questões e proposta de redação. O Simulado 2 é liberado em 07/03/2027, uma semana antes da prova. Preço: R$ 47. [Ver o curso](/escrevente-tjsp-2026/)
 
 ## Perguntas frequentes
 

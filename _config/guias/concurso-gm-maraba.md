@@ -16,7 +16,7 @@ O concurso da Guarda Municipal de Marabá, no sul do Pará, abriu 60 vagas imedi
 
 > **Resposta rápida:** 60 vagas imediatas (57 de ampla concorrência e 3 para pessoas com deficiência) mais 67 no cadastro de reserva, salário-base de R$ 2.076,40 e jornada de 40 horas semanais. Exige ensino médio, CNH categoria AB na posse e idade de no mínimo 18 anos até o início do Curso de Formação e no máximo 35 na data da inscrição. Banca Fadesp, Edital nº 01/2026. Inscrições de 17/11 a 28/12/2026, taxa de R$ 115,00. Prova em 24/01/2027, de manhã, com 40 questões de cinco alternativas e mínimo de 60 pontos de 100.
 
-**Curso ESCUDO GM Marabá 2026 em PDF:** 101 capítulos e 500 questões comentadas, Município de Marabá, leis da Guarda e 2 simulados. De R$ 47 por R$ 37 com o cupom MARABA37 até 31/12/2026. [Ver o curso](/gm-maraba-2026/)
+**Curso ESCUDO GM Marabá 2026 em PDF:** 101 capítulos e 500 questões comentadas, Município de Marabá, leis da Guarda e 2 simulados. R$ 47. [Ver o curso](/gm-maraba-2026/)
 
 ## O que é o concurso da Guarda Municipal de Marabá?
 
@@ -112,7 +112,7 @@ No empate, vale, nesta ordem, a maior nota em Específicos, Língua Portuguesa, 
 
 A legislação vale com as atualizações até a publicação do edital, em 11/11/2026. Lei nova depois dessa data não cai na prova.
 
-**Curso ESCUDO GM Marabá 2026 em PDF:** 101 capítulos cobrindo o Município de Marabá, as leis da Guarda, o Direito e as demais matérias do edital, com 500 questões de cinco alternativas, gabarito comentado e 2 simulados. De R$ 47 por R$ 37 com o cupom MARABA37 até 31/12/2026. [Ver o curso](/gm-maraba-2026/)
+**Curso ESCUDO GM Marabá 2026 em PDF:** 101 capítulos cobrindo o Município de Marabá, as leis da Guarda, o Direito e as demais matérias do edital, com 500 questões de cinco alternativas, gabarito comentado e 2 simulados. R$ 47. [Ver o curso](/gm-maraba-2026/)
 
 ## Quais são as outras etapas?
 

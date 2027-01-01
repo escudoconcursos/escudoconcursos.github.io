@@ -16,7 +16,7 @@ A Prefeitura de Campinas abriu o concurso da Guarda Municipal com 100 vagas para
 
 > **Resposta rápida:** 100 vagas (50 de ampla concorrência, 15 para mulheres, 25 para pessoas pretas ou pardas, 5 para pessoas com deficiência, 3 para indígenas e 2 para quilombolas), vencimento-base de R$ 3.796,61, ensino médio, CNH categoria B no mínimo e idade de 18 a 35 anos até 08/01/2027. Banca Vunesp, Edital nº 02/2026. Inscrições de 25/11/2026 a 08/01/2027, taxa de R$ 67,90 paga até 11/01/2027. Prova objetiva em 21/03/2027, à tarde, com 50 questões de cinco alternativas e mínimo de 25 acertos.
 
-**Curso ESCUDO GM Campinas 2026 em PDF:** 59 capítulos e 290 questões, de acordo com o Edital nº 02/2026, mais 2 simulados de 50 questões. De R$ 47 por R$ 37 com o cupom GMC37 até 31/12/2026. [Ver o curso](/gm-campinas-2026/)
+**Curso ESCUDO GM Campinas 2026 em PDF:** 59 capítulos e 290 questões, de acordo com o Edital nº 02/2026, mais 2 simulados de 50 questões. R$ 47. [Ver o curso](/gm-campinas-2026/)
 
 ## O que é o concurso da Guarda Municipal de Campinas?
 
@@ -120,7 +120,7 @@ No empate da nota final, os critérios são, nesta ordem: maior nota no TAF, mai
 
 A legislação vale com as alterações vigentes até a publicação do edital, em 11/11/2026. Leis que entrarem em vigor depois dessa data não são cobradas.
 
-**Curso ESCUDO GM Campinas 2026 em PDF:** 59 capítulos que seguem o Anexo I do edital, incluindo os artigos recortados de cada lei, e 290 questões. O curso traz 2 simulados de 50 questões, o mesmo tamanho da prova, e 7 dias de garantia. De R$ 47 por R$ 37 com o cupom GMC37 até 31/12/2026. [Ver o curso](/gm-campinas-2026/)
+**Curso ESCUDO GM Campinas 2026 em PDF:** 59 capítulos que seguem o Anexo I do edital, incluindo os artigos recortados de cada lei, e 290 questões. O curso traz 2 simulados de 50 questões, o mesmo tamanho da prova, e 7 dias de garantia. R$ 47. [Ver o curso](/gm-campinas-2026/)
 
 ## Quais são as outras etapas?
 
@@ -143,7 +143,7 @@ Com 30 de 50 questões em Conhecimentos Específicos, a prova é decidida na par
 
 Treine a prova em cinco alternativas e com cronômetro de 3 horas. Como o edital ainda pode ter retificações e as datas são previstas, acompanhe o Diário Oficial do Município e a página da Vunesp.
 
-**Curso ESCUDO GM Campinas 2026 em PDF:** 290 questões inéditas de cinco alternativas, com gabarito comentado, no formato da prova. De R$ 47 por R$ 37 com o cupom GMC37 até 31/12/2026. [Ver o curso](/gm-campinas-2026/)
+**Curso ESCUDO GM Campinas 2026 em PDF:** 290 questões inéditas de cinco alternativas, com gabarito comentado, no formato da prova. R$ 47. [Ver o curso](/gm-campinas-2026/)
 
 ## Perguntas frequentes
 

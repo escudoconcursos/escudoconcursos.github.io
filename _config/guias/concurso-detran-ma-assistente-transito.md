@@ -18,7 +18,7 @@ O DETRAN-MA abriu concurso para Assistente de Trânsito, cargo de nível médio,
 
 > **Resposta rápida:** 55 vagas de Assistente de Trânsito (38 de ampla concorrência, 6 para pessoas com deficiência e 11 para pessoas negras), vencimento inicial de R$ 2.080,24 mais GAT, 30 horas semanais, ensino médio. Banca FCC, Edital nº 01/2026 da SEAD-MA. Concurso suspenso pelo TCE-MA em 14/12/2026: as inscrições previstas de 05/01 a 04/02/2027 (taxa de R$ 60,00) e a prova de 11/04/2027 aguardam data nova. A prova objetiva terá, com 50 questões de cinco alternativas (A a E): 20 de Conhecimentos Gerais (peso 1) e 30 de Específicos (peso 2), sem redação, habilitado com nota 6,00.
 
-**Curso ESCUDO DETRAN-MA 2027 em PDF:** 141 capítulos, 700 questões comentadas e 2 simulados de 50 questões, com o CTB completo. De R$ 47 por R$ 37 com o cupom DETRANMA37 até 31/12/2026. [Ver o curso](/detranma-assistente-2027/)
+**Curso ESCUDO DETRAN-MA 2027 em PDF:** 141 capítulos, 700 questões comentadas e 2 simulados de 50 questões, com o CTB completo. R$ 47. [Ver o curso](/detranma-assistente-2027/)
 
 ## O que é o concurso do DETRAN-MA?
 

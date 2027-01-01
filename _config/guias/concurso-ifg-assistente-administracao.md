@@ -16,7 +16,7 @@ O Instituto Federal de Goiás (IFG) abriu concurso para Técnico-Administrativo 
 
 > **Resposta rápida:** Assistente em Administração do IFG, nível D, 40 horas semanais, R$ 3.181,39 e taxa de R$ 160,00. Banca: Instituto AOCP, Edital nº 1/2026 (DOU de 16/11/2026). 14 vagas em 7 unidades de Goiás. Inscrições das 9h de 24/11/2026 às 23h59 de 23/12/2026. Prova objetiva única em 14/02/2027: 50 questões de A a E, 100 pontos, 4 horas. É preciso 60 pontos e o mínimo de cada disciplina (12 em Português, 5 em Legislação, 2 em Raciocínio Lógico, 2 em Informática e 39 em Conhecimentos Específicos).
 
-**Curso ESCUDO IFG Assistente em Administração 2026 em PDF:** 126 capítulos e 625 questões comentadas no estilo da AOCP, de acordo com o Edital nº 1/2026, e 2 simulados de 50 questões. De R$ 47 por R$ 37 com o cupom IFG37 até 23/12/2026. [Ver o curso](/ifg-assistente-administracao-2026/)
+**Curso ESCUDO IFG Assistente em Administração 2026 em PDF:** 126 capítulos e 625 questões comentadas no estilo da AOCP, de acordo com o Edital nº 1/2026, e 2 simulados de 50 questões. R$ 47. [Ver o curso](/ifg-assistente-administracao-2026/)
 
 ## O que é o concurso do IFG?
 

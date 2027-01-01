@@ -75,7 +75,7 @@ Na Legislação, a prova cobra a redação vigente em 16/11/2026, data da public
 - Corrija pela régua do edital: Específicos multiplicados por 3, Português por 2, as demais por 1, pelo menos 60 pontos e nenhuma disciplina abaixo do mínimo da tabela acima.
 - O que ficou abaixo do mínimo ganha a semana seguinte inteira.
 
-O curso ESCUDO para Assistente em Administração do IFG traz 2 simulados de 50 questões no formato da prova, um para cada uma dessas semanas, e sai por R$ 37 com o cupom IFG37 até 23/12/2026.
+O curso ESCUDO para Assistente em Administração do IFG traz 2 simulados de 50 questões no formato da prova, um para cada uma dessas semanas.
 
 ## E se eu só tiver 8 horas por semana?
 

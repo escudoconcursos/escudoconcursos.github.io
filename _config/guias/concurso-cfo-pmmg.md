@@ -16,7 +16,7 @@ A Polícia Militar de Minas Gerais abriu 90 vagas para o Curso de Formação de 
 
 > **Resposta rápida:** 90 vagas para o CFO/2027 da PMMG, com 20% reservadas a pessoas negras. Entra-se como Cadete (R$ 7.912,17) e o posto inicial da carreira é 2º Tenente PM (R$ 12.170,61). Exige bacharelado em Direito, ser brasileiro nato, ter de 18 a 30 anos (sem completar 31 na inscrição), CNH categoria B e altura mínima de 1,60 m (homens) ou 1,55 m (mulheres). Taxa de R$ 243,00, inscrições de 10/11 a 10/12/2026. Prova objetiva de 50 questões e redação de 100 pontos em 10/01/2027, das 8h30 às 12h30.
 
-**Curso ESCUDO CFO PM/MG 2027 em PDF:** 191 capítulos e 920 questões, de acordo com o edital aberto, redação e 2 simulados de 50 questões. De R$ 59,90 por R$ 47 com o cupom CFO47 até 10/12/2026. [Ver o curso](/pmmg-cfo-2027/)
+**Curso ESCUDO CFO PM/MG 2027 em PDF:** 191 capítulos e 920 questões, de acordo com o edital aberto, redação e 2 simulados de 50 questões. R$ 59,90. [Ver o curso](/pmmg-cfo-2027/)
 
 ## O que é o CFO da PMMG?
 
@@ -126,7 +126,7 @@ O programa (Anexo B do edital) cobre nove disciplinas. A parte jurídica soma 37
 
 Escreva uma redação por semana, à mão, dentro do limite de 20 a 30 linhas. Refaça as questões erradas depois de alguns dias, lendo o comentário inteiro. Com a prova em 10 de janeiro, o ideal é começar a treinar a escrita já no fim de novembro.
 
-**Curso ESCUDO CFO PM/MG 2027 em PDF:** as nove disciplinas da prova, a redação e 2 simulados de 50 questões em 191 capítulos, com 920 questões. De R$ 59,90 por R$ 47 com o cupom CFO47 até 10/12/2026. [Ver o curso](/pmmg-cfo-2027/)
+**Curso ESCUDO CFO PM/MG 2027 em PDF:** as nove disciplinas da prova, a redação e 2 simulados de 50 questões em 191 capítulos, com 920 questões. R$ 59,90. [Ver o curso](/pmmg-cfo-2027/)
 
 ## Quais são as etapas seguintes?
 

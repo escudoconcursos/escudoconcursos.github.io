@@ -16,7 +16,7 @@ O concurso da Guarda Civil Municipal de Parnaíba, no Piauí, abriu 100 vagas: 2
 
 > **Resposta rápida:** 25 vagas imediatas (10 de ampla concorrência, 5 para mulheres, 2 para pessoas com deficiência e 8 para pessoas negras) mais 75 no cadastro de reserva, remuneração inicial de R$ 5.187,20, ensino médio e CNH A e B, 40 horas semanais. Banca Instituto IGEDUC, Edital nº 001/2026. Inscrições até 01/03/2027, taxa de R$ 155,00. Prova objetiva prevista para 11/04/2027, com 60 questões de cinco alternativas (A a E) e mínimo de 60 pontos em 100.
 
-**Curso ESCUDO GCM Parnaíba 2027 em PDF:** 148 capítulos e 735 questões comentadas, Trânsito em 28 capítulos, Lei Orgânica e Lei 1.989/2003. De R$ 47 por R$ 37 com o cupom PARNAIBA37 até 31/12/2026. [Ver o curso](/gcm-parnaiba-2027/)
+**Curso ESCUDO GCM Parnaíba 2027 em PDF:** 148 capítulos e 735 questões comentadas, Trânsito em 28 capítulos, Lei Orgânica e Lei 1.989/2003. R$ 47. [Ver o curso](/gcm-parnaiba-2027/)
 
 ## O que é o concurso da Guarda Civil Municipal de Parnaíba?
 

@@ -18,7 +18,7 @@ O concurso da Guarda Municipal de Pedra Branca do Amapari/AP oferece 30 vagas im
 
 > **Resposta rápida:** 30 vagas imediatas (28 de ampla concorrência e 2 para pessoas com deficiência) mais 15 no cadastro de reserva, vencimento-base de R$ 1.972,19, ensino médio completo, 40 horas semanais. Banca Instituto Nazaré, Edital nº 01/2026. Concurso suspenso pela Prefeitura em 14/12/2026: as inscrições (de 05/11 a 23/12/2026, taxa de R$ 120,00) estão interrompidas e a prova de 31/01/2027 aguarda data nova. A prova objetiva terá 60 questões de cinco alternativas e mínimo de 50 pontos de 100, além do mínimo de acertos em cada disciplina.
 
-**Curso ESCUDO GM Pedra Branca do Amapari 2026 em PDF:** 123 capítulos e 610 questões comentadas, Lei Orgânica, Regime Jurídico e 2 simulados. De R$ 47 por R$ 37 com o cupom PEDRABRANCA37 até 23/12/2026. [Ver o curso](/gm-pedra-branca-do-amapari-2026/)
+**Curso ESCUDO GM Pedra Branca do Amapari 2026 em PDF:** 123 capítulos e 610 questões comentadas, Lei Orgânica, Regime Jurídico e 2 simulados. R$ 47. [Ver o curso](/gm-pedra-branca-do-amapari-2026/)
 
 ## O que é o concurso da Guarda Municipal de Pedra Branca do Amapari?
 
@@ -102,7 +102,7 @@ Questão em branco, com mais de uma marcação ou rasurada vale zero. No empate 
 
 A legislação vale como estava na data de publicação do edital de abertura, 05/11/2026.
 
-**Curso ESCUDO GM Pedra Branca do Amapari 2026 em PDF:** 123 capítulos e 610 questões comentadas de cinco alternativas, no formato da prova, com a Lei Orgânica, o Regime Jurídico e 2 simulados. De R$ 47 por R$ 37 com o cupom PEDRABRANCA37 até 23/12/2026. [Ver o curso](/gm-pedra-branca-do-amapari-2026/)
+**Curso ESCUDO GM Pedra Branca do Amapari 2026 em PDF:** 123 capítulos e 610 questões comentadas de cinco alternativas, no formato da prova, com a Lei Orgânica, o Regime Jurídico e 2 simulados. R$ 47. [Ver o curso](/gm-pedra-branca-do-amapari-2026/)
 
 ## Quais são as outras etapas?
 

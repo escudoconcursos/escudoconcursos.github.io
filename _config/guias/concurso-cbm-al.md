@@ -16,7 +16,7 @@ O concurso do Corpo de Bombeiros Militar de Alagoas, conduzido pela SEPLAG/AL e 
 
 > **Resposta rápida:** são 344 vagas (44 de Oficial, 210 de Soldado Combatente e 90 de Soldado de Motomecanização). O Soldado recebe R$ 6.067,53 depois da formação. Exige ensino médio, CNH e idade máxima de 30 anos. A banca é o Cebraspe, as inscrições foram de 18/09 a 26/10/2026 e a prova objetiva e discursiva é em 24/01/2027, à tarde. O resultado final está previsto para 04/03/2027.
 
-**Curso ESCUDO CBM/AL Soldado 2026 em PDF:** 170 capítulos e 1.690 itens certo ou errado comentados, de acordo com o edital. Custa R$ 47, ou R$ 37 com o cupom CBMAL37 até 31/12/2026. [Ver o curso](/cbm-al-soldado-2026/)
+**Curso ESCUDO CBM/AL Soldado 2026 em PDF:** 170 capítulos e 1.690 itens certo ou errado comentados, de acordo com o edital. Custa R$ 47. [Ver o curso](/cbm-al-soldado-2026/)
 
 ## O que é o concurso do CBM-AL?
 
@@ -111,7 +111,7 @@ O Cebraspe monta itens para explorar vícios de leitura: generalizações com "s
 4. **Faça simulados com a regra real.** Corrija contando acertos menos erros, nunca só acertos. O simulado de 120 itens também mostra se o seu tempo de 4h30 dá conta da discursiva.
 5. **Junte o TAF ao plano.** Reserve dias fixos para o preparo físico desde agora.
 
-**Curso ESCUDO CBM/AL Soldado 2026 em PDF:** o capítulo 001 explica a conta dos cortes e os dois simulados de 120 itens com discursiva treinam a regra da apenação. R$ 47, ou R$ 37 com o cupom CBMAL37 até 31/12/2026. [Ver o curso](/cbm-al-soldado-2026/)
+**Curso ESCUDO CBM/AL Soldado 2026 em PDF:** o capítulo 001 explica a conta dos cortes e os dois simulados de 120 itens com discursiva treinam a regra da apenação. R$ 47. [Ver o curso](/cbm-al-soldado-2026/)
 
 ## Perguntas frequentes
 

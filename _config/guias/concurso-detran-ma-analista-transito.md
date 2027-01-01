@@ -18,7 +18,7 @@ O DETRAN-MA abriu 30 vagas para Analista de Trânsito no 2º edital do Concurso 
 
 > **Resposta rápida:** 30 vagas (21 de ampla concorrência, 3 para pessoas com deficiência e 6 para pessoas negras), graduação em qualquer área, R$ 4.922,75 de vencimento inicial para 30 horas semanais, mais a GAT. Banca FCC, Edital nº 01/2026 da SEAD-MA, publicado em 01/12/2026. Concurso suspenso pelo TCE-MA em 14/12/2026: as inscrições previstas de 05/01 a 04/02/2027 (taxa de R$ 120,00) e as provas de 11/04/2027 aguardam data nova. Provas objetivas e Redação, à tarde: 20 questões de Gerais (peso 1) e 30 de Específicos (peso 2), de A a E, com média mínima de 6,00.
 
-**Curso ESCUDO DETRAN-MA Analista de Trânsito 2027 em PDF:** 146 capítulos, 710 questões comentadas e 2 simulados com Redação, com o CTB e 18 resoluções do CONTRAN. De R$ 57 por R$ 44,88 com o cupom DETRANMAANA47 até 31/12/2026. [Ver o curso](/detranma-analista-2027/)
+**Curso ESCUDO DETRAN-MA Analista de Trânsito 2027 em PDF:** 146 capítulos, 710 questões comentadas e 2 simulados com Redação, com o CTB e 18 resoluções do CONTRAN. R$ 57. [Ver o curso](/detranma-analista-2027/)
 
 ## O que é o concurso do DETRAN-MA para Analista de Trânsito?
 
