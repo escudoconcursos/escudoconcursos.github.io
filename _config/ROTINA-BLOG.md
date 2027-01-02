@@ -97,7 +97,7 @@ Na análise de 28/11, os posts que mais trouxeram cliques do Google foram os de 
 - 17/12: Unificado MA, isenção de 14 a 16/12 e resultado em 18/01/2027.
 - 19/12: UFBA Assistente, gabarito preliminar e caderno de questões em 21/12.
 - ~~28/12: PM-AL Soldado, locais de prova em 30/12~~ (feito 30/12: o Edital nº 19, de 29/12, abre a consulta só em 08/01/2027; reescrever pmal-soldado-locais-de-prova-08-01 em 08 ou 09/01).
-- 02/01: CFO PMMG, locais de prova em 04/01/2027.
+- ~~02/01: CFO PMMG, locais de prova em 04/01/2027~~ (feito 02/01: atualizar cfo-pmmg-locais-de-prova-04-01 em 09/01 e reescrever em 11/01 com o gabarito preliminar; o site do CRS não abre neste ambiente, nem por WebFetch).
 - 04/01: GCM Santana/AP, locais de prova em 06/01/2027 (reescrever gcm-santana-o-que-estudar-16-dias-prova-17-01 em 06 ou 07/01, confirmado no cronograma de 29/12).
 - 04/01: Banestes Técnico Bancário, convocação com os locais em 06/01/2027 (corrigido em 12/12: o guia já trazia 06/01/2027, não 17/12).
 - 20/01: GCM Angra dos Reis, locais de prova em 22/01/2027 (Retificação nº 02, de 22/12/2026).

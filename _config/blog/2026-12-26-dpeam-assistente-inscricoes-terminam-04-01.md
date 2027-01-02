@@ -1,21 +1,48 @@
 ---
 slug: dpeam-assistente-inscricoes-terminam-04-01
 tipo: noticia
-titulo_seo: "DPE-AM Assistente: inscrições até 04/01 e o que revisar"
-descricao: "Inscrições da DPE-AM para Assistente vão até 23h59 de 04/01/2027. Polo e cargo não mudam depois: veja o que revisar na ficha, o prazo do boleto e os postos com internet."
-h1: "DPE-AM Assistente: inscrições terminam em 04/01/2027; veja o que não dá para mudar depois"
+titulo_seo: "DPE-AM Assistente: inscrições acabam segunda, 04/01"
+descricao: "Último fim de semana para se inscrever na DPE-AM: o prazo é 04/01/2027, às 23h59 de Brasília, 22h59 em Manaus. Veja o boleto, a ficha e como confirmar."
+h1: "DPE-AM Assistente: inscrições acabam segunda, 04/01/2027, às 22h59 no horário de Manaus"
 publicado: 2026-12-26
-atualizado_em: 2026-12-26
+atualizado_em: 2027-01-02
 curso_id: assistente-tecnico-dpe-am-2026
 guia: concurso-dpe-am-assistente
-capa_titulo: "DPE-AM Assistente: inscrições até 04/01"
+capa_titulo: "DPE-AM: inscrições acabam segunda, 04/01"
 capa_destaque: "04/01"
 valido_ate: 2027-01-04
-resumo: [["Cargo", "Assistente Técnico Administrativo da Defensoria Pública do Amazonas, nível médio"], ["Banca", "Fundação Carlos Chagas (FCC)"], ["Vagas", "1 imediata em Manacapuru e cadastro de reserva em 12 polos do interior"], ["Remuneração inicial", "R$ 4.713,02"], ["Inscrições", "até 23h59 de 04/01/2027 (Brasília); taxa de R$ 100,00 paga até 05/01/2027"], ["Prova", "07/03/2027, domingo, de manhã"]]
-fontes: [{"nome": "Edital nº 01/2026 do VI Concurso de Servidores Auxiliares da DPE-AM (capítulos 4, 5, 6 e 8 e Anexo V)", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/edital_de_abertura_dpeam_servidores_revisado_30_10_2026__2_.pdf"}, {"nome": "Comunicado da FCC de 18/12/2026: isenção após recursos", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/comunicado_de_isencao_apos_recursos_dpeam124.pdf"}, {"nome": "FCC: página do concurso, conferida em 26/12/2026", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/index.html"}]
+resumo: [["Cargo", "Assistente Técnico Administrativo da Defensoria Pública do Amazonas, nível médio"], ["Banca", "Fundação Carlos Chagas (FCC)"], ["Vagas", "1 imediata em Manacapuru e cadastro de reserva em 12 polos do interior"], ["Remuneração inicial", "R$ 4.713,02"], ["Inscrições", "até 23h59 de 04/01/2027 em Brasília (22h59 em Manaus); taxa de R$ 100,00 paga até 05/01/2027"], ["Prova", "07/03/2027, domingo, de manhã"]]
+calculado: ["02/01/2027"]
+fontes: [{"nome": "Edital nº 01/2026 do VI Concurso de Servidores Auxiliares da DPE-AM (capítulos 4, 5, 6 e 8 e Anexo V)", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/edital_de_abertura_dpeam_servidores_revisado_30_10_2026__2_.pdf"}, {"nome": "Comunicado da FCC de 18/12/2026: isenção após recursos", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/comunicado_de_isencao_apos_recursos_dpeam124.pdf"}, {"nome": "FCC: página do concurso, conferida em 02/01/2027", "url": "https://www.concursosfcc.com.br/concursos/dpeam124/index.html"}]
 ---
 
-As inscrições para **Assistente Técnico Administrativo da Defensoria Pública do Amazonas** terminam **segunda-feira, 04/01/2027, às 23h59 (horário de Brasília)**, no site da FCC. A taxa é de **R$ 100,00**, com pagamento até **05/01/2027**. A remuneração inicial é de **R$ 4.713,02** e a prova é em **07/03/2027**. O ponto que pede calma é a ficha: depois de efetivada, o **cargo e o polo não podem mais ser trocados**.
+*Atualização em 02/01/2027: a página da FCC segue com o prazo de 04/01/2027, sem prorrogação. Incluímos o horário local do Amazonas e como confirmar o pagamento.*
+
+As inscrições para **Assistente Técnico Administrativo da Defensoria Pública do Amazonas** acabam na **segunda-feira, 04/01/2027, às 23h59 no horário de Brasília**. No relógio de Manaus são **22h59**. A taxa é de **R$ 100,00**, paga até terça, **05/01/2027**, a remuneração inicial é de **R$ 4.713,02** e a prova é em **07/03/2027**. Este é o último fim de semana para preencher a ficha com calma, porque **cargo e polo não mudam** depois da inscrição efetivada.
+
+## Que horas acaba no meu município?
+
+O edital usa o horário de Brasília. Quem mora no interior precisa fazer a conta:
+
+| Onde você está | O prazo de segunda acaba às |
+|---|---|
+| Brasília | 23h59 |
+| Manaus, Manacapuru, Parintins, Tefé e Coari | 22h59 |
+| Extremo oeste, como Tabatinga, Benjamin Constant e Eirunepé | 21h59 |
+
+Não conte com os minutos finais. A FCC não se responsabiliza por internet lenta, site congestionado ou falta de luz.
+
+## O que fazer em cada dia?
+
+| Dia | Tarefa |
+|---|---|
+| Sábado e domingo | Escolher o polo, preencher a ficha e gerar o boleto |
+| Segunda, 04/01 | Resolver dúvida com o SAC da FCC, das 10h às 16h de Brasília, e fechar a inscrição |
+| Terça, 05/01 | Pagar dentro do horário bancário, se ainda não pagou |
+
+O SAC só atende em dia útil. Para quem deixou uma dúvida para agora, segunda é o único dia de atendimento antes do fim do prazo: **0800-819-9100**, ou (11) 3723-4388 na Grande São Paulo.
+
+Ainda em dúvida sobre a cidade? Veja [como escolher o polo](/noticias/dpeam-assistente-como-escolher-o-polo/), com os municípios de cada um.
 
 ## O que não dá para mudar depois?
 
@@ -60,6 +87,10 @@ O Anexo V lista **postos de inscrição** com acesso à internet nos polos da De
 
 Há postos também em Benjamin Constant, Eirunepé, Iranduba, Lábrea, Maués, São Gabriel da Cachoeira e Tabatinga. O de Manaus serve só para se inscrever: este cargo não tem vaga na capital.
 
+## Como sei que a inscrição foi confirmada?
+
+Ela só vale depois que o banco comprova o pagamento. Entre no site da FCC e confira se os dados foram recebidos e se o valor consta como pago. Se não constar, fale com o SAC. Guarde o boleto pago: o edital manda mantê-lo com você, inclusive no dia da prova.
+
 ## Inscrição feita, por onde seguir?
 
 De 04/01 até a prova são quase nove semanas. Comece pelas 40 questões de Conhecimentos Específicos, que somam dois terços da nota. O [plano até 07/03](/noticias/dpeam-assistente-36-acertos-plano-ate-07-03/) mostra a conta dos 36 acertos e a divisão por semana, e o [guia do concurso DPE-AM](../../concurso-dpe-am-assistente/) traz a lista completa de polos.
@@ -69,7 +100,7 @@ De 04/01 até a prova são quase nove semanas. Comece pelas 40 questões de Conh
 ## Perguntas frequentes
 
 ### Até quando vão as inscrições da DPE-AM para Assistente?
-Até as 23h59 de 04/01/2027, no horário de Brasília, pelo site da FCC. O pagamento vai até 05/01/2027, dentro do horário bancário.
+Até as 23h59 de 04/01/2027 no horário de Brasília, ou 22h59 em Manaus, pelo site da FCC. O pagamento vai até 05/01/2027, dentro do horário bancário.
 
 ### Posso trocar o polo depois de me inscrever?
 Não. O edital não aceita pedido de alteração de cargo nem de polo depois da inscrição efetivada.
